@@ -1,3 +1,5 @@
+# Welcome to the CCPP Framework wiki!
+
 ## Background on the CCPP and the CCPP Framework
 The Global Model Test Bed (GMTB) hosts a comprehensive site with information about the CCPP and its framework. 
 * [CCPP Overview](https://dtcenter.org/gmtb/users/ccpp/)
