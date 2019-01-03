@@ -9,5 +9,5 @@ The Global Model Test Bed (GMTB) hosts a comprehensive site with information abo
 ## CCPP Framework Development and Governance
 * Opening an issue
 * [CCPP Framework Development Workflow](https://github.com/NCAR/ccpp-framework/wiki/Development-Workflow)
-* CCPP Development Meeting Minutes
+* [CCPP Framework Meeting Minutes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes)
 * [CCPP Framework Governance](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Governance)
