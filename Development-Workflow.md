@@ -10,18 +10,7 @@
 
 All development, whether for a new feature, bug fix, re-engineering task, or documentation or data update, MUST begin with opening an issue. An open issue allows for transparency, developer and community input, assignment of the task, and progress tracking.
 
-An issue should always have at least one these labels: _bug_, _documentation_, _enhancement_, _help wanted_, or _question_. These issue types are discussed below.
-
-The title of a bug-fix issue should be a succinct (< 70 character) summary of the problem. The text of a bug fix issue should clearly describe the following:
-
-Summary of Issue:
-* Expected behavior and actual behavior
-* Steps to reproduce the problem (should include any required input file(s) or link to public repository)
-* The CCPP-Framework changeset ID of the code and the machine you are using
-* Has the code been modified relative to the changeset? If so, it must be committed and available for testing:
-* Screen output or log file showing the error message and context
-
-A template will be provided to aid in the process.
+To open an issue, [follow these steps](https://github.com/NCAR/ccpp-framework/wiki/How-to-ask-a-question,-report-a-bug,-or-ask-for-a-new-feature)
 
 ## Develop new feature or bug fix
 
