@@ -6,9 +6,8 @@ The Global Model Test Bed (GMTB) hosts a comprehensive site with information abo
 * [CCPP Developers Corner](https://dtcenter.org/gmtb/users/ccpp/developers/index.php)
 * [CCPP Help Desk](mailto:gmtb-help@ucar.edu)
 
-## CCPP Framework Documents
-* [CCPP Framework Governance](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Governance)
+## CCPP Framework Development and Governance
+* Opening an issue
 * [CCPP Framework Development Workflow](https://github.com/NCAR/ccpp-framework/wiki/Development-Workflow)
-
-## CCPP Framework Meeting Minutes
-* [CCPP Framework Meeting Minutes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes)
+* CCPP Development Meeting Minutes
+* [CCPP Framework Governance](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Governance)
