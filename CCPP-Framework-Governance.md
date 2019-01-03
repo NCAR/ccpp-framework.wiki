@@ -1,5 +1,3 @@
-# DRAFT
-
 ## Background
 Both NOAA and NCAR have been engaged in efforts to unify the models within their organizations. NOAA has tasked the Global Model Test Bed with implementing the CCPP, a model-independent library of physical parameterizations, containing both operational and developmental suites, that can be used in all Unified Forecast System (UFS) applications. The CCPP has two components: the CCPP-physics, which comprises the actual parameterizations, and the CCPP Framework, which enables their connection to host models. Recently, NCAR reviewed the CCPP Framework and will will work to develop it as a key component of the new SIMA project for unifying several physics among  WRF, MPAS, and CESM models. 
 
