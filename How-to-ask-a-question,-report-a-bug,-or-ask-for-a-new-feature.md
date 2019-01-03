@@ -1,13 +1,12 @@
-# Table of Contents
+All development, whether for a new feature, bug fix, re-engineering task, or documentation or data update, MUST begin with opening an issue. An open issue allows for transparency, developer and community input, assignment of the task, and progress tracking.
+
+An issue should always have at least one these labels: _bug_, _documentation_, _enhancement_, _question_, or _help wanted_. These issue types are discussed below.
+
 1. [Report a Bug](#Report-a-bug)
 1. [Improve or Correct Documentation](#Improve-or-Correct-Documentation)
 1. [Suggest a New or Improved Feature](#Suggest-a-New-or-Improved-Feature)
 1. [Ask a Question](#Ask-a-Question)
 1. [Ask For Help](#Ask-For-Help)
-
-All development, whether for a new feature, bug fix, re-engineering task, or documentation or data update, MUST begin with opening an issue. An open issue allows for transparency, developer and community input, assignment of the task, and progress tracking.
-
-An issue should always have at least one these labels: _bug_, _documentation_, _enhancement_, _question_, or _help wanted_. These issue types are discussed below.
 
 # Report a Bug
 
