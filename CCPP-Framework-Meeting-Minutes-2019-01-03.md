@@ -4,7 +4,7 @@ Dynamic versus static build:
 - dynamic build not needed for NCAR (multi-suite approach suffices)
 - GMTB to follow up with sponsors whether the dynamic build should be supported in the future or not; this should happen after the acceptance of the CCPP into the VLAB master to avoid too many "last minute" changes
 - use of cdata incompatible with Steve's development; either have to invest to make it work so that NEMSfv3gfs and SCM can profit form the development, or remove cdata (possible for the static build, maybe not for the dynamic build)
-- related: need to avoid drifting of the two different build systems (ccpp_prebuild.py and cap_gen.py), don't want another WRF-ARW vs WRF-NMM situtation.
+- related: need to avoid drifting of the two different build systems (ccpp_prebuild.py and cap_gen.py), don't want another WRF-ARW vs WRF-NMM situation
 
 Duplicate information in model namelist and suite definition file:
 
