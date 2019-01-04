@@ -1,1 +1,1 @@
-* [2019/01/03](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-20190103)
+* [2019/01/03](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019-01-03)
