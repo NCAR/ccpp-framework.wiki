@@ -1,4 +1,4 @@
-Wiki page: https://github.com/NCAR/ccpp-framework/wiki 
+Wiki page:
 - governance document (move from Google): https://docs.google.com/document/d/1DhaDaN_rNcucCGrHnj_gYfEw_2qJ0pBn6mQOt5izWtE/edit
 - code development practices, pull requests
 - how to run regression tests
