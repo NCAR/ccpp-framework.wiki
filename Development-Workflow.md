@@ -18,7 +18,11 @@ Coding should take place in a branch, or ideally, in a fork
 
 ## Test Test Test
 
-??
+### NEMSfv3gfs regression testing on Cheyenne (work in progress)
+Prerequisites:
+* access to public repositories ccpp-framework, ccpp-physics and FMS (all under http://www.github.com/NCAR)
+* access to private repositories FV3, NEMS, NEMSfv3gfs (all under http://www.github.com/NCAR)
+* password-less GitHub access via https from Cheyenne
 
 ## Submit Pull Request
 
