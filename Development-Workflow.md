@@ -22,7 +22,7 @@ Coding should take place in a branch, or ideally, in a fork
 Prerequisites:
 * access to public repositories ccpp-framework, ccpp-physics and FMS (under http://www.github.com/NCAR)
 * access to private repositories FV3, NEMS, NEMSfv3gfs (under http://www.github.com/NCAR)
-* password-less GitHub access via https from Cheyenne (
+* password-less GitHub access via https from Cheyenne
 
 How to set up password-less GitHub access on Cheyenne
 * search the web for `git config credential.helper store` or `git config credential.helper cache`
@@ -30,7 +30,7 @@ How to set up password-less GitHub access on Cheyenne
 
 Instructions (on Cheyenne):
 * check out the latest version of ccpp-framework from http://www.github.com/NCAR/ccpp-framework
-* go to `ccpp-framework/test` and adjust the configuration file `regression_test_nemsfv3gfs_cheyenne.cfg`\
+* go to `ccpp-framework/test/nemsfv3gfs` and adjust the configuration file `regression_test_nemsfv3gfs_cheyenne.cfg`\
   (see documentation in `regression_test_nemsfv3gfs.py`)
 * load the git module via
 ```
@@ -42,8 +42,15 @@ source setenv_cheyenne.sh  # for csh/tcsh
 ```
 ./regression_test_nemsfv3gfs.py --config=regression_test_nemsfv3gfs_cheyenne.cfg
 ```
-* go for lunch or (recommended setting) a lunchtime run as running the tests will take some time
-* once the tests and the run are done, watch out for ... <span style="color:red">(work in progress)</span>
+* go for lunch or (recommended) a lunchtime run as running the tests will take some time
+* once the tests and the run are done, watch out for a line reading
+```
+REGRESSION TEST WAS SUCCESSFUL
+```
+or
+```
+REGRESSION TEST FAILED
+```
 
 ## Submit Pull Request
 
