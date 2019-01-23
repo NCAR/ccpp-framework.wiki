@@ -42,6 +42,8 @@ source setenv_cheyenne.sh  # for csh/tcsh
 ```
 ./regression_test_nemsfv3gfs.py --config=regression_test_nemsfv3gfs_cheyenne.cfg
 ```
+* go for lunch or (recommended setting) a lunchtime run as running the tests will take some time
+* once the tests and the run are done, watch out for ... <span style="color:red">(work in progress)</span>
 
 ## Submit Pull Request
 
