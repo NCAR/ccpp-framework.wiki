@@ -20,9 +20,28 @@ Coding should take place in a branch, or ideally, in a fork
 
 ### NEMSfv3gfs regression testing on Cheyenne (work in progress)
 Prerequisites:
-* access to public repositories ccpp-framework, ccpp-physics and FMS (all under http://www.github.com/NCAR)
-* access to private repositories FV3, NEMS, NEMSfv3gfs (all under http://www.github.com/NCAR)
-* password-less GitHub access via https from Cheyenne
+* access to public repositories ccpp-framework, ccpp-physics and FMS (under http://www.github.com/NCAR)
+* access to private repositories FV3, NEMS, NEMSfv3gfs (under http://www.github.com/NCAR)
+* password-less GitHub access via https from Cheyenne (
+
+How to set up password-less GitHub access on Cheyenne
+* search the web for `git config credential.helper store` or `git config credential.helper cache`
+* make sure to load the git module before making those changes: `module load git/2.10.2`
+
+Instructions (on Cheyenne):
+* check out the latest version of ccpp-framework from http://www.github.com/NCAR/ccpp-framework
+* go to `ccpp-framework/test` and adjust the configuration file `regression_test_nemsfv3gfs_cheyenne.cfg`\
+  (see documentation in `regression_test_nemsfv3gfs.py`)
+* load the git module via
+```
+. setenv_cheyenne.sh       # for bash
+source setenv_cheyenne.sh  # for csh/tcsh
+```
+* (recommended) start a screen session (see https://linuxize.com/post/how-to-use-linux-screen)
+* execute
+```
+./regression_test_nemsfv3gfs.py --config=regression_test_nemsfv3gfs_cheyenne.cfg
+```
 
 ## Submit Pull Request
 
