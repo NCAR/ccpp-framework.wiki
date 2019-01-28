@@ -51,6 +51,25 @@ or
 ```
 REGRESSION TEST FAILED
 ```
+* the compile logs and the output for the individual regression tests can be found in
+```
+$BASEDIR/rt_YYYYMMDDTHHMMSS/tests/log_$MACHINE.$COMPILER
+```
+where `$BASEDIR` is configured in the regression test config file described above, $MACHINE is the name of the system (_cheyenne_, _theia_, ...) and $COMPILER the configuration option _compiler_ in the regression test config file.
+
+**How to make adjustments and rerun the tests manually?**
+
+While most of the wonderful development made by ccpp-framework developers will pass the tests right away, it may occasionally be necessary to make adjustments and rerun the tests manually (instead of rerunning the script `regression_test_nemsfv3gfs.py`). This is the procedure:
+- locate the work directory `$WORKDIR=$BASEDIR/rt_YYYYMMDDTHHMMSS`, which is the top-level directory of the NEMSfv3gfs main repository
+- regression test run directories are located in `$WORKDIR/FV3_RT/rt_$$` where $$ stands for a unique PID
+- replace/update code as needed in the main repository or the submodules
+- change to `$BASEDIR/rt_YYYYMMDDTHHMMSS/tests` and execute
+```
+ACCNR=$ACCOUNT NEMS_COMPILER=$COMPILER RUNDIR_ROOT=$RUNDIR ./rt.sh -l $RTCONF 2>&1 | tee rt.log
+```
+where `$ACCOUNT` corresponds to the configuration option _account_ in the regression test config file, `$COMPILER` to , $RTCONF to the configuration option _config_, and `$RUNDIR` to `$BASEDIR/rt_YYYYMMDDTHHMMSS/FV3_RT`, or, for convience, to `$PWD/../FV3_RT` when executing `rt.sh` from `$BASEDIR/rt_YYYYMMDDTHHMMSS/tests`
+- this will create a new regression test directory `$WORKDIR/FV3_RT/rt_$$` (see `rt.log`)
+- it is also possible to manually run the compile command instead of executing `rt.sh`; however, this is more complicated as the compiler options may depend on which test is failing (contact a GMTB developer in this case)
 
 ## Submit Pull Request
 
