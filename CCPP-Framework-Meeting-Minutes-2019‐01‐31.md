@@ -20,7 +20,7 @@ subroutine name_of_subroutine1(...)
 ...
 ```
     - Steve will make changes to the PR that enable the first step (write converted metadata to separate file)
-    - whoever has time to look into the .md to documentation conversion and inclusion in the source code should do so and update the issue related to this PR (https://github.com/NCAR/ccpp-framework/issues/171)
+    - whoever has time to look into the .md to documentation conversion and inclusion in the source code should do so and update the issue related to this PR (https://github.com/NCAR/ccpp-framework/issues/171) - Grant was volunteered to do this
     - also need to manually convert GFS_typedefs.F90 and other host-model metadata for NEMSfv3gfs and SCM (Dom, Grant?)
 * any proposed changes and discussion that is relevant should be added to https://github.com/NCAR/ccpp-framework/issues/171
 * timeline: we want to have the NEMSfv3gfs metadata converted and parsed by the end of February (similar/shortly afterwards for SCM)
