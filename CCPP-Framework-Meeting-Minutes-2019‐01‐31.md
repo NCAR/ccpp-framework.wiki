@@ -11,14 +11,7 @@ How to most effectively convert old to new metadata and use new metadata in FV3/
     - instead of keeping new metadata in place, write to separate file with ending ".md" (i.e., xxx.F90 -> xxx.md)
     - will require a converter from .md to a format that doxygen can pretty-print (on a per-argument-table level) and that can be included in the source code via doxygen include statements; example:
         - xxx.md -> xxx_arg_table_name_of_subroutine1.xml, xxx_arg_table_name_of_subroutine2.xml, ...
-        - in Fortran code:
-```
-...
-!! \htmlinclude xxx_arg_table_name_of_subroutine1.xml
-!!
-subroutine name_of_subroutine1(...)
-...
-```
+        - in Fortran code: `!! \htmlinclude xxx_arg_table_name_of_subroutine1.xml`
     - Steve will make changes to the PR that enable the first step (write converted metadata to separate file)
     - whoever has time to look into the .md to documentation conversion and inclusion in the source code should do so and update the issue related to this PR (https://github.com/NCAR/ccpp-framework/issues/171) - Grant was volunteered to do this
     - also need to manually convert GFS_typedefs.F90 and other host-model metadata for NEMSfv3gfs and SCM (Dom, Grant?)
