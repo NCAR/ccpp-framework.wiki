@@ -30,6 +30,8 @@ Capgen interface
     * --version
     
 Travis management?
+* check the different triggers (new PRs, update of branches, ...)
+* how to trigger manually?
 
 Meeting on 2019-02-21: cancel
 
