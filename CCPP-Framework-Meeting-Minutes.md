@@ -1,4 +1,4 @@
-* [2019-04-11]no meeting (EGU)
+* [2019-04-11] no meeting (EGU)
 * [2019-04-04](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019‐04‐04)
 * [2019-03-28](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019‐03‐28)
 * [2019-03-21](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019‐03‐21)
