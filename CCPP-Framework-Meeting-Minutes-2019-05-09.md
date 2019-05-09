@@ -1,1 +1,1 @@
-PR/potential issue https://github.com/NCAR/ccpp-framework/pull/187
+Old metadata parser bugfix: https://github.com/NCAR/ccpp-framework/pull/187
