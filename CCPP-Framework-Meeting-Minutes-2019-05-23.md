@@ -29,7 +29,9 @@ Impact of delayed CCPP transition on our timeline for switching to the new metad
 Make GFS physics more portable:
     - remove DDTs from physics schemes
     - workaround: create GFS DDTs on the fly - does this make sense? does it work?
-    - better handling of times-plit and process-split physics (via SDF) will help to remove some interstitial schemes
+    - better handling of time-split and process-split physics (via SDF) will help to remove some interstitial schemes
+    - agreement on standard names across GFS, NCAR, and other physics suites
+    - Steve has been looking into whether we want to join NUOPC effort (https://docs.google.com/document/d/1XYi8jjo7QKI5kR3hbgNSsGvbAjLnVbAxGfwxyFpVzDg/edit#heading=h.ablr1czekyis)
 
 Unit conversion delivery by June
 - small set (even a trivial example) to demonstrate the capability
