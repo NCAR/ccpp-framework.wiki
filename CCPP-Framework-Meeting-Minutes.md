@@ -1,3 +1,4 @@
+* [2019-06-13] no meeting (WRF/MPAS workshop)
 * [2019-06-06](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019-06-06)
 * [2019-05-30](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019-05-30)
 * [2019-05-23](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019-05-23)
