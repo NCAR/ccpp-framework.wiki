@@ -9,6 +9,9 @@ CCPP usage at NCAR
     - how much code will be rolled into scheme, interstitial code, host model cap
     - new metadata: attribute "state variable", use intent information to infer whether it needs updating later or not
     - radical suggestion: force schemes to return tendencies and never update the state, gives full control to the suite designer - but requires buy-in from all physics developers
+    - index ordering MPAS is swapped compared to FV3: MPAS (k,i) versus FV3 (i,k) or WRF (i,k,j)
+        - cap_gen will handle this automatically
+    - vertical direction and vertical coordinate: we need to decide on the metadata standard to describe these
 
 Strategy for hosting physics in different repositories: ccpp-physics, sima-physics, plus additional separate repositories for schemes under heavy development (e.g. MG microphysics)
 - need to minimize duplication
