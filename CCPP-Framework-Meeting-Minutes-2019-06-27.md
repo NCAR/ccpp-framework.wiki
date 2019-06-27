@@ -15,4 +15,6 @@ How to progress with ccpp-framework development
 - what else needs to be done by GMTB for CCPP at EMC
     - coupled model: build system, correct interstitial code, different metadat, ...
     - new parameterizations
-
+- metadata, cap_gen, GFS data structures (how urgent?)
+    - removing the GFS data structures requires functionality from cap_gen
+    - it may be possible to change the memory layout on the host model side
