@@ -26,3 +26,7 @@ How to progress with ccpp-framework development
 - metadata, cap_gen, GFS data structures (how urgent?)
     - removing the GFS data structures requires functionality from cap_gen
     - it may be possible to change the memory layout on the host model side
+
+Recap of features in new cap_gen:
+- variables created by cap_gen are allocated in the right place and made persistent
+- time-split and process-split: if just listed in SDF one after the other, time-split is assumed
