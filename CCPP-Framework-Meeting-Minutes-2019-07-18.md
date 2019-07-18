@@ -35,3 +35,4 @@ Vertical direction and vertical coordinate
 - define "up" as against field of gravity
 - this will allow us to do the flipping
 - still not a solution for a vertical dimension: is it height based, pressure based, ...
+- is a hybrid pressure coordinate the de-facto standard?
