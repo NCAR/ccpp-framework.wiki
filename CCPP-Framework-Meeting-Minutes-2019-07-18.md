@@ -10,6 +10,7 @@ Constants / constants dictionary
 NCAR/CPF progress
 - Dave is in charge of making MPAS a CPF model and create a WRF suite in CPF
 - has already identified most of the standard names in GFS physics that are needed by WRF physics
+- working with Steve to generate a multi-model table of variables (standard names, ...), make this a webpage
 
 Vertical direction and vertical coordinate
 - we need to decide on the metadata standard to describe these
