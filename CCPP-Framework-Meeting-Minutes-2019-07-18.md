@@ -31,3 +31,4 @@ UFS now pointing to master branches of ccpp-framework and ccpp-physics on NCAR G
 
 Vertical direction and vertical coordinate
 - we need to decide on the metadata standard to describe these
+- this needs to be an attribute of each 3-dim variable, use a default "bottom_up"
