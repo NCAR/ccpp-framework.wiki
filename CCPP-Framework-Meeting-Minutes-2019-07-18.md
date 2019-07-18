@@ -33,3 +33,5 @@ Vertical direction and vertical coordinate
 - we need to decide on the metadata standard to describe these
 - this needs to be an attribute of each 3-dim variable, use a default "bottom_up"
 - define "up" as against field of gravity
+- this will allow us to do the flipping
+- still not a solution for a vertical dimension: is it height based, pressure based, ...
