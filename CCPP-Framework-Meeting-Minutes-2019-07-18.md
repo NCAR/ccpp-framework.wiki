@@ -12,5 +12,22 @@ NCAR/CPF progress
 - has already identified most of the standard names in GFS physics that are needed by WRF physics
 - working with Steve to generate a multi-model table of variables (standard names, ...), make this a webpage
 
+Other CCPP efforts
+- NOAA chemistry
+    - GSD-CHEM runs through coupler and comes into FV3 via cplchm 
+    - Haiqin and Georg have a project to put some of this chemistry into CCPP and run it inside FV3
+    - is there any coordination with NCAR's chemistry efforts - no
+- NCAR NUOPC-CCPP cap: hurricane supplemental project for Steve, but money hasn't come in yet
+- RRTMGP: 
+
+Namelist support:
+- something that we need to tackle soon
+
+UFS now pointing to master branches of ccpp-framework and ccpp-physics on NCAR GitHub
+- is this a problem, do we need to change this, i.e. move it elsewhere (not under NSF control)?
+- would escomp be a good place?
+- do they need to point to a different branch, or to their own institutional fork?
+- still the official master will have to be compatible UFS
+
 Vertical direction and vertical coordinate
 - we need to decide on the metadata standard to describe these
