@@ -1,4 +1,5 @@
-* [2019-07-11](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019-07-11)
+* [2019-07-18](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019-07-18)
+* [2019-07-11] no meeting
 * [2019-07-04] no meeting (Independence Day)
 * [2019-06-27](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019-06-27)
 * [2019-06-20] no meeting
