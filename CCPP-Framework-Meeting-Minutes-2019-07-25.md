@@ -27,3 +27,7 @@ Upcoming work:
 - namelist variables and suite definition files
 - how to make this work with different models
 - use SDF and scheme metadata to inform the model
+
+AMS Boston January 2020:
+- NWP conference with session on physics interoperability
+- would be great to have NCAR (MMM, CGD?) to present there
