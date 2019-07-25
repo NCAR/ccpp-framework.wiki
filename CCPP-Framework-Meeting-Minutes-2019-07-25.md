@@ -10,6 +10,8 @@ EMC debrief:
 - got the clear to go to convert to the new metadata
 - we asked for being on gerrit code reviews
 - shared responsibility of regression testing: EMC only operational code, we pick up IPD-vs-CCPP repro tests as Tier 2 on Cheyenne (and maybe more? GNU? tests that EMC decides to drop?)
+- CGD has different test categories of what to run how often
+    - the challenge is how to fix code retrospectively
 
 Metadata conversion:
 - use ccpp_prebuild.py which resorts to the new metadata parser when encountering a new metadata format (on a file-by-file basis)
