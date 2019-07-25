@@ -12,6 +12,7 @@ EMC debrief:
 - shared responsibility of regression testing: EMC only operational code, we pick up IPD-vs-CCPP repro tests as Tier 2 on Cheyenne (and maybe more? GNU? tests that EMC decides to drop?)
 - CGD has different test categories of what to run how often
     - the challenge is how to fix code retrospectively
+- EMC considering themselves as responsible for the operational/pre-operational code only, research should be tested/maintained by someone else
 
 Metadata conversion:
 - use ccpp_prebuild.py which resorts to the new metadata parser when encountering a new metadata format (on a file-by-file basis)
