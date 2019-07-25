@@ -21,3 +21,8 @@ Metadata conversion:
 - two issues with the metadata converter version:
     - optional comes back as True if optional = F is in attribute list (Steve will look at this, too)
     - standard names are converted to lowercase (the new version already preserves the case, ok)
+
+Upcoming work:
+- namelist variables and suite definition files
+- how to make this work with different models
+- use SDF and scheme metadata to inform the model
