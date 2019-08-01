@@ -14,4 +14,7 @@ CCPP-CPF migration at NCAR:
 - MPAS folks now working on one MPAS-WRF suite
 
 Standard names:
-- 
+- ... 5 minutes of trying to figure out presentations in goto meeting ...
+- extracted all standard names from GFS_typedefs.F90 to see how those can be used for the YSU PBL scheme in MPAS
+    - targeting the 2D version of the scheme
+    - mapping from current standard names
