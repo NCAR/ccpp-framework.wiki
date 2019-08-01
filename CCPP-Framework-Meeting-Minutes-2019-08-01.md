@@ -21,4 +21,5 @@ Standard names:
 - the standard names should also be used for netCDF output etc, hence follow-up processes will rely on these
     - this is a requirement for CCPP informing the host model about diagnostics to output
 - may need the capability to convert a standard name into a netCDF variable name if not provided by user
-- standards for netCDF output are CMIP/CORDEX names, but these are for climate and don't really make much sense
+- standards for netCDF output are CMIP/CORDEX names, but these are for climate and don't really make much sense for other applications
+- CCPP to provide a library that translates CCPP standard names into output names for different applications/standards (CMIP, CORDEX, MET, UPP, ...) - can be an external repository/tool
