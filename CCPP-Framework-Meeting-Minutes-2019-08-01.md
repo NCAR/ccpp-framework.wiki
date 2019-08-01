@@ -1,0 +1,14 @@
+Metadata conversion
+- all typedefs in FV3 now converted, also one scheme
+- uses new metadata parser and converts to old metadata format
+- workaround to compose the full name of the variable as it is available from the host model, this information is now in the `ccpp_prebuild_config.py`
+- next to convert schemes (should be straightforward)
+- what about dimensions `Model%levr+1`? convert to `Model%levrp1` (`= Model%levr+1`)
+- for the moment new metadata parser is used only for parsing the metadata file
+- a follow-up step will be to also parse the Fortran code and fix the inconsistencies between metadata and Fortran
+- need to bring in updates of metadata parser code and make sure it still works
+    - this metadata parser will help creating metadata templates from plain Fortran
+
+CCPP-CPF migration at NCAR:
+- MPAS folks now working on one MPAS-WRF suite
+- 
