@@ -18,3 +18,4 @@ Standard names:
 - extracted all standard names from GFS_typedefs.F90 to see how those can be used for the YSU PBL scheme in MPAS
     - targeting the 2D version of the scheme, mapping from current standard names (derive from others if needed)
 - the community needs a defined list of names, and how this list will be governed
+- the standard names should also be used for netCDF output etc, hence follow-up processes will rely on these
