@@ -1,3 +1,4 @@
+* [2019-08-08] no meeting (EPIC workshop and CESM tutorial)
 * [2019-08-01](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019-08-01)
 * [2019-07-25](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019-07-25)
 * [2019-07-18](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019-07-18)
