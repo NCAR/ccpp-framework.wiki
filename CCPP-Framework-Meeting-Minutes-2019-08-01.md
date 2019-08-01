@@ -19,3 +19,4 @@ Standard names:
     - targeting the 2D version of the scheme, mapping from current standard names (derive from others if needed)
 - the community needs a defined list of names, and how this list will be governed
 - the standard names should also be used for netCDF output etc, hence follow-up processes will rely on these
+- may need the capability to convert a standard name into a netCDF variable name if not provided by user
