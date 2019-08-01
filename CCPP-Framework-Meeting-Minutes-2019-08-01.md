@@ -26,3 +26,4 @@ Standard names:
 - HDF5 had the capability of aliases - did netCDF incorporate this?
 - ...
 - need to keep these issue separate: (1) standard names and their governance, (2) if and if so, how to standardize output names of diagnostic variables coming from the CCPP that the host model does not know about
+   - haven't agreed yet on whether to keep expanding standard names or adopt families of standard names in conjunction with attributes
