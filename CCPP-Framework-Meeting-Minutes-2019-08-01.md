@@ -8,7 +8,10 @@ Metadata conversion
 - a follow-up step will be to also parse the Fortran code and fix the inconsistencies between metadata and Fortran
 - need to bring in updates of metadata parser code and make sure it still works
     - this metadata parser will help creating metadata templates from plain Fortran
+    - do this as step 2 after step 1 (convert all schemes to new metadata standard) is completed
 
 CCPP-CPF migration at NCAR:
 - MPAS folks now working on one MPAS-WRF suite
+
+Standard names:
 - 
