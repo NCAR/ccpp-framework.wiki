@@ -23,3 +23,4 @@ Standard names:
 - may need the capability to convert a standard name into a netCDF variable name if not provided by user
 - standards for netCDF output are CMIP/CORDEX names, but these are for climate and don't really make much sense for other applications
 - CCPP to provide a library that translates CCPP standard names into output names for different applications/standards (CMIP, CORDEX, MET, UPP, ...) - can be an external repository/tool?
+- HDF5 had the capability of aliases - did netCDF incorporate this?
