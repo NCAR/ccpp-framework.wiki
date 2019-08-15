@@ -25,4 +25,4 @@ Standard names
     - Steve to get started with it
     - the repository/website will allow feedback (GitHub issues page)
 - standardization of families: lean on grib standard (has families)? or ignore on purpose?
-- future work: define grib code table so that CCPP variables can easily be identified in/converted to grib variables
+- future work: define grib code table so that CCPP variables can easily be identified in/converted to grib variables (for a subset?)
