@@ -11,5 +11,5 @@ Standard names
     - layer? level? interface? midpoint? cell average?
     - seek input from scientists
     - look at CF discussion pages as well
-    - formula terms
+    - formula terms should be in the metadata
     - straw-man to go out to scientists: "interface" + "layer" (with additional qualification midpoint/average?), or "interface" + "midpoint + "cell average" (with documented alias "layer")
