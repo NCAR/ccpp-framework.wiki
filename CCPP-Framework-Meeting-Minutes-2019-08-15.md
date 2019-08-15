@@ -14,6 +14,7 @@ Standard names
     - formula terms should be in the metadata
     - straw-man to go out to scientists: "interface" + "layer" (with additional qualification midpoint/average?), or "interface" + "midpoint + "cell average" (with documented alias "layer")
     - still need to define and standardize the variable families
+    - Steve to talk to CGD folks, Dave to MMM folks, Ligia to Jack/Moorthi; all: Friday August 23 at PI call
 - **TODO** FV3 cleanup:
     - vertical_dimension_plus_one --> vertical_interface_dimension
     - horizontal_dimension --> horizontal_loop_extent, ix -> im
