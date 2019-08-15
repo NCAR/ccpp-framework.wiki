@@ -13,3 +13,4 @@ Standard names
     - look at CF discussion pages as well
     - formula terms should be in the metadata
     - straw-man to go out to scientists: "interface" + "layer" (with additional qualification midpoint/average?), or "interface" + "midpoint + "cell average" (with documented alias "layer")
+    - still need to define and standardize the variable families
