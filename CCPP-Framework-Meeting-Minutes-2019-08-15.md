@@ -12,5 +12,4 @@ Standard names
     - seek input from scientists
     - look at CF discussion pages as well
     - formula terms
-    - straw-man to go out to scientists: "interface" + "layer" (with additional qualification midpoint/average?)
-    - 
+    - straw-man to go out to scientists: "interface" + "layer" (with additional qualification midpoint/average?), or "interface" + "midpoint + "cell average" (with documented alias "layer")
