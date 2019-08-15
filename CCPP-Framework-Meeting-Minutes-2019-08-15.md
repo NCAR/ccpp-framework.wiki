@@ -26,3 +26,4 @@ Standard names
     - the repository/website will allow feedback (GitHub issues page)
 - standardization of families: lean on grib standard (has families)? or ignore on purpose?
 - future work: define grib code table so that CCPP variables can easily be identified in/converted to grib variables (for a subset?)
+- future work, in general: provide mapping to other standards
