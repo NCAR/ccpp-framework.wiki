@@ -24,3 +24,4 @@ Standard names
     - initially based on xml -> convert to html
     - Steve to get started with it
     - the repository/website will allow feedback (GitHub issues page)
+- standardization of families: lean on grib2 standard (has families)? or ignore on purpose?
