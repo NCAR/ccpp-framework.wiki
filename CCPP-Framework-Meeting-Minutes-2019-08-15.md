@@ -22,3 +22,5 @@ Standard names
 - Where to put the list of standard names?
     - new repository (organization-independent)
     - initially based on xml -> convert to html
+    - Steve to get started with it
+    - the repository/website will allow feedback (GitHub issues page)
