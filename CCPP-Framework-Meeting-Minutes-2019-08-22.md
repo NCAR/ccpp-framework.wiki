@@ -18,4 +18,4 @@ WRF-MPAS-GFS physics interoperability:
     - in the past, we had discussions that these combined arrays would be constructed based on information in the metadata
 - todo: open issues on ccpp-framework
     - schemes that take constituent arrays with host models that don't have those arrays
-    - 
+    - is this a real problem? none of the models we are working with now/in the near future has this problem
