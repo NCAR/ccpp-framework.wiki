@@ -29,4 +29,4 @@ WRF-MPAS-GFS physics interoperability:
 Standard names discussion (cont'd):
 - chemistry folks ok with "interface" and "layer", "level" was termed to be too ambiguous
 - "layer" is the default for a 3-d variable, if not need to decorate with "interface", "at_lowest_model_level", ...
-- dimensions should follow this terminology
+- dimensions should follow this terminology: "vertical_layer_dimension", "vertical_interface_dimension"
