@@ -12,3 +12,5 @@ WRF-MPAS-GFS physics interoperability:
 - will start with the version that in in WRF-MPAS, not with what is in ccpp-physics today
     - this version has one horizontal dimension and one vertical dimension
     - needs starting and ending for horizontal dimension
+- in ccpp_prebuild.py, optional arguments are used to pass the available data (e.g. temperature or potential_temperature) to the scheme
+- another option would be to augment the SDF and add information about optional arguments in there (instead of ccpp_prebuild.py)
