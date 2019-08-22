@@ -25,3 +25,7 @@ WRF-MPAS-GFS physics interoperability:
     - in addition, there are some scientific questions (related to cloud ice/water and longwave/shortwave radiation fields)
 - do we really want to have two different versions in ccpp-physics? can we agree on a common core and move the rest to model-specific interstitials? this is our first study problem
 - Thompson would be easier but that is not in the targeted MPAS suite to port to CCPP first
+
+Standard names discussion (cont'd):
+- chemistry folks ok with "interface" and "layer", "level" was termed to be too ambiguous
+- 
