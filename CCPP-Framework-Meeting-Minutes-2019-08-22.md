@@ -14,3 +14,5 @@ WRF-MPAS-GFS physics interoperability:
     - needs starting and ending for horizontal dimension
 - in ccpp_prebuild.py, optional arguments are used to pass the available data (e.g. temperature or potential_temperature) to the scheme
 - another option would be to augment the SDF and add information about optional arguments in there (instead of ccpp_prebuild.py)
+- what about a host model that doesn't have combined tracer arrays
+    - in the past, we had discussions that these combined arrays would be constructed based on information in the metadata
