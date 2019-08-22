@@ -18,7 +18,8 @@ WRF-MPAS-GFS physics interoperability:
     - in the past, we had discussions that these combined arrays would be constructed based on information in the metadata
 - todo: open issues on ccpp-framework
     - schemes that take constituent arrays with host models that don't have those arrays
-    - is this a real problem? none of the models we are working with now/in the near future has this problem
+        - is this a real problem? none of the models we are working with now/in the near future has this problem
     - CCPP constants / constant values for a model run:
         - prebuild system could create a parameter file accessible by both the host model and the physics
         - especially useful for handling constituent arrays
+    - in addition, there are some scientific questions (related to cloud ice/water and longwave/shortwave radiation fields)
