@@ -6,3 +6,6 @@ WRF-MPAS-GFS physics interoperability:
 - Dave and Chunxi looked at the code diffs and identified places that need to be combined (fields needed by WRF-MPAS not in GFS version and vice versa)
 - fields with different units, some fields (tracers) in one big array versus split out
 - temperature versus potential temperature
+- demonstration deadlines coming up soon - when?
+    - portability aspect of YSU scheme to GFS is not in a critical path
+    - but portability to CESM early/mid September
