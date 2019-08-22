@@ -23,3 +23,5 @@ WRF-MPAS-GFS physics interoperability:
         - prebuild system could create a parameter file accessible by both the host model and the physics
         - especially useful for handling constituent arrays
     - in addition, there are some scientific questions (related to cloud ice/water and longwave/shortwave radiation fields)
+- do we really want to have two different versions in ccpp-physics? can we agree on a common core and move the rest to model-specific interstitials? this is our first study problem
+- Thompson would be easier but that is not in the targeted MPAS suite to port to CCPP first
