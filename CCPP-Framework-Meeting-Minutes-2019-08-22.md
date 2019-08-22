@@ -1,0 +1,6 @@
+Updates:
+- Steve wrote a new tool that analyzes a Fortran file and creates a prototype of the metadata file
+
+WRF-MPAS-GFS physics interoperability:
+- both WRF-MPAS and GFS have YSU
+- Dave and Chunxi looked at the code diffs and identified places that need to be combined (fields needed by WRF-MPAS not in GFS version and vice versa)
