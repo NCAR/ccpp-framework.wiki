@@ -16,3 +16,6 @@ WRF-MPAS-GFS physics interoperability:
 - another option would be to augment the SDF and add information about optional arguments in there (instead of ccpp_prebuild.py)
 - what about a host model that doesn't have combined tracer arrays
     - in the past, we had discussions that these combined arrays would be constructed based on information in the metadata
+- todo: open issues on ccpp-framework
+    - schemes that take constituent arrays with host models that don't have those arrays
+    - 
