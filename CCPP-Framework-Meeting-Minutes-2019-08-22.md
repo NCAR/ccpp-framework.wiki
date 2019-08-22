@@ -8,7 +8,7 @@ WRF-MPAS-GFS physics interoperability:
 - temperature versus potential temperature
 - demonstration deadlines coming up soon - when?
     - portability aspect of YSU scheme to GFS is not in a critical path
-    - but portability to CESM early/mid September
+    - but portability to CESM early/mid September (when YSU needs to run through CCPP in MPAS)
 - will start with the version that in in WRF-MPAS, not with what is in ccpp-physics today
     - this version has one horizontal dimension and one vertical dimension
     - needs starting and ending for horizontal dimension
