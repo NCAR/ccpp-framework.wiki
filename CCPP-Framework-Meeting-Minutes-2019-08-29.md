@@ -2,6 +2,9 @@ Updates:
 - new repository for technical documentation of CCPP to move ccpp-framework/doc out of the repository
     - this documentation is not just ccpp-framework related, but includes documentation of FV3, SCM, ...
     - if there is documentation purely related to ccpp-framework, this should be kept separate?
+- a ccpp-compliant MYJ scheme has been developed by Qingfu Liu from EMC
+    - this version is as close as possible to the original code and uses CCPP wrappers around it
+    - the original code contains constructs that CCPP doesn't allow, but just rewriting these parts is not an ideal solution either
 
 Discussion:
 - ccpp-framework code (CMakeLists.txt) still contains host-model specific information
