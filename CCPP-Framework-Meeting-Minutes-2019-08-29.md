@@ -9,7 +9,6 @@ Discussion:
 - need to align our standard names and constants with other groups in the UFS and outside, recently got invited to engage with ESPC SCE (what does the SCE acronym stand for?)
 
 Standard names:
-- Steve will create a pull request to ccpp-framework with Dave's list of standard names
-    - alternatively publish on DTC webpage?
-    - or add to new ccpp-doc repository?
+- Steve will create a pull request to publish Dave's list of standard names
+    - this will go to a subdirectory standard_names in the new ccpp-docs repository
     - this is in xml format and it comes with a converter to html
