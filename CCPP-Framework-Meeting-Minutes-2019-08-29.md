@@ -13,11 +13,19 @@ Updates:
     - using marble requires changing all schemes and the ccpp-framework
     - then clean up all the schemes to use the new tool
     - this needs to be a coordinated effort with WRF and MPAS
+- we now have a CCPP prebuild out of source build to accommodate parallel cmake builds
+- we now have a metadata2html converter that converts a single file at a time
+    - create a batch process using ccpp_prebuild.py with an additional flag
 
 Discussion:
 - ccpp-framework code (CMakeLists.txt) still contains host-model specific information
 - once we have documentation for CCPP and MPAS, do we want to combine this with the existing documentation?
 - need to align our standard names and constants with other groups in the UFS and outside, recently got invited to engage with ESPC SCE (what does the SCE acronym stand for?)
+- for the December UFS release, do we go with ccpp_prebuild.py or cap_gen.py?
+    - will cap_gen.py be ready by then?
+    - lots of functionality is there, but there are bugs and we need time to fix them?
+    - this would require cleaning up the Fortran code to match with the standard/metadata as enforced by cap_gen
+    - most likely we will go with ccpp_prebuild.py
 
 Standard names:
 - Steve will create a pull request to publish Dave's list of standard names
