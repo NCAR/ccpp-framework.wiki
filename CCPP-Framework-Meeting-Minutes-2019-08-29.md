@@ -12,3 +12,4 @@ Standard names:
 - Steve will create a pull request to ccpp-framework with Dave's list of standard names
     - alternatively publish on DTC webpage?
     - or add to new ccpp-doc repository?
+    - this is in xml format and it comes with a converter to html
