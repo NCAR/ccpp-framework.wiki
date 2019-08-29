@@ -7,6 +7,11 @@ Updates:
     - the original code contains constructs that CCPP doesn't allow, but just rewriting these parts is not an ideal solution either
     - efforts to clean up the code should be coordinated with the WRF community
     - would it be better to keep the original code (even if it violates the CCPP requirements) until someone rewrites the scheme completely, instead of taking these intermediate steps?
+- general: how to enforce standards such as no stdout/stderr in the absence of a better mechanism for logging
+    - we need to decide if what we want to implement
+    - one possibility is marble, which has a error handler
+    - using marble requires changing all schemes and the ccpp-framework
+    - then clean up all the schemes to use the new tool
 
 Discussion:
 - ccpp-framework code (CMakeLists.txt) still contains host-model specific information
