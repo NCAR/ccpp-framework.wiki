@@ -6,7 +6,7 @@ Updates:
     - this version is as close as possible to the original code and uses CCPP wrappers around it
     - the original code contains constructs that CCPP doesn't allow, but just rewriting these parts is not an ideal solution either
     - efforts to clean up the code should be coordinated with the WRF community
-    - would it be better to keep the original code (even if it violates the CCPP requirements) until someone rewrites the scheme completely
+    - would it be better to keep the original code (even if it violates the CCPP requirements) until someone rewrites the scheme completely, instead of taking these intermediate steps?
 
 Discussion:
 - ccpp-framework code (CMakeLists.txt) still contains host-model specific information
