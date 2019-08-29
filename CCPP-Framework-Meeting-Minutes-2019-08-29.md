@@ -13,4 +13,5 @@ Standard names:
     - this will go to a subdirectory standard_names in the new ccpp-docs repository
     - this is in xml format and it comes with a converter to html
     - can use ccpp-docs issue page for discussions around standard names
-    - in the future, these dictionaries could be split into chemistry, physics, ... but need to avoid conflicts
+- in the future, these dictionaries could be split into chemistry, physics, ... but need to avoid conflicts
+- create a tool to check if standard names used are in the standard_names dictionary, spit out warnings if not
