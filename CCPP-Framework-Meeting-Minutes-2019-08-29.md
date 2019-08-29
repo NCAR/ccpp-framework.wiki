@@ -5,6 +5,7 @@ Updates:
 - a ccpp-compliant MYJ scheme has been developed by Qingfu Liu from EMC
     - this version is as close as possible to the original code and uses CCPP wrappers around it
     - the original code contains constructs that CCPP doesn't allow, but just rewriting these parts is not an ideal solution either
+    - efforts to clean up the code should be coordinated with the WRF community
 
 Discussion:
 - ccpp-framework code (CMakeLists.txt) still contains host-model specific information
