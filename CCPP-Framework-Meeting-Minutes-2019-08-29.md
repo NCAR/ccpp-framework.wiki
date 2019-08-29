@@ -12,6 +12,7 @@ Updates:
     - one possibility is marble, which has a error handler
     - using marble requires changing all schemes and the ccpp-framework
     - then clean up all the schemes to use the new tool
+    - this needs to be a coordinated effort with WRF and MPAS
 
 Discussion:
 - ccpp-framework code (CMakeLists.txt) still contains host-model specific information
