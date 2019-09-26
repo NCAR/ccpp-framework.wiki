@@ -20,7 +20,7 @@
 - we will try to avoid sixt.py - test Python version using try: ... except: ... to figure it out
 - make capgen compatible with Python 2 & 3 by end of December 2019, don't worry about ccpp_prebuild
 - toy host model used now for testing in capgen uses patterned arrays to give hints on where something might have gone wrong
-- use GMTB SCM has another host model for testing
+- Use GMTB SCM has another host model for testing, similar to the NEMSfv3gfs test? Or move this out to somewhere else?
 
 3. Move technical documentation out of ccpp-framework
 
