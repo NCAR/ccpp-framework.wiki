@@ -29,3 +29,4 @@
 - need gmtb/develop and master branches for ccpp-doc
 - tag future releases (for older releases can use tag in ccpp-framework)
 - need to have latest documentation for both master and gmtb/develop online
+- Use GitHub functionality github.io? Better use pointers from DTC website for all branches that we document: latest release, master, gmtb/develop, ...
