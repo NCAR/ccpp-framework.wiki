@@ -13,3 +13,7 @@
 - Can we test the existing system tests for capgen with ccpp_prebuild? Does it make sense? Is there additional functionality needed?
 
 2. Transition to capgen: what is needed for FV3?
+
+- create a branch in NCAR ccpp-framework: feature/capgen
+- improve/add tests on this branch, don't worry about ccpp_prebuild.py
+
