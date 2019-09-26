@@ -19,3 +19,6 @@
 - side note: need to transition to Python 3 asap - Python 2 will be history by end of 2020; need to take into account how quickly EMC, NCO, NRL etc. will be moving over
 - we will try to avoid sixt.py - test Python version using try: ... except: ... to figure it out
 - make capgen compatible with Python 2 & 3 by end of December 2019, don't worry about ccpp_prebuild
+
+3. Move technical documentation out of ccpp-framework
+
