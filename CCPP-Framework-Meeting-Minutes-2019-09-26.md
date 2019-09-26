@@ -1,5 +1,8 @@
 ## Updates:
 
+- All ccpp-physics, FV3 and SCM are using the new metadata format
+- NEPTUNE will follow when updating their one-year old ccpp-framework/physics code
+
 ## Discussion:
 
 ### 1. Framework testing project (HSupp)
