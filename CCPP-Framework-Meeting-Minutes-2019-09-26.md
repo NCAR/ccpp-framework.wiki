@@ -28,3 +28,4 @@
 ### 3. Move technical documentation out of ccpp-framework
 - need gmtb/develop and master branches for ccpp-doc
 - tag future releases (for older releases can use tag in ccpp-framework)
+- need to have latest documentation for both master and gmtb/develop online
