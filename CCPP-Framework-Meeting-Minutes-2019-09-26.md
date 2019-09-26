@@ -16,4 +16,5 @@
 
 - create a branch in NCAR ccpp-framework: feature/capgen
 - improve/add tests on this branch, don't worry about ccpp_prebuild.py
+- side note: need to transition to Python 3 asap - Python 2 will be history by end of 2020
 
