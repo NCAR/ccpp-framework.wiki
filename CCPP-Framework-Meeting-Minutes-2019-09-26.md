@@ -5,7 +5,8 @@
 
 - EMC was also asking about how we test CCPP outside FV3
 - Steve has some tests - definitely more than the unit tests that ccpp-framework has now
-- incremental testing needed: unit testing, testing with physics, test on multiple platforms / with multiple compilers
-- current Travis tests are for validating XML files and test basic functionality with the dynamic build
-- can use Python testing framework
-- use Pylint (with exceptions)?
+- Incremental testing needed: unit testing, testing with physics, test on multiple platforms / with multiple compilers
+- Current Travis tests are for validating XML files and test basic functionality with the dynamic build
+- Can use Python testing framework
+- Use Pylint (with exceptions)?
+- Can we test the existing system tests for capgen with ccpp_prebuild? Does it make sense? Is there additional functionality needed?
