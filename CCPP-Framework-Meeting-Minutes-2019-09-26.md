@@ -26,3 +26,5 @@
 - Use GMTB SCM has another host model for testing, similar to the NEMSfv3gfs test? But these tests are run anyway as part of the host model regression tests
 
 ### 3. Move technical documentation out of ccpp-framework
+- need gmtb/develop and master branches for ccpp-doc
+- tag future releases (for older releases can use tag in ccpp-framework)
