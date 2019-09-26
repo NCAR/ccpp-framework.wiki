@@ -1,6 +1,7 @@
 ### Updates:
 
 ### Discussion:
+
 1. Framework testing project (HSupp)
 
 - EMC was also asking about how we test CCPP outside FV3
@@ -10,3 +11,5 @@
 - Can use Python testing framework
 - Use Pylint (with exceptions)?
 - Can we test the existing system tests for capgen with ccpp_prebuild? Does it make sense? Is there additional functionality needed?
+
+2. Transition to capgen: what is needed for FV3?
