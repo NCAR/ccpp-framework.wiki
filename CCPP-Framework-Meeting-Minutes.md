@@ -1,3 +1,4 @@
+* [2019-10-03](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019-10-03)
 * [2019-09-26](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2019-09-26)
 * [2019-09-19] no meeting
 * [2019-09-12] no meeting
