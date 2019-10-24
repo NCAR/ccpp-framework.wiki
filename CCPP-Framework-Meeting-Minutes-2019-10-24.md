@@ -10,5 +10,11 @@
 * UFS release:  most codes are now on GitHub public repos
 * * [https://github.com/ufs-community/ufs](https://github.com/ufs-community/ufs) has a wiki with info, no code, application repositories
 * * umbrella repositories, getting close to a release branch creation
+* * ccpp will have a few more commits, ccpp will also have a release (with SCM)
+
+* NRL/NCAR/GSD meeting (Nov 5-6)
+* * agenda being developed
+* * capgen/status - needs some planning with Steve, Dom, Grant - after the UFS release
+* * 
 
 
