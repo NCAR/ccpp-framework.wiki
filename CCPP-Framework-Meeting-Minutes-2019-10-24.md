@@ -1,0 +1,6 @@
+* SIP planning process - spreadsheet for proposed work, then a 3-page "letter of intent", then a RFP/proposal
+* DTC has an umbrella topic/3-pager for on-going work
+* CCPP framework advancement is one topic (new work)
+* * NUOPC component work, GPUs
+* * usability improvements for physics developers (search capability, suite analysis tools)
+* * building a user interface
