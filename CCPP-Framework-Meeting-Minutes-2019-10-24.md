@@ -7,3 +7,8 @@
 
 * Testing framework - Julie is writing tests, finding bugs(!), working through a process for issue/pr/fix
 
+* UFS release:  most codes are now on GitHub public repos
+* * [https://github.com/ufs-community/ufs](https://github.com/ufs-community/ufs) has a wiki with info, no code, application repositories
+* * umbrella repositories, getting close to a release branch creation
+
+
