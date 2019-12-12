@@ -1,5 +1,5 @@
 Agenda:
-- discussion/update on outputting diagnostic variables from physics
+- discussion/update on outputting diagnostic variables from physics (no time left...)
 - discussion on how to handle redundancy between suite definition file and model namelist
 
 Suite definition files and model namelists:
