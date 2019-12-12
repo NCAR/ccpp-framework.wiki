@@ -1,3 +1,10 @@
 Agenda:
 - discussion/update on outputting diagnostic variables from physics
 - discussion on how to handle redundancy between suite definition file and model namelist
+
+Suite definition files and model namelists:
+- choosing physics schemes is responsibility of the suite definition file, but changing the number of tracers (e.g. turning graupel on or off) is a runtime configuration that affects both the host model and the physics
+
+Misc:
+- move towards using the project board for ccpp-framework
+
