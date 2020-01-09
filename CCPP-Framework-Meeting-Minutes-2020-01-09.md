@@ -1,6 +1,7 @@
 Is a single `_init` routine enough to handle restart complexity?
 - Do we need another phase to distinguish between coldstarts and warmstarts?
 - Should physics manage restart information for the suite?
+- Knowing whether a field is required as input for restarts (but not for coldstarts, for example) is valuable information
 
 Transitioning to cap_gen.py with UFS - possible until end of June 2020? Stumbling blocks:
 - handling of blocked data structure and accessing all blocks at once
