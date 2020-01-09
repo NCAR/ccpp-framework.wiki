@@ -15,3 +15,4 @@ Transitioning to cap_gen.py with UFS - possible until end of June 2020? Stumblin
 Chemistry requirements update:
 - runtime-configurable constituent arrays
 - needs to be at the same time when parsing/processing namelist information
+- could produce a CCPP metadata file (or a Fortran namelist file) with `cap_gen.py`
