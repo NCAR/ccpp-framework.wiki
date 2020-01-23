@@ -17,3 +17,6 @@
         - `horizontal_dimension` in `_init` and `_final`, `horizontal_loop_extent` in `_run`
         - `cap_gen.py` will recognize the existing `_finalize` routines
         - metadata parser and Fortran syntax parser to fix all the inconsistencies between them
+
+- Other issues:
+    - How to compute data from other variables where the calculation depends on the host model? For example, the calculation of geopotential height depends on the vertical coordinate of the dycore (Lagrangian, ...)
