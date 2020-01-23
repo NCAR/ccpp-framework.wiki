@@ -1,3 +1,5 @@
+* [2020-01-23](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2020-01-23)
+* [2020-01-16] no meeting (AMS 2020)
 * [2020-01-09](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2020-01-09)
 * [2020-01-02] no meeting
 * [2019-12-26] no meeting
