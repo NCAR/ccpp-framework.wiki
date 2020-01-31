@@ -32,7 +32,7 @@ SDF and namelist redundancy:
   type = real
   kind = kind_phys
   intent = in
-  `optional = T`
-  `default_value = 50`
-  `valid_values = (0 .. 100)`
+  optional = T
+  default_value = 50
+  valid_values = (0 .. 100)
 ```
