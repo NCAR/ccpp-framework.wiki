@@ -13,3 +13,16 @@ Runtime reading of namelists in parameterizations
 
 Level of expensiveness of CCPP checking etc
 - Do we need to define how expensive CCPP can/should be depending on the checking level (debug, info, ...)
+
+CCPP NUOPC generator
+- CISL has money to do some GPU work on CCPP (Steve to meet with them)
+- Steve's project does not have a deliverable for the NUOPC cap prototype, but would like to do it
+- What is discussed above (namelists etc) will help this effort
+- Should we come up with a new proposal that includes the NOAA chemistry people to fund this work?
+    - note: CARMA microphysics package (which has chemistry aspects) will be implemented by NCAR, funded by NOAA
+
+Blocked data structures in init/finalize routines
+- substitute `ccpp_block_number` to with `:` in auto-generated static caps?
+- Steve will create a test for this, we need to check that this is supported by all compilers
+- this will cause problems: how to declare the dimensions in the variable declaration inside the subroutine
+- better: use `horizontal_dimension` for `_init` and `_finalize` etc., the run routine uses `horizontal_loop_extent`; the auto-generated cap will recast a variable `A(:)%B(:,:,:)` to `C(:,:,:)` where the horizontal dimension is set correctly
