@@ -4,4 +4,10 @@
 ```
   <scheme run_if=run_var_standard_name>scheme_name</scheme>
 ```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Another proposed syntax would be to add a new tag which could surround one or more schemes:
+```
+  <execute test="run_var_standard_name" default=".false." >
+    <scheme>scheme_name</scheme>
+  </execute>
+```
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This adds complexity and uncertainty (is this scheme run or not?) to the suite definition file but may prevent a combinatoric explosion of SDFs. Thoughts?
