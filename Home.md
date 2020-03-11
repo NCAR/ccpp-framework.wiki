@@ -7,7 +7,7 @@ The Developmental Testbed Center (DTC) hosts a comprehensive site with informati
 * [CCPP Technical Documentation v4.0](https://ccpp-techdoc.readthedocs.io/en/v4.0/)
 * [CCPP Technical Documentation latest and unsupported code](https://ccpp-techdoc.readthedocs.io/en/latest/)
 * [CCPP Help Desk](mailto:gmtb-help@ucar.edu)
-* [Forum pertaining to using CCPP with NOAA's Unified Forecast System] (https://forums.ufscommunity.org/forum/ufs-weather-model)
+* [Forum pertaining to using CCPP with NOAA's Unified Forecast System](https://forums.ufscommunity.org/forum/ufs-weather-model)
 
 ## CCPP Framework Development and Governance
 * [How to ask a question, report a bug, or ask for a new feature](https://github.com/NCAR/ccpp-framework/wiki/How-to-ask-a-question,-report-a-bug,-or-ask-for-a-new-feature)
