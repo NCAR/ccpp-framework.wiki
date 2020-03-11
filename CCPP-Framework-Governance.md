@@ -2,7 +2,7 @@
 Both NOAA and NCAR have been engaged in efforts to unify the models within their organizations. NOAA has tasked the Global Model Test Bed with implementing the CCPP, a model-independent library of physical parameterizations, containing both operational and developmental suites, that can be used in all Unified Forecast System (UFS) applications. The CCPP has two components: the CCPP-physics, which comprises the actual parameterizations, and the CCPP Framework, which enables their connection to host models. Recently, NCAR reviewed the CCPP Framework and will will work to develop it as a key component of the new SIMA project for unifying several physics among  WRF, MPAS, and CESM models. 
 
 ## What is being governed
-This governance applies to the model agnostic  framework for the Common Community Physics Package (CCPP), a code referred to as CCPP framework. The CCPP framework was initially developed by GMTB under the auspices of the NGGPS Program.  This governance is being established to acknowledge that additional groups will be contributing to and using the CCPP framework, and therefore need to have input in the developmental process.
+This governance applies to the model agnostic  framework for the Common Community Physics Package (CCPP), a code referred to as CCPP framework. The CCPP framework was initially developed by DTC under the auspices of the NGGPS Program.  This governance is being established to acknowledge that additional groups will be contributing to and using the CCPP framework, and therefore need to have input in the developmental process.
 The CCPP framework source code currently resides at https://github.com/NCAR/ccpp-framework 
 
 ## Scope of governance committee
@@ -23,8 +23,8 @@ The CCPP Framework governance committee has a chair that rotates every two years
     * Primary: Steve Goldhaber (NCAR CGD)
     * Backup: Michael Duda (NCAR MMM)
 * Representative of NOAA-funded projects
-    * Primary: Dom Heinzeller (GMTB at GSD) - initial chair
-    * Backup: Laurie Carson (GMTB at NCAR)
+    * Primary: Dom Heinzeller (DTC at GSD) - initial chair
+    * Backup: Laurie Carson (DTC at NCAR)
 
 ## Procedures for development
 A Developer’s Guide will be listed in a public wiki at https://github.com/NCAR/ccpp-framework/wiki and can be altered by the governance committee
