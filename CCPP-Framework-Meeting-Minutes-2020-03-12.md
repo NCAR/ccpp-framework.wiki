@@ -25,5 +25,6 @@
     - this repo may be temporary, discussion around combining it with ESMF field dictionary
     - need admin rights for DTC CCPP managers (Laurie, Grant, Dom)
     - we all need to work on this, fix bugs and loopholes, add new variables
+    - EMC developers have asked for such a "database" of standardd names and rules to derive new ones
 
 * geopotential: don't change anything, assume convention `geopotential` = `geopotential_per_unit_mass` in meteorology
