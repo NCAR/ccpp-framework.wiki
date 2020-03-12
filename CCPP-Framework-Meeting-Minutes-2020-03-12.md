@@ -1,3 +1,5 @@
+## Agenda
+
 * Created new Standard Name repository, [CCPPStandardNames](https://github.com/ESCOMP/CCPPStandardNames), which includes code to parse the database and generate output. The repo also includes a [generated Markdown file](https://github.com/ESCOMP/CCPPStandardNames/blob/master/Metadata-standard-names.md) (Markdown is only currently-supported output format).
 * Speaking of standard_names, GFS physics uses `geopotential` for a quantity that is really `gepotential_per_unit_mass`. Thoughts on changing it? Has anyone ever seen an actual `geopotential` quantity pass between schemes?
 * What are feelings about having a flag in the `<scheme>` tag to optionally call a scheme? A possible syntax could be:
@@ -16,3 +18,5 @@
 * Update needed to Wiki? Wiki is mostly good. I would like to know about the page on Development and the nemsfv3gfs tests. Is this information up to date? If not, can we do a quick fix this week?
 
 * Update needed to README.md file. Outdated. Since we already tagged the code for the upcoming v4 release, I suggest a post-release update. I don't think I (Ligia) am qualified for this. Can we identify a person/persons and put this on a to-do list, not super urgent, just get it done?
+
+## Meeting notes
