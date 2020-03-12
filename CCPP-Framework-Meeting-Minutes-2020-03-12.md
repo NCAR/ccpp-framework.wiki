@@ -27,5 +27,8 @@
     - we all need to work on this, fix bugs and loopholes, add new variables
     - EMC developers have asked for such a "database" of standardd names and rules to derive new ones
     - need to involve scientists from various organizations in the development of this database
+    - geopotential: don't change anything, assume convention `geopotential` = `geopotential_per_unit_mass` in meteorology
 
-* geopotential: don't change anything, assume convention `geopotential` = `geopotential_per_unit_mass` in meteorology
+* Transition to `cap_gen.py` at DTC/EMC:
+    - this will likely be delayed and trickle into the next period of performance
+    - several steps need to be taken for the UFS models in preparation for the transition: remove dynamic build, clean up how derived data types are defined, ... - Dom will be working on these in the next weeks to months
