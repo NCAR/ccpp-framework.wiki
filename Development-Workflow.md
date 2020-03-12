@@ -16,7 +16,7 @@ To open an issue, [follow these steps](https://github.com/NCAR/ccpp-framework/wi
 
 Coding should take place in a branch, or ideally, in a fork
 
-## Test Test Test
+## Test Test Test - THIS SECTION IS OUT OF DATE, PLEASE IGNORE - UPDATE TO FOLLOW
 
 ### NEMSfv3gfs regression testing on Cheyenne (work in progress)
 Prerequisites:
