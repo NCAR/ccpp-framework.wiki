@@ -36,4 +36,4 @@
 * Suite definition file proliferation:
     - the current philosophy is "what is in the SDF gets called, nothing else" --> clear
     - try to reduce the number of suite definition files in the authoritative repositories rather than implementing something complicated right now
-    - how to handle calling schemes twice with different input data in the suite definition file?
+    - how to handle calling schemes twice with different input data in the suite definition file? best to use interstitial schemes for now
