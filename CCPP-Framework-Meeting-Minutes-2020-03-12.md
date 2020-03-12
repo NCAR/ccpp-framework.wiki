@@ -20,3 +20,8 @@
 * Update needed to README.md file. Outdated. Since we already tagged the code for the upcoming v4 release, I suggest a post-release update. I don't think I (Ligia) am qualified for this. Can we identify a person/persons and put this on a to-do list, not super urgent, just get it done?
 
 ## Meeting notes
+
+* CCPPStandardNames because of ESCOMP standards; would be better to use ccpp-standard-names
+    - this repo may be temporary, discussion around combining it with ESMF field dictionary
+
+* geopotential: don't change anything, assume convention `geopotential` = `geopotential_per_unit_mass` in meteorology
