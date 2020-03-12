@@ -24,5 +24,6 @@
 * CCPPStandardNames because of ESCOMP standards; would be better to use ccpp-standard-names
     - this repo may be temporary, discussion around combining it with ESMF field dictionary
     - need admin rights for DTC CCPP managers (Laurie, Grant, Dom)
+    - we all need to work on this, fix bugs and loopholes, add new variables
 
 * geopotential: don't change anything, assume convention `geopotential` = `geopotential_per_unit_mass` in meteorology
