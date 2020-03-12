@@ -32,3 +32,8 @@
 * Transition to `cap_gen.py` at DTC/EMC:
     - this will likely be delayed and trickle into the next period of performance
     - several steps need to be taken for the UFS models in preparation for the transition: remove dynamic build, clean up how derived data types are defined, ... - Dom will be working on these in the next weeks to months
+
+* Suite definition file proliferation:
+    - the current philosophy is "what is in the SDF gets called, nothing else" --> clear
+    - try to reduce the number of suite definition files in the authoritative repositories rather than implementing something complicated right now
+    - how to handle calling schemes twice with different input data in the suite definition file?
