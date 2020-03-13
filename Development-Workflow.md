@@ -80,8 +80,8 @@ To submit a pull request, use GitHub's "New pull request" button and set the pro
 - In the description text box, enter a longer description with information about the change.
 - Using proper syntax, enter the issues which are resolved by this pull request (e.g., fixes #42). If there is no issue, create one to describe the problem this PR is solving.
 - Add appropriate labels
-- Add an appropriate set of reviewers including, at least, the [Technical Committee Members](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Governance#proposed-technical-committee-members).
-- Assign the PR to yourself or to a Technical Committee Member.
+- Add an appropriate set of reviewers including, at least, the [CODEOWNERS](https://github.com/NCAR/ccpp-framework/blob/master/CODEOWNERS).
+- Assign the PR to yourself or to a member of [CODEOWNERS](https://github.com/NCAR/ccpp-framework/blob/master/CODEOWNERS).
 
 If you are assigned as a reviewer of a pull request, please review the code as soon as possible. If you feel that you do not have the time or expertise to review the PR, you may remove your name from the list of reviewers **unless you are the last reviewer from your organization**. One person from each participating organization must review each PR.
 
