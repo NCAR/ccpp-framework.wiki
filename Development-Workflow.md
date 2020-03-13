@@ -75,6 +75,16 @@ where `$ACCOUNT` corresponds to the configuration option _account_ in the regres
 
 ## Submit Pull Request
 
+To submit a pull request, use GitHub's "New pull request" button and set the proper `compare` (your development) and `base` (the branch on this repository to which to merge your development).
+- Enter a short description in the title bar
+- In the description text box, enter a longer description with information about the change.
+- Using proper syntax, enter the issues which are resolved by this pull request (e.g., fixes #42). If there is no issue, create one to describe the problem this PR is solving.
+- Add appropriate labels
+- Add an appropriate set of reviewers including, at least, the [Technical Committee Members](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Governance#proposed-technical-committee-members).
+- Assign the PR to yourself or to a Technical Committee Member.
+
+If you are assigned as a reviewer of a pull request, please review the code as soon as possible. If you feel that you do not have the time or expertise to review the PR, you may remove your name from the list of reviewers **unless you are the last reviewer from your organization**. One person from each participating organization must review each PR.
+
 ## Code Merged to Master
 
 ## Post-merge Testing
