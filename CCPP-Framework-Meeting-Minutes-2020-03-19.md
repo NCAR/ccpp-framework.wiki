@@ -11,7 +11,6 @@ Agenda:
     - alternative arrangement is that NRL hires someone and we are taking an advisory role
     - NCAR/CGD will soon be looking for a software engineer to work on CCPP - funding from NRL would be useful
     - Invite NRL to the meeting in two weeks (April 2nd), then have the GPU conversion with NRL and MPAS a week or two later
-    - Ligia will invite them and also investigate the money flow, Steve will look at the possible spending schedule
 
 GPU preparedness (Steve was talking with CISL performance group)
 - code is written in a way that can be ported to GPUs quite easily
@@ -22,3 +21,8 @@ GPU preparedness (Steve was talking with CISL performance group)
 Intel OneAPI
 - https://software.intel.com/en-us/oneapi
 - https://software.intel.com/en-us/oneapi/hpc-kit
+
+Action items:
+- Ligia will invite NRL and investigate the money flow
+- Steve will look at the possible spending schedule
+- Steve will prepare a cap_gen status report
