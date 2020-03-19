@@ -10,7 +10,8 @@ Agenda:
     - but do we have the people to do the work???
     - alternative arrangement is that NRL hires someone and we are taking an advisory role
     - NCAR/CGD will soon be looking for a software engineer to work on CCPP - funding from NRL would be useful
-    - Invite NRL to the meeting in two weeks (April 2nd), then have the GPU conversion with NRL and MPAS a week or two later?
+    - Invite NRL to the meeting in two weeks (April 2nd), then have the GPU conversion with NRL and MPAS a week or two later
+    - Ligia will invite them and also investigate the money flow, Steve will look at the possible spending schedule
 
 GPU preparedness (Steve was talking with CISL performance group)
 - code is written in a way that can be ported to GPUs quite easily
