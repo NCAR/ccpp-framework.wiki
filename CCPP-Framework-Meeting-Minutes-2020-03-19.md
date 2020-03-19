@@ -18,3 +18,5 @@ GPU preparedness (Steve was talking with CISL performance group)
 - GPU discussion with MPAS team would be useful to get their insight and experience
 
 Invite NRL to the meeting in two weeks (April 2nd), then have the GPU conversion with NRL and MPAS a week or two later?
+
+Intel OneAPI: https://software.intel.com/en-us/oneapi
