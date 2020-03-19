@@ -10,6 +10,7 @@ Agenda:
     - but do we have the people to do the work???
     - alternative arrangement is that NRL hires someone and we are taking an advisory role
     - NCAR/CGD will soon be looking for a software engineer to work on CCPP - funding from NRL would be useful
+    - Invite NRL to the meeting in two weeks (April 2nd), then have the GPU conversion with NRL and MPAS a week or two later?
 
 GPU preparedness (Steve was talking with CISL performance group)
 - code is written in a way that can be ported to GPUs quite easily
@@ -17,6 +18,6 @@ GPU preparedness (Steve was talking with CISL performance group)
 - there is a version of MG that has been ported to GPUs
 - GPU discussion with MPAS team would be useful to get their insight and experience
 
-Invite NRL to the meeting in two weeks (April 2nd), then have the GPU conversion with NRL and MPAS a week or two later?
-
-Intel OneAPI: https://software.intel.com/en-us/oneapi
+Intel OneAPI
+- https://software.intel.com/en-us/oneapi
+- https://software.intel.com/en-us/oneapi/hpc-kit
