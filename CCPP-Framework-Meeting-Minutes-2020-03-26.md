@@ -1,4 +1,4 @@
-### Agenda:
+### Agenda
 
 Issue 272: Framework should provide required variables to host model
 - PR https://github.com/NCAR/ccpp-framework/pull/273
@@ -12,3 +12,5 @@ NRL collaboration:
 - almost impossible for NOAA to receive money from the NAVY - look at option to receive funds at NCAR
 - on Monday 03/30/2020, there will be an executive meeting at DTC on how to expand partnerships (including NAVY)
 - from Jim Doyle: the money has to be spent by the receiving organization at the end of this calendar year (2020)
+- status of ccpp_capgen.py: not yet ready to use by NOAA; Steve will ask Alex about specific features that they are interested in
+
