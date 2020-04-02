@@ -25,3 +25,4 @@ Collaboration with NRL on SCM and on GPU/NUOPC caps
 - GPU-NUOPC cap SIP proposal
     - NEPTUNE will be GPU enabled in the future, MPAS already is
     - John's work on coordinate-independent code; this goes a long way towards porting to GPUs and covers array transformations, vertical flipping
+- available funds need to be spent by the end of the calendar year
