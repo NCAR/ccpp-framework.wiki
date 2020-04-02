@@ -21,3 +21,4 @@ Proposal _Add suite keyword to suite definition file?_ https://github.com/NCAR/c
 Collaboration with NRL on SCM and on GPU/NUOPC caps
 - three areas identified for collaboration: variable information exchange between CCPP and host model, SCM, rejected GPU-NUOPC cap proposal
 - best way to go forward: transfer funds from NRL to NCAR, or assist development at NRL?
+- implementing another vertical advection scheme (spectral element vertical advection scheme) in SCM should be relatively straightforward
