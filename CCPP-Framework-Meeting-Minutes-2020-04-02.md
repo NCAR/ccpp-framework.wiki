@@ -22,3 +22,6 @@ Collaboration with NRL on SCM and on GPU/NUOPC caps
 - three areas identified for collaboration: variable information exchange between CCPP and host model, SCM, rejected GPU-NUOPC cap proposal
 - best way to go forward: transfer funds from NRL to NCAR, or assist development at NRL?
 - implementing another vertical advection scheme (spectral element vertical advection scheme) in SCM should be relatively straightforward; NRL would like to get started on this at some point this quarter (Q2/2020)
+- GPU-NUOPC cap SIP proposal
+    - NEPTUNE will be GPU enabled in the future, MPAS already is
+    - John's work on coordinate-independent code
