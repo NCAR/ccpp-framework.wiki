@@ -13,3 +13,11 @@ Agenda
 - additional features to be developed in the near future
     - advanced diagnostics (accumulating, averaging, ...)
 - CCPP physics schemes are usable by both `ccpp_prebuild.py` and `cap_gen.py` as-is (but `cap_gen.py` is stricter checking for the requirements, see above)
+
+Proposal _Add suite keyword to suite definition file?_ https://github.com/NCAR/ccpp-framework/issues/275
+- will it make it easier or create problems elsewhere
+- Dom's opinion is to keep `cap_gen.py` as easy as possible - is this a tradeoff to holding back good development? Please think about it and comment on the issue
+
+Collaboration with NRL on SCM and on GPU/NUOPC caps
+- three areas identified for collaboration: variable information exchange between CCPP and host model, SCM, rejected GPU-NUOPC cap proposal
+- best way to go forward: transfer funds from NRL to NCAR, or assist development at NRL?
