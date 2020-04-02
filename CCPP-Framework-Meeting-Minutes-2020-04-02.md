@@ -24,6 +24,7 @@ Collaboration with NRL on SCM and on GPU/NUOPC caps
 - implementing another vertical advection scheme (spectral element vertical advection scheme) in SCM should be relatively straightforward; NRL would like to get started on this at some point this quarter (Q2/2020)
 - GPU-NUOPC cap SIP proposal
     - NEPTUNE will be GPU enabled in the future, MPAS already is
-    - John's work on coordinate-independent code; this goes a long way towards porting to GPUs and covers array transformations, vertical flipping
+    - John's work on coordinate-independent code; this goes a long way towards porting to GPUs and covers array transformations (controlling which dimension is innermost).
+    - Steve mentioned a technique for writing code that is independent of vertical direction by passing information on which index represents the lowest and highest model layers or interfaces (e.g., `index_of_bottom_vertical_layer`, see the [CCPP Standard Names Dictionary](https://github.com/ESCOMP/CCPPStandardNames/blob/master/Metadata-standard-names.md) for more information).
 - available funds need to be spent by the end of the calendar year
 - expectations for `ccpp_capgen.py` are that it will be matured enough to use with "real" physics by the end of the year
