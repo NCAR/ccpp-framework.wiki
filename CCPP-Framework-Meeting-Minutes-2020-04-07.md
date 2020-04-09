@@ -22,3 +22,5 @@
 ### Automated unit conversion
 - What about more complex conversion rates - precipitation rates to fluxes?
 - This is not a unit conversion, but a derived variable calculation (will become available in `cap_gen.py`)
+    - will require clear documentation on what variables are, what the meaning of "wet" is etc.
+    - the framework can then use manually built, specific functions to perform conversions when a requested variable isn't provided, but enough variables are available to compute it
