@@ -1,11 +1,11 @@
-### Agenda
+## Agenda
 
 - need for standardized missing values from CCPP framework to use in CCPP physics?
 - ...
 
-### Discussion
+## Discussion
 
-Standardized missing values from CCPP framework to use in CCPP physics
+### Standardized missing values from CCPP framework to use in CCPP physics
 - should the framework dictate the values or can the host model set it?
 - for integers, Steve found that huge() is the only reasonable value
 - the framework can do that, should we have a new module for it
