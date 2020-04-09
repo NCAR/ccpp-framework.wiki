@@ -13,4 +13,4 @@
     - `ccpp_missing_value_real_kind_phys`
     - `ccpp_missing_value_integer`
     - ... ?
-- Dom to create an issue on the ccpp-framework GitHub for further discussion
+- Dom or Steve to create an issue on the ccpp-framework GitHub for further discussion
