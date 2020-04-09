@@ -18,3 +18,7 @@
 ### Follow-up with NRL
 - Ligia and Laurie talked to Louisa; it will take more time to arrange transferring funds from NRL to DTC
 - thus it needs to go from NRL to NCAR directly; Steve started discussing this at CGD
+
+### Automated unit conversion
+- What about more complex conversion rates - precipitation rates to fluxes?
+- This is not a unit conversion, but a derived variable calculation (will become available in `cap_gen.py`)
