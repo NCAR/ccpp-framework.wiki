@@ -1,7 +1,7 @@
 ## Agenda
 
 - need for standardized missing values from CCPP framework to use in CCPP physics?
-- ...
+- follow-up with NRL
 
 ## Discussion
 
@@ -14,3 +14,7 @@
     - `ccpp_missing_value_integer`
     - ... ?
 - Dom or Steve to create an issue on the ccpp-framework GitHub for further discussion
+
+### Follow-up with NRL
+- Ligia and Laurie talked to Louisa; it will take more time to arrange transferring funds from NRL to DTC
+- thus it needs to go from NRL to NCAR directly; Steve started discussing this at CGD
