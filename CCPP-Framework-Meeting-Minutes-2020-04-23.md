@@ -10,6 +10,10 @@ Work on cap_gen.py:
 - the main issue to work on is https://github.com/NCAR/ccpp-framework/issues/282
     - how does the host model query the additional attributes in the accompanying properties array?
     - no solution yet, need to discuss with NRL once we have a proposal
-- another issue - with a proposal - is wrt water species (dry, wet, ...): separate arrays?
-    - can we leverage this idea for issue 282?
-    - would GFDL be ok with having an advected-tracers array, and a non-advected tracers array?
+    - another (related?) issue - with a proposal - is wrt water species (dry, wet, ...): separate arrays?
+        - can we leverage this idea for issue 282?
+        - would GFDL be ok with having an advected-tracers array, and a non-advected tracers array?
+        - inside the physics: can we also make use of this idea for the vertically diffused tracer array?
+        - but inside physics we can also use the information in the properties array (different ways forward)
+        - an auto-generated interstitial scheme by the CCPP framework to assemble these vertically diffused tracer arrays seems to be the easiest/best way
+
