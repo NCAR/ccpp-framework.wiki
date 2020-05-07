@@ -21,7 +21,7 @@ The CCPP Framework governance committee has a chair that rotates every two years
 ## Proposed Technical Committee Members:
 * Representative of NCAR-funded projects
     * Primary: Steve Goldhaber (NCAR CGD)
-    * Backup: Michael Duda (NCAR MMM)
+    * Backup: Dave Gill (NCAR MMM)
 * Representative of NOAA-funded projects
     * Primary: Dom Heinzeller (DTC at GSD) - initial chair
     * Backup: Laurie Carson (DTC at NCAR)
