@@ -43,7 +43,7 @@ and `gfdl_cloud_microphys.F90`:
                                                                        gq0_ntsw, gq0_ntgl, gq0_ntclamt
 ```
 
-- Dom will create an issue to add a metadata entry like `debug_check = ...` where the default value is true, but can be a conditional expressed in terms of standard names. The debug check will check the bounds, if an array is allocated or not, etc.
+- Dom will create an issue to add a metadata entry like `debug_check = ...` where the default value is true, but can be a conditional expressed in terms of standard names. The debug check will check the bounds, if an array is allocated or not, etc. - see https://github.com/NCAR/ccpp-framework/issues/294
 
 ## (Re-)start testing the feature/capgen branch
 - Julie identified some errors in the capgen unit tests
