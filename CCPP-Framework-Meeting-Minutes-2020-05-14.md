@@ -50,3 +50,6 @@ and `gfdl_cloud_microphys.F90`:
 - need better test coverage in particular for parsing Fortran code and comparing to metadata files
 - also for checking suites and producing code
 - this goes beyond basic unit tests, but will be useful
+
+## Recent changes to ccpp-framework
+- `ccpp_prebuild.py`: if `--suites` argument is not present, compile all suites in `SUITES_DIR` (in `ccpp_prebuild_config.py`)
