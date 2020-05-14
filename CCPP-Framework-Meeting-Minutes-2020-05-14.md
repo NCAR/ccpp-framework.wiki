@@ -2,7 +2,7 @@
 - How to start testing the feature/capgen branch?
 - Update on working with NRL
 - How to detect out-of-bound errors with auto-generated code
-
+- Related: How to handle conditionally allocated arrays with `cap_gen.py`?
 
 ## Out of bounds with auto-generated code
 Example: `ccpp_FV3_GFS_v15p2_physics_cap.F90`
