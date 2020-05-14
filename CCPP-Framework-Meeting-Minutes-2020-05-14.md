@@ -5,7 +5,7 @@
 - Related: How to handle conditionally allocated arrays with `cap_gen.py`?
 
 ## Out of bounds with auto-generated code
-Example: `ccpp_FV3_GFS_v15p2_physics_cap.F90`
+- Example: `ccpp_FV3_GFS_v15p2_physics_cap.F90`
 ```
       write(0,'(a,2e16.7)') 'DH DEBUG:', minval(GFS_Data(cdata%blk_no)%Stateout%gq0(:,:,13)), maxval(GFS_Data(cdata%blk_no)%Stateout%gq0(:,:,13))
       call gfdl_cloud_microphys_run(levs=GFS_Control%levs,im=GFS_Control%blksz(cdata%blk_no),con_g=con_g,con_fvirt=con_fvirt, &
@@ -42,3 +42,10 @@ and `gfdl_cloud_microphys.F90`:
       real(kind=kind_phys), intent(inout), dimension(1:im,1:levs)   :: gq0, gq0_ntcw, gq0_ntrw, gq0_ntiw, &
                                                                        gq0_ntsw, gq0_ntgl, gq0_ntclamt
 ```
+- Dom will create an issue to add a metadata entry like `debug_check = ...` where the default value is true, but can be a conditional expressed in terms of standard names. The debug check will check the bounds, if an array is allocated or not, etc.
+
+## (Re-)start testing the feature/capgen branch
+- Julie identified some errors in the capgen unit tests
+- need better test coverage in particular for parsing Fortran code and comparing to metadata files
+- also for checking suites and producing code
+- this goes beyond basic unit tests, but will be useful
