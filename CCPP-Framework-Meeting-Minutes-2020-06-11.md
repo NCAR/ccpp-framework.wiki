@@ -19,7 +19,8 @@
 - circling back to the required and still-missing multi-institution governance of physics
 - Example: pumas microphysics as a successor for MG (and possibly Thompson); effort to run CCPP-ized MPAS physics in CAM
 - NCAR has an ongoing and funded project to work on interoperability for physics, it is not clear how much funding (and willingness) we have on the NOAA side
-- Can we start this off using Thompson MP as an example?
+- Can we start this off using YSU or Thompson MP as an example?
     - the ccpp-physics version is very close to WRF v4.1.0
     - it is not used in operations by NOAA (yet) and not one of the primary schemes for the MPAS-WRF CCPP effort
     - use a different GitHub space for such shared physics
+- RRTMG unification efforts - longer term project
