@@ -24,3 +24,8 @@
     - it is not used in operations by NOAA (yet) and not one of the primary schemes for the MPAS-WRF CCPP effort
     - use a different GitHub space for such shared physics
 - RRTMG unification efforts - longer term project
+- Dom to post links/filenames of versions of physics (e.g. Thompson, YSU)
+
+### Follow-up on active attribute, optional arguments
+- optional arguments are difficult to implement
+- other options are #ifdef etc - "ugly" code?
