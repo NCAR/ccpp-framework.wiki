@@ -9,3 +9,5 @@
 - discussion of standard names from NCAR MMM
     - misuse of `vertical_dimension_plus_one` instead of `vertical_layer_dimension`?
     - do we support `vertical_dimension_begin` and `vertical_dimension_end`?
+- put more emphasis on dictionary of standard names
+- role of ESPCI? meeting with physics developers from different organizations?
