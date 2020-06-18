@@ -6,3 +6,6 @@
     - not an operational scheme/scheme of interest for EMC, but there are users for it in the UFS/SCM community
 - not a high priority for NCAR, but try to use Thompson MP from UFS in MPAS
 - down the road, we want to facilitate the logistics around it (how to use/search for schemes, suite definition files, ...)
+- discussion of standard names from NCAR MMM
+    - misuse of `vertical_dimension_plus_one` instead of `vertical_layer_dimension`?
+    - do we support `vertical_dimension_begin` and `vertical_dimension_end`?
