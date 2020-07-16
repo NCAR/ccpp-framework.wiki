@@ -19,3 +19,10 @@
         - process identifier
         - does a scheme want to be time split or process split - or is that a suite designer's choice?
         - compiler flags - or is that something that belongs to the host model's build system?
+
+### Active attribute
+- the current implementation of the `active attribute` (see https://github.com/NOAA-EMC/fv3atm/blob/develop/gfsphysics/GFS_layer/GFS_typedefs.meta) makes sense, so we will expand this to all fields that need this attribute
+
+### Horizontal dimension, horizontal loop extent, ...
+- hide the "complexity" of horizontal_dimension versus horizontal_loop_extent or be explicit as possible and educate the users?
+- best to be explicit as possible and educate the users; will need to make the corresponding change in all metadata files of gmtb-scm, fv3atm and ccpp-physics in isolated commits and create some documentation for users (maybe a tutorial as well)?
