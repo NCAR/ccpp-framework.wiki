@@ -2,4 +2,14 @@
 
 - dependencies of CCPP schemes on other Fortran modules (see https://github.com/NCAR/ccpp-framework/issues/308)
 - active attribute
+- horizontal dimensions
 - other business
+
+### Dependencies of CCPP schemes on other Fortran modules
+- see https://github.com/NCAR/ccpp-framework/issues/308
+- filenames are used by most build systems
+- if a build system needs module names, the framework could get them from the filenames
+- add a new metadata section for the scheme as a whole, i.e. "above" the `_run` etc. routines
+    - can infer that this is a valid "scheme name" by parsing the `_xyz` scheme names (`cap_gen.py`)
+    - `ccpp_prebuild.py` comes from Fortran and knows the scheme name before parsing the metadata file
+    - call it `[ccpp-scheme-properties]` instead of `[ccpp-arg-table]`?
