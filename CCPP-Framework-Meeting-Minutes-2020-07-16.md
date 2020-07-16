@@ -14,6 +14,7 @@
     - `ccpp_prebuild.py` comes from Fortran and knows the scheme name before parsing the metadata file
     - call it `[ccpp-scheme-properties]` instead of `[ccpp-arg-table]`?
     - what else can go into the scheme properties section? (brain storming)
+        - is a scheme used by a certain host model
         - is a scheme active or not (depending on a standard name)
         - process identifier
         - does a scheme want to be time split or process split - or is that a suite designer's choice?
