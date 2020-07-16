@@ -16,4 +16,5 @@
     - what else can go into the scheme properties section? (brain storming)
         - is a scheme active or not (depending on a standard name)
         - process identifier
-        - does a scheme want to be time split or process split? Or is that a suite designer's choice?
+        - does a scheme want to be time split or process split - or is that a suite designer's choice?
+        - compiler flags - or is that something that belongs to the host model's build system?
