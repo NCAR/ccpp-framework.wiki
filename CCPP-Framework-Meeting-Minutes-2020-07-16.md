@@ -13,3 +13,7 @@
     - can infer that this is a valid "scheme name" by parsing the `_xyz` scheme names (`cap_gen.py`)
     - `ccpp_prebuild.py` comes from Fortran and knows the scheme name before parsing the metadata file
     - call it `[ccpp-scheme-properties]` instead of `[ccpp-arg-table]`?
+    - what else can go into the scheme properties section? (brain storming)
+        - is a scheme active or not (depending on a standard name)
+        - process identifier
+        - does a scheme want to be time split or process split? Or is that a suite designer's choice?
