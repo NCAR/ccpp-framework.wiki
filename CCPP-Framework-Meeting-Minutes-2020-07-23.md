@@ -5,3 +5,6 @@
 
 ### Dependency of CCPP schemes
 - extension to last week's proposal: allow for a path variable ($CCPP_SOURE_ROOT, ...) in dependencies=...
+
+### Transition to cap_gen.py
+- See https://docs.google.com/document/d/1M3mCO3ESR9OJqLyUbQf-ahJtmfmGKilZlWaBTxsfMRk/edit?usp=sharing
