@@ -1,3 +1,4 @@
+* [2020-07-30](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2020-07-30)
 * [2020-07-23](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2020-07-23)
 * [2020-07-16](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2020-07-16)
 * [2020-07-09] no meeting
