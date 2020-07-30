@@ -17,3 +17,4 @@
 ### NRL collaboration
 - Alex and Dom will update NEPTUNE to the current `ccpp_prebuild.py` on July 31
 - Steve will work with NRL on additional functionality required for NEPTUNE in `cap_gen.py` (CCPP need to inform dycore about tracers that need to be advected etc.)
+    - this could potentially replace the `field_table` and `tracer_manager` in FV3
