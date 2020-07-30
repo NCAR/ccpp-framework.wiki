@@ -13,3 +13,7 @@
 ### Transition to `cap_gen.py`
 - DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
 - things that need to happen for transitioning UFS to `cap_gen.py` (https://docs.google.com/document/d/1M3mCO3ESR9OJqLyUbQf-ahJtmfmGKilZlWaBTxsfMRk/edit?usp=sharing)
+
+### NRL collaboration
+- Alex and Dom will update NEPTUNE to the current `ccpp_prebuild.py` on July 31
+- Steve will work with NRL on additional functionality required for NEPTUNE in `cap_gen.py` (CCPP need to inform dycore about tracers that need to be advected etc.)
