@@ -7,6 +7,7 @@
 ### Transition to `cap_gen.py`
 - DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
 - things that need to happen for transitioning UFS to `cap_gen.py` (https://docs.google.com/document/d/1M3mCO3ESR9OJqLyUbQf-ahJtmfmGKilZlWaBTxsfMRk/edit?usp=sharing)
+- CCPP dependencies PRs: https://github.com/ufs-community/ufs-weather-model/pull/180
 
 ### NRL collaboration
 - Alex and Matus currently updating to latest `ccpp_prebuild.py` in NCAR master
