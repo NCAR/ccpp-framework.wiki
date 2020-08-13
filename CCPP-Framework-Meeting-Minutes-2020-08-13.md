@@ -4,7 +4,9 @@
 - other business
 
 ### Should `capgen` automatically search for scheme files based on SDFs to process?
-- ...
+- look for all metadata files in search paths, if duplicates exist the first wins
+    - open metadata file once, read it, parse only what is needed
+- should we make one-scheme-per-file a rule?
 
 ### Transition to `cap_gen.py`
 - DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
