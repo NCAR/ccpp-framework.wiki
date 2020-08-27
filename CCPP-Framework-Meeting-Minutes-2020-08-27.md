@@ -15,7 +15,7 @@
     - several test failures and crashes
     - Dom needs to get started on this, use full compiler debug flags
 - Grant is working on removing the GFS DDTs from the radiation routines
-- Julie ran into an issue when using the new (?) `cap_gen.py` Fortran parser; what used to be a nice error message is now an encrypted Python exception
+- Julie ran into an issue when using the new (?) `cap_gen.py` Fortran parser; what used to be a nice error message is now an cryptic Python exception (internal capgen error).
 - Ligia and Grant started working on the consolidation of standard names; comparing standard names in `GFS_typedefs.meta` with CF convention, dictionary of standard names, ... - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
     - need to get basic definitions of "bottom", "top", "lowest", "surface", ... right
     - when is it appropriate to have the name of a scheme in the standard name?
@@ -33,6 +33,10 @@
     - replace `ver="N"` with `version="1"`
 - remove `lib="ccppphys"` entirely; `cap_gen.py` should complain about this attribute
 - add this to the "transition to cap_gen.py" tasks
+- capgen runs xmllint against a versioned schema.
+```
+xmllint --schema <ccpp_framework>/schema/suite_v1_0.xsd --noout <root>/ccpp/suites/suite_FV3_GFS_v15.xml
+```
 
 ### Other business
 - removal of IPD - meeting this Friday, but not yet accepted by EMC partners
