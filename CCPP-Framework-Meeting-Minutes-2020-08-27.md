@@ -14,4 +14,4 @@
 - Xia working on assumed-size array declarations: several test failures and crashes; Dom needs to get started on this
 - Grant is working on removing the GFS DDTs from the radiation routines
 - Julie ran into an issue when using the new (?) `cap_gen.py` Fortran parser; what used to be a nice error message is now an encrypted Python exception
-- Ligia and Grant started working on the consolidation of standard names; comparing standard names in `GFS_typedefs.meta` with CF convention, dictionary of standard names, ... - **LINK TO SPREADSHEET HERE, PLEASE**
+- Ligia and Grant started working on the consolidation of standard names; comparing standard names in `GFS_typedefs.meta` with CF convention, dictionary of standard names, ... - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
