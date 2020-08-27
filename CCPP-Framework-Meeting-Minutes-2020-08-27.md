@@ -18,3 +18,12 @@
 - Julie ran into an issue when using the new (?) `cap_gen.py` Fortran parser; what used to be a nice error message is now an encrypted Python exception
 - Ligia and Grant started working on the consolidation of standard names; comparing standard names in `GFS_typedefs.meta` with CF convention, dictionary of standard names, ... - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
     - need to get basic definitions of "bottom", "top", "lowest", "surface", ... right
+    - when is it appropriate to have the name of a scheme in the standard name?
+        - cleanup work (finding duplicates)
+        - different units? can use unit conversion for this
+        - laziness of developers; code reviewers need to be stricter
+        - be as general as possible but as specific as necessary (i.e. use process names instead of scheme names?)
+    - several namelist options in the UFS have scheme names, but there is no rule (prefix/suffix)
+
+## `ver="N"` and `lib="ccppphys""` in suite definition file
+- bla
