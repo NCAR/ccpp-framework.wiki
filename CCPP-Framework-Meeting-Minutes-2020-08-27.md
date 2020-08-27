@@ -33,3 +33,6 @@
     - replace `ver="N"` with `version="1"`
 - remove `lib="ccppphys"` entirely; `cap_gen.py` should complain about this attribute
 - add this to the "transition to cap_gen.py" tasks
+
+### Other business
+- removal of IPD - meeting this Friday, but not yet accepted by EMC partners
