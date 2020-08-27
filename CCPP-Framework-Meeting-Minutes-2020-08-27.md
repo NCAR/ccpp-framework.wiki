@@ -11,3 +11,4 @@
     - issues: https://github.com/NCAR/ccpp-framework/issues/308 and https://github.com/NCAR/ccpp-framework/issues/318
 - "active" attribute for `GFS_typedefs.meta` is ready (probably will be combined with the CCPP dependencies PR; need to keep updating)
     - PRs: https://github.com/ufs-community/ufs-weather-model/pull/182
+- Xia working on assumed-size array declarations: several test failures and crashes
