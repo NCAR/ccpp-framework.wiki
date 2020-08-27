@@ -26,4 +26,10 @@
     - several namelist options in the UFS have scheme names, but there is no rule (prefix/suffix)
 
 ## `ver="N"` and `lib="ccppphys""` in suite definition file
-- bla
+- ver should be version and correspond to the version of the xml schema; allows for backward compatibility
+- should not be updated all the time to match ccpp-framework version (only if xml schema changes)
+- `ccpp_prebuild.py` does not use the xml schema version at all; `cap_gen.py` does, starting with xml schema version 1
+    - run xml schema checker from `cap_gen.py` on `FV3/ccpp/suites*.xml`
+    - replace `ver="N"` with `version="1"`
+- remove `lib="ccppphys"` entirely
+- add this to the "transition to cap_gen.py" tasks
