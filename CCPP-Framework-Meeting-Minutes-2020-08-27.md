@@ -31,5 +31,5 @@
 - `ccpp_prebuild.py` does not use the xml schema version at all; `cap_gen.py` does, starting with xml schema version 1
     - run xml schema checker from `cap_gen.py` on `FV3/ccpp/suites*.xml`
     - replace `ver="N"` with `version="1"`
-- remove `lib="ccppphys"` entirely
+- remove `lib="ccppphys"` entirely; `cap_gen.py` should complain about this attribute
 - add this to the "transition to cap_gen.py" tasks
