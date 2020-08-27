@@ -11,7 +11,10 @@
     - issues: https://github.com/NCAR/ccpp-framework/issues/308 and https://github.com/NCAR/ccpp-framework/issues/318
 - "active" attribute for `GFS_typedefs.meta` is ready (probably will be combined with the CCPP dependencies PR; need to keep updating)
     - PRs: https://github.com/ufs-community/ufs-weather-model/pull/182
-- Xia working on assumed-size array declarations: several test failures and crashes; Dom needs to get started on this
+- Xia working on assumed-size array declarations
+    - several test failures and crashes
+    - Dom needs to get started on this, use full compiler debug flags
 - Grant is working on removing the GFS DDTs from the radiation routines
 - Julie ran into an issue when using the new (?) `cap_gen.py` Fortran parser; what used to be a nice error message is now an encrypted Python exception
 - Ligia and Grant started working on the consolidation of standard names; comparing standard names in `GFS_typedefs.meta` with CF convention, dictionary of standard names, ... - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
+    - need to get basic definitions of "bottom", "top", "lowest", "surface", ... right
