@@ -21,3 +21,4 @@
     - IPD removal from authoritative repositories tentatively scheduled for Oct 1
     - Individuals were briefed by Bao about the upcoming removal
 - We need a distribution list for CCPP updates (self signup) - a classic listserv. Do we have one that we can use?
+    - We can request a google group via NCAR - what's a good name? `ccpp-announce@...` ? `ccpp-developers@...` ?
