@@ -39,4 +39,4 @@
 
 ### Other business
 - (from last week) We need a distribution list for CCPP updates (self signup) - a classic listserv. Do we have one that we can use?
-    - We can request a google group via NCAR - what's a good name? `ccpp@...` ? `ccpp-updates@...` ? `ccpp-announce@...` ? `ccpp-developers@...` ? --> `ccpp-announce@...`
+    - We can request a google group via NCAR - what's a good name? `ccpp@...` ? `ccpp-updates@...` ? `ccpp-announce@...` ? `ccpp-developers@...` ? --> `ccpp-announce@ucar.edu`
