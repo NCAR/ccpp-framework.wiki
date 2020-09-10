@@ -35,6 +35,7 @@
 - Ligia and Grant started working on the consolidation of standard names; comparing standard names in `GFS_typedefs.meta` with CF convention, dictionary of standard names, ... - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
     - gone through three of the GFS datatypes thus far, lots of variables need tweaking of standard names
     - falling behind schedule
+    - Man started to work on "strange units"
 
 ### Other business
 - (from last week) We need a distribution list for CCPP updates (self signup) - a classic listserv. Do we have one that we can use?
