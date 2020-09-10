@@ -32,9 +32,8 @@
 - Julie ran into issues when using the new (?) `cap_gen.py` Fortran parser: dimension "n+1" and new [ccpp-table-properties]
     - Steve provided a fix for this
 - Ligia and Grant started working on the consolidation of standard names; comparing standard names in `GFS_typedefs.meta` with CF convention, dictionary of standard names, ... - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
+    - gone through three of the GFS datatypes thus far, lots of variables need tweaking of standard names
 
 ### Other business
 - (from last week) We need a distribution list for CCPP updates (self signup) - a classic listserv. Do we have one that we can use?
     - We can request a google group via NCAR - what's a good name? `ccpp@...` ? `ccpp-updates@...` ? `ccpp-announce@...` ? `ccpp-developers@...` ? --> `ccpp-announce@...`
-- Steve busy with NOAA Hurricane Supplemental work this month; need to help Julie to solve her `cap_gen.py` problems
-    - Can Dom help to get the new `[ccpp-table-properties]` in and fix the `n+1` issue? Tag up with Steve Sep 8 or later
