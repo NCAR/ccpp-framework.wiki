@@ -16,6 +16,8 @@
 ## Diagnostics UI proposal
 - For CCPP (in)(out) variables, add a new metadata property, `diagnostic_name`.
 - Support substitutions such as `${process}` and `${scheme_name}`?
+- Need an additional/alternative property that doesn't use substitutions?
+    - `diagnostic_name_fixed` / `diagnostic_root` / ...
 - For non interface variables, allow a diagnostic field in `ccpp-table-properties` section?
 
 ### Transition to `cap_gen.py`
