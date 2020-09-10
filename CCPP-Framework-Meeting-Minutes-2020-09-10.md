@@ -19,6 +19,9 @@
 - Need an additional/alternative property that doesn't use substitutions?
     - `diagnostic_name_fixed` / `diagnostic_root` / ...
 - For non interface variables, allow a diagnostic field in `ccpp-table-properties` section?
+- Great for debugging (capture diagnostics inside the physics, not afterwards0
+- Host models don't have to use this CCPP diagnostics package
+
 
 ### Transition to `cap_gen.py`
 - DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
