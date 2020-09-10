@@ -29,10 +29,12 @@
 - (from last week) Xia working on assumed-size array declarations
     - several test failures and crashes
     - Dom needs to get started on this, use full compiler debug flags
+    - falling behind schedule
 - Julie ran into issues when using the new (?) `cap_gen.py` Fortran parser: dimension "n+1" and new [ccpp-table-properties]
     - Steve provided a fix for this
 - Ligia and Grant started working on the consolidation of standard names; comparing standard names in `GFS_typedefs.meta` with CF convention, dictionary of standard names, ... - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
     - gone through three of the GFS datatypes thus far, lots of variables need tweaking of standard names
+    - falling behind schedule
 
 ### Other business
 - (from last week) We need a distribution list for CCPP updates (self signup) - a classic listserv. Do we have one that we can use?
