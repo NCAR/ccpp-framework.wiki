@@ -5,10 +5,15 @@
 - other business
 
 ## `cap_gen.py` progress
-- ...
+- Implemented `ccpp-table-properties`
+- Improved at least one error message when comparing Fortran to metadata
+- Have not added dependencies to database yet
+- PR now or in a few days (when database is updated)?
 
-## Help with diagnostics
-- ...
+## Diagnostics UI proposal
+- For CCPP (in)(out) variables, add a new metadata property, `diagnostic_name`.
+- Support substitutions such as `${process}` and `${scheme_name}`?
+- For non interface variables, allow a diagnostic field in `ccpp-table-properties` section?
 
 ### Transition to `cap_gen.py`
 - DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
