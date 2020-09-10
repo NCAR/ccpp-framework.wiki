@@ -9,6 +9,7 @@
 - Improved at least one error message when comparing Fortran to metadata
 - Have not added dependencies to database yet
 - PR now or in a few days (when database is updated)?
+    - now so that Julie can fix the unit tests
 
 ## Diagnostics UI proposal
 - For CCPP (in)(out) variables, add a new metadata property, `diagnostic_name`.
