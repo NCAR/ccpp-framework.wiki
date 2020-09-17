@@ -13,10 +13,10 @@
 - (from two weeks ago) Xia working on assumed-size array declarations
     - several test failures and crashes
     - Dom needs to get started on this, use full compiler debug flags
-- Grant's removal of GFS DDTs is ready to review
-- Man's cleanup/fix of units is ready to review - see also the standard names spreadsheet below
+- Grant's removal of GFS DDTs is ready to review - https://github.com/NCAR/ccpp-physics/pull/493
+- Man's cleanup/fix of units is ready to review (draft PR)?  (see also the standard names spreadsheet below) - https://github.com/NCAR/ccpp-physics/pull/496
 - Consolidation of standard names (Ligia and Grant) - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
-- Xia's renaming of `horizontal_dimension` to `horizontal_loop_extent` PR for ccpp-physics is ready to review
+- Xia's renaming of `horizontal_dimension` to `horizontal_loop_extent` PR for ccpp-physics is ready to review - https://github.com/NCAR/ccpp-physics/pull/498
 
 ### CCPP announcements mailing list
 - https://groups.google.com/a/ucar.edu/g/ccpp-announce/
