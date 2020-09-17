@@ -31,12 +31,14 @@
     - ...
 - how do we spread the word?
     - email to GSL modeling group, send to Arun and Fanglin for distribution at EMC
-    - DTC staff mailing list, MMM
+    - DTC staff mailing list, MMM (invite Jimy Dudhia, Dave Gill, Michael Duda, Chris Davis, Laura Fowler)
     - note on CCPP wikis and CCPP website
     - email "usual suspects" (people who submitted PRs, people who submitted questions to gmtb-help)
-    - NRL, NSSL, Vulcan
+    - NRL, NSSL, Vulcan (Jeremy), AER (Mike, John Henderson)
     - UFS portal: Ricky, Henrique
+    - scientists who contributed code (MG, Thompson, RRTMG, RRTMGP)?
     - Ligia is volunteering!
+    - how to sign up? Laurie will add
 
 ### Other business
 - change meeting times: skip next week, afterwards Tuesday 4pm (starting 09/29)
