@@ -31,7 +31,7 @@
     - ...
 - how do we spread the word?
     - email to GSL modeling group, send to Arun and Fanglin for distribution at EMC
-    - DTC staff mailing list
+    - DTC staff mailing list, MMM
     - note on CCPP wikis and CCPP website
     - email "usual suspects" (people who submitted PRs, people who submitted questions to gmtb-help)
     - NRL, NSSL, Vulcan
