@@ -24,5 +24,4 @@
 - initial members: Linlin, Man, Ligia, Grant, Julie, Mike
 
 ### Other business
-- (from last week) We need a distribution list for CCPP updates (self signup) - a classic listserv. Do we have one that we can use?
-    - We can request a google group via NCAR - what's a good name? `ccpp@...` ? `ccpp-updates@...` ? `ccpp-announce@...` ? `ccpp-developers@...` ? --> `ccpp-announce@ucar.edu`
+- change meeting times: skip next week, afterwards Tuesday 4pm (starting 09/29)
