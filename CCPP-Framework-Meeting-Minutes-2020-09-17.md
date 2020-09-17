@@ -31,6 +31,8 @@
     - ...
 - how do we spread the word?
     - email to GSL modeling group, send to Arun and Fanglin for distribution at EMC
+    - note on CCPP wikis and CCPP website
+    - email "usual suspects" (people who submitted PRs)
 
 ### Other business
 - change meeting times: skip next week, afterwards Tuesday 4pm (starting 09/29)
