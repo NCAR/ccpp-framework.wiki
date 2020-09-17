@@ -13,7 +13,6 @@
 - (from two weeks ago) Xia working on assumed-size array declarations
     - several test failures and crashes
     - Dom needs to get started on this, use full compiler debug flags
-    - falling behind schedule
 - Grant's removal of GFS DDTs is ready to review
 - Man's cleanup/fix of units is ready to review - see also the standard names spreadsheet below
 - Consolidation of standard names (Ligia and Grant) - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
