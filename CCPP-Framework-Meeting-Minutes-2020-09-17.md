@@ -5,7 +5,9 @@
 - other business
 
 ## `cap_gen.py` progress
-- ...
+- Steve working on diagnostics
+    - diagnostic information from inside physics
+    - required when using NUOPC
 
 ### Transition to `cap_gen.py`
 - DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
