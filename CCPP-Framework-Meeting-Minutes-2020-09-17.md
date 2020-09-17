@@ -38,7 +38,12 @@
     - UFS portal: Ricky, Henrique
     - scientists who contributed code (MG, Thompson, RRTMG, RRTMGP)?
     - Ligia is volunteering!
-    - how to sign up? Laurie will add
+    - how to sign up?
+        - https://groups.google.com/a/ucar.edu/forum/#!forum/ccpp-announce
+        - To request to join, send an email to: ccpp-announce+subscribe@ucar.edu
+        - or, if one has a Google account (any flavor), there will be an "ask to join group" button on the group/forum page
+
+Laurie will add
 
 ### Other business
 - change meeting times: skip next week, afterwards Tuesday 4pm (starting 09/29)
