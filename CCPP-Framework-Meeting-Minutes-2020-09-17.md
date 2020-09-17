@@ -31,8 +31,12 @@
     - ...
 - how do we spread the word?
     - email to GSL modeling group, send to Arun and Fanglin for distribution at EMC
+    - DTC staff mailing list
     - note on CCPP wikis and CCPP website
-    - email "usual suspects" (people who submitted PRs)
+    - email "usual suspects" (people who submitted PRs, people who submitted questions to gmtb-help)
+    - NRL, NSSL, Vulcan
+    - UFS portal: Ricky, Henrique
+    - Ligia is volunteering!
 
 ### Other business
 - change meeting times: skip next week, afterwards Tuesday 4pm (starting 09/29)
