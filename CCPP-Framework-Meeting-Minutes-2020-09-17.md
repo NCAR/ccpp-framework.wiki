@@ -24,6 +24,7 @@
 
 ### CCPP announcements mailing list
 - https://groups.google.com/a/ucar.edu/g/ccpp-announce/
+- email to ccpp-announce@ucar.edu
 - admins (managers): Laurie, Steve, Dom
 - initial members: Linlin, Man, Ligia, Grant, Julie, Mike
 - we can sign up people who we know should be on the list
@@ -43,7 +44,6 @@
         - To request to join, send an email to: ccpp-announce+subscribe@ucar.edu
         - or, if one has a Google account (any flavor), there will be an "ask to join group" button on the group/forum page
 
-Laurie will add
 
 ### Other business
 - change meeting times: skip next week, afterwards Tuesday 4pm (starting 09/29)
