@@ -26,6 +26,11 @@
 - https://groups.google.com/a/ucar.edu/g/ccpp-announce/
 - admins (managers): Laurie, Steve, Dom
 - initial members: Linlin, Man, Ligia, Grant, Julie, Mike
+- we can sign up people who we know should be on the list
+    - Xia
+    - ...
+- how do we spread the word?
+    - email to GSL modeling group, send to Arun and Fanglin for distribution at EMC
 
 ### Other business
 - change meeting times: skip next week, afterwards Tuesday 4pm (starting 09/29)
