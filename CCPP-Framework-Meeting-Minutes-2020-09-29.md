@@ -44,6 +44,7 @@
         - or, if one has a Google account (any flavor), there will be an "ask to join group" button on the group/forum page
 
 ### Other business
+- wish list: tool to report / change metadata in bulk operations (e.g. units for a variable etc)
 - Dom was asked to "improve the debugging experience" by implementing a check for variables being allocated (correctly) or not, depending on their active attribute, when the code is compiled in debug mode - this will need to be added to `cap_gen.py` as well. Example:
 ```
 [ntwa]
