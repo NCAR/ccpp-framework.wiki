@@ -1,3 +1,5 @@
+* [2020-09-29](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2020-09-29)
+* no meeting during week September 21-25, switch from Thursdays to Tuesdays
 * [2020-09-17](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2020-09-17)
 * [2020-09-10](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2020-09-10)
 * [2020-09-03](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2020-09-03)
