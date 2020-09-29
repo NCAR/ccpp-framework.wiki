@@ -19,6 +19,7 @@
     - Xia's renaming of `horizontal_dimension` to `horizontal_loop_extent` PR for ccpp-physics is ready to review - https://github.com/NCAR/ccpp-physics/pull/498
 - Consolidation of standard names (Ligia and Grant) - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
     - 2020/09/17: gone through Statein, Stateout, Sfcprop and Coupling so far
+    - 2020/09/29: halfway through Control
 
 - need to collect some of these changes in a feature/transition_to_capgen branch and send it to EMC at once (only those that don't change the answer)
 
