@@ -30,7 +30,7 @@
 - admins (managers): Laurie, Steve, Dom
 - initial members: Linlin, Man, Ligia, Grant, Julie, Mike
 - currently 32 members
-- from 2020/09/17: how do we spread the word?
+- from 2020/09/17: how do we spread the word - Ligia did all of it!
     - email to GSL modeling group, send to Arun and Fanglin for distribution at EMC
     - DTC staff mailing list, MMM (invite Jimy Dudhia, Dave Gill, Michael Duda, Chris Davis, Laura Fowler)
     - note on CCPP wikis and CCPP website
