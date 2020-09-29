@@ -71,4 +71,7 @@ if (ntwa > 0) then
 end if
 ! now call subroutine that does something with qgrs(:,:,ntwa) ...
 ```
+    - create issue to add `--debug` flag for `cap_gen.py` to generate debugging code in the Fortran caps - see also https://github.com/NCAR/ccpp-framework/issues/294
+    - separate from `--verbose` flag
+    - do not implement in `ccpp_prebuild.py` anymore, go straight to `cap_gen.py`
 - wish list / required features for debugging with CCPP: https://docs.google.com/document/d/1PMMFTu__SEaw8BTuq2FAN4p93tP76lwWVsprQmrLRME/edit 
