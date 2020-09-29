@@ -5,7 +5,7 @@
 - other business
 
 ## `cap_gen.py` progress
-- ...
+- not much progress due to Hurricane Supplemental work
 
 ### Transition to `cap_gen.py`
 - DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
