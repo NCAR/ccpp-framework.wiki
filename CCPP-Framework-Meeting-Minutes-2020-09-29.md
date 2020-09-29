@@ -6,6 +6,7 @@
 
 ## `cap_gen.py` progress
 - not much progress due to Hurricane Supplemental work
+- need to go through open issues next week to prioritize/add/remove as needed
 
 ### Transition to `cap_gen.py`
 - DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
