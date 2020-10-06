@@ -13,8 +13,9 @@
     - check that this isn't an issue for `cap_gen.py`
 - machine module should be auto-generated, https://github.com/NCAR/ccpp-framework/issues/177
     - `machine.F` should remain where it is, but have it use types from `ccpp_cons`
-    - this is something DTC needs to do, and we need to add missing types to `ccpp_cons`; currently `cap_gen.py` has a switch to define `kind_phys` only
-
+    - this is something DTC needs to do, and we need to add missing types to `ccpp_cons`
+    - currently `cap_gen.py` has a switch to define `kind_phys` only
+    - we will define these types as reasonable standard types to use
 
 ## Other business
 - need to review https://github.com/NCAR/ccpp-framework/pull/323 again and merge if satisfied
