@@ -16,7 +16,14 @@
     - this is something DTC needs to do, and we need to add missing types to `ccpp_cons`
     - currently `cap_gen.py` has a switch to define `kind_phys` only
     - we will define these types as reasonable standard types to use
-- PRs that are required for transition but not listed here have a lable "capgen unification" on the issues page
+- need to revisit "Set default values for run time options", https://github.com/NCAR/ccpp-framework/issues/290
+    - not an issue for the transition
+- need to discuss "Add debug switch to capgen", https://github.com/NCAR/ccpp-framework/issues/325
+    - we will have different checks, each with its own logical to turn on/off
+    - for the time being, we will turn on all of those with the master debug switch
+- new issue to implement and support `active` attribute in `cap_gen.py`
+    - required to perform or skip unit conversions and blocked data structures
+- **PRs that are required for transition but not listed here have a project label "capgen unification" on the issues page**
 
 ## Other business
 - need to review https://github.com/NCAR/ccpp-framework/pull/323 again and merge if satisfied
