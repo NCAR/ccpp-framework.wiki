@@ -21,8 +21,9 @@
 - need to discuss "Add debug switch to capgen", https://github.com/NCAR/ccpp-framework/issues/325
     - we will have different checks, each with its own logical to turn on/off
     - for the time being, we will turn on all of those with the master debug switch
-- new issue to implement and support `active` attribute in `cap_gen.py`
+- new issue to implement and support `active` attribute in `cap_gen.py`, https://github.com/NCAR/ccpp-framework/issues/328
     - required to perform or skip unit conversions and blocked data structures
+- new issue to perform unit conversions in `cap_gen.py`, https://github.com/NCAR/ccpp-framework/issues/329
 - **PRs that are required for transition but not listed here have a project label "capgen unification" on the issues page**
 
 ## Other business
