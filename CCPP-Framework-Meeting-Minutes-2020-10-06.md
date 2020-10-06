@@ -24,7 +24,7 @@
 - new issue to implement and support `active` attribute in `cap_gen.py`, https://github.com/NCAR/ccpp-framework/issues/328
     - required to perform or skip unit conversions and blocked data structures
 - new issue to perform unit conversions in `cap_gen.py`, https://github.com/NCAR/ccpp-framework/issues/329
-- **PRs that are required for transition but not listed here have a project label "capgen unification" on the issues page**
+- **PRs that are required for transition but not listed here have a milestone/label "capgen unification" on the issues page**
 
 ## Other business
 - need to review https://github.com/NCAR/ccpp-framework/pull/323 again and merge if satisfied
