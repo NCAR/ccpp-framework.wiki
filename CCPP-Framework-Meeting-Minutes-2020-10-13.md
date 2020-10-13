@@ -1,4 +1,4 @@
-Question about dependencies attribute:
+### Question about dependencies attribute:
 If we have multiple dependencies options, they should be added:
 ```
 dependencies = a.F90,b.F90
@@ -13,3 +13,9 @@ dependencies = a.F90,b.F90
 dependencies = none
 ```
 Error? Ignore second line?
+
+### Answer
+`none` is not compatible with any other option
+
+## Update on transition to cap_gen.py
+- ...
