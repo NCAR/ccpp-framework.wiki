@@ -18,4 +18,8 @@ Error? Ignore second line?
 `none` is not compatible with any other option (but blank is)
 
 ## Update on transition to cap_gen.py
-- ...
+- first bunch of changes merged into master (cleanup/consistency of metadata entries, units, removal of GFS DDTs from radiation)
+- report on consolidation of standard names:
+    - proposed rules to compose standard names (extending CF conventions)
+    - about 3/4 of existing standard names checked
+    - soon-to-be-shared google doc with proposed rules and suggested names for existing variables for discussion; who should be there?
