@@ -17,6 +17,10 @@ Error? Ignore second line?
 ### Answer
 `none` is not compatible with any other option (but blank is)
 
+### Notes
+- duplicates are allowed, dependencies will be returned as a list
+- need more information for Julie to write documentation
+
 ## Update on transition to cap_gen.py
 - first bunch of changes merged into master (cleanup/consistency of metadata entries, units, removal of GFS DDTs from radiation)
 - report on consolidation of standard names:
