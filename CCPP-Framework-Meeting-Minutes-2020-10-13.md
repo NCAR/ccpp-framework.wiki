@@ -15,7 +15,7 @@ dependencies = none
 Error? Ignore second line?
 
 ### Answer
-`none` is not compatible with any other option
+`none` is not compatible with any other option (but blank is)
 
 ## Update on transition to cap_gen.py
 - ...
