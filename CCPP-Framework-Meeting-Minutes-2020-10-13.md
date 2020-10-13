@@ -23,3 +23,7 @@ Error? Ignore second line?
     - proposed rules to compose standard names (extending CF conventions)
     - about 3/4 of existing standard names checked
     - soon-to-be-shared google doc with proposed rules and suggested names for existing variables for discussion; who should be there?
+- current clean up work in the UFS (removal of gnumake build, removal of IPD) will make the transition to `cap_gen.py` easier
+
+## Other business
+- bug in `cap_gen.py` that allowed to have the same standard name for two variables in different DDTs; see https://github.com/NCAR/ccpp-framework/issues/333
