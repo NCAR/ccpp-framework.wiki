@@ -16,7 +16,8 @@
         - Should we discuss the need to support optional arguments with physics developers? If so, we should lay out the alternatives to them
 - Consolidation of standard names (Ligia and Grant) - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
     - No progress this week
-    - Dave looked at the document and it looks ok for MMM, also ok for CGD
+    - Dave looked at the document and it looks ok for MMM
+    - will be reviewed by CGD
 
 ### Other business
 - ...
