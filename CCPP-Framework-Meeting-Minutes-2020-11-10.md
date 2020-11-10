@@ -20,6 +20,8 @@
      |                                                                             1
 Error: Name at (1) is too long
 ```
+
+    - we could set limits of 15 or 20 characters for the suite name, and similar for the group name (truncate or yell at developers/users?)
 - Consolidation of standard names (Ligia and Grant) - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
 
 ### Other business
