@@ -24,4 +24,4 @@
 - Consolidation of standard names (Ligia and Grant) - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
 
 ### Other business
-- ...
+- UFS training debrief
