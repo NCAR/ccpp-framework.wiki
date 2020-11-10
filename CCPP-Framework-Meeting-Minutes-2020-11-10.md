@@ -5,7 +5,8 @@
 
 ## `cap_gen.py` progress
 - Steve created the long-awaited PR for Julie; `cap_gen.py` can now parse `ccpp-table-properties` and dependencies
-    - has this been merged?
+    - Dom forgot to review it, doing today
+- now working on build (see GitHub issues), then code generation
 
 ### Transition to `cap_gen.py`
 - Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
