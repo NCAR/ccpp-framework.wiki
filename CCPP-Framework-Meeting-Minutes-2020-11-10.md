@@ -15,6 +15,11 @@
 - `timestep_init`, `timestep_finalize` - issue with too long subroutine names in Fortran
     - internally use `tsinit` and `tsfinal`?
     - happens frequently with SCM, but only created warnings not errors - different compiler (GNU vs Intel)?
+```
+39 |    function FV3_GFS_2017_gfdlmp_regional_c768_fast_physics_timestep_init_cap() result(ierr)
+     |                                                                             1
+Error: Name at (1) is too long
+```
 - Consolidation of standard names (Ligia and Grant) - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
 
 ### Other business
