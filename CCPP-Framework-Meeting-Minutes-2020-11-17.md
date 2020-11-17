@@ -1,12 +1,12 @@
 ## Agenda
 - `cap_gen.py` progress
-- transition to `cap_gen.py`
+- Transition to `cap_gen.py`
 - NOAA / NCAR-ACOM model development
-- other business
+- Other business
 
 ### `cap_gen.py` progress
 - Steve is making progress, working on build issues (compile all suites if none specified; can use wildcards etc.)
-- need to talk about how to implement the unit conversion in `cap_gen.py`
+- Need to talk about how to implement the unit conversion in `cap_gen.py`
 - October 6 meetings notes list all issues that need to be addressed - add label to issues to identify
 
 ### Transition to `cap_gen.py`
@@ -16,12 +16,12 @@
     - From two weeks ago: Do we need consent from developers to not support optional arguments? Do we tell developers to not use them right away? Do they need alternatives? Whom to contact? EMC, GSL, Robert & Dustin
     - Dom will do
 - `timestep_init`, `timestep_finalize` - issue with too long subroutine names in Fortran
-    - internally use `tsinit` and `tsfinal` for `ccpp_prebuild.py`
-    - happens frequently with SCM, but only created warnings not errors - different compiler (GNU vs Intel)?
+    - Internally use `tsinit` and `tsfinal` for `ccpp_prebuild.py`
+    - Happens frequently with SCM, but only created warnings not errors - different compiler (GNU vs Intel)?
       `39 |    function FV3_GFS_2017_gfdlmp_regional_c768_fast_physics_timestep_init_cap() result(ierr)`
       `|                                                                             1`
       `Error: Name at (1) is too long`
-    - we could set limits of 15 or 20 characters for the suite name, and similar for the group name
+    - We could set limits of 15 or 20 characters for the suite name, and similar for the group name
         - truncate using some logic, and then put the full name in a comment
         - recommend users to use shorter names for suites and groups to avoid having their cap names truncated
 - Consolidation of standard names (Ligia and Grant) - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
@@ -29,7 +29,9 @@
     - Grant working with Dave in the context of getting MPAS physics into CCPP
 
 ### NOAA / NCAR-ACOM model development
-- ...
+- Ligia attended a meeting with NOAA-GSL and NCAR-ACOM folks (Georg Grell, Mary Barth, Andrew Conley)
+- NCAR-ACOM is implementing their physics differently (Fortran API that creates argument lists at runtime), because they think that CCPP would be too complicated for this purpose (different metadata files for different argument lists for the chemistry routines)
+- A follow-up email summarizes action items, one of them to test a MICM-generated chemistry code (CCPP compliant) in the NOAA model
 
 ### Other business
 - ...
