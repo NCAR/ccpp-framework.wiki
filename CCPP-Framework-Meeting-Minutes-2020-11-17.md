@@ -33,6 +33,7 @@
 - NCAR-ACOM is implementing their physics differently (Fortran API that creates argument lists at runtime), because they think that CCPP would be too complicated for this purpose (different metadata files for different argument lists for the chemistry routines)
 - A follow-up email summarizes action items, one of them to test a MICM-generated chemistry code (CCPP compliant) in the NOAA model
 - Steve: ACOM should be able to do what they need to do with CCPP (some work needs to be here, but there is no principal issue)
+- The "ACOM way" would require every model to implement the Fortran API in their model, something that the CCPP is avoiding
 
 ### Other business
 - ...
