@@ -37,4 +37,4 @@
 - How much of this has been discussed with the SIMA and MUSICA working groups? Is there a communication issue?
 
 ### Other business
-- ...
+- Progress on CCPP physics governance: Louisa Nance (DTC) has contacted several organizations to name representatives
