@@ -35,6 +35,7 @@
 - Steve: ACOM should be able to do what they need to do with CCPP (some work needs to be here, but there is no principal issue)
 - The "ACOM way" would require every model to implement the Fortran API in their model, something that the CCPP is avoiding
 - How much of this has been discussed with the SIMA and MUSICA working groups? Is there a communication issue?
+- Should we invite ACOM again to discuss the issues? Developing in different directions may also impact GSL chemistry work etc.
 
 ### Other business
 - Progress on CCPP physics governance: Louisa Nance (DTC) has contacted several organizations to name representatives
