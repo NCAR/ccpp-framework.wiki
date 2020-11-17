@@ -1,17 +1,17 @@
 ## Agenda
-- `cap_gen.py` progress
-- Transition to `cap_gen.py`
+- `capgen.py` progress
+- Transition to `capgen.py`
 - NOAA / NCAR-ACOM model development
 - Other business
 
-### `cap_gen.py` progress
+### `capgen.py` progress
 - Steve is making progress, working on build issues (compile all suites if none specified; can use wildcards etc.)
-- Need to talk about how to implement the unit conversion in `cap_gen.py`
+- Need to talk about how to implement the unit conversion in `capgen.py`
 - October 6 meetings notes list all issues that need to be addressed - add label to issues to identify
 
-### Transition to `cap_gen.py`
+### Transition to `capgen.py`
 - Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
-- Things that need to happen for transitioning UFS to `cap_gen.py` (https://docs.google.com/document/d/1M3mCO3ESR9OJqLyUbQf-ahJtmfmGKilZlWaBTxsfMRk/edit?usp=sharing)
+- Things that need to happen for transitioning UFS to `capgen.py` (https://docs.google.com/document/d/1M3mCO3ESR9OJqLyUbQf-ahJtmfmGKilZlWaBTxsfMRk/edit?usp=sharing)
 - Follow up on discussion of last week on removal of optional arguments (or not)
     - From two weeks ago: Do we need consent from developers to not support optional arguments? Do we tell developers to not use them right away? Do they need alternatives? Whom to contact? EMC, GSL, Robert & Dustin
     - Dom will do
