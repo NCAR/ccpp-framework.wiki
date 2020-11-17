@@ -13,6 +13,7 @@
 - Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
 - Things that need to happen for transitioning UFS to `cap_gen.py` (https://docs.google.com/document/d/1M3mCO3ESR9OJqLyUbQf-ahJtmfmGKilZlWaBTxsfMRk/edit?usp=sharing)
 - Follow up on discussion of last week on removal of optional arguments (or not)
+    - From two weeks ago: Do we need consent from developers to not support optional arguments? Do we tell developers to not use them right away? Do they need alternatives? Whom to contact? EMC, GSL, Robert & Dustin
 - `timestep_init`, `timestep_finalize` - issue with too long subroutine names in Fortran
     - internally use `tsinit` and `tsfinal` for `ccpp_prebuild.py`
     - happens frequently with SCM, but only created warnings not errors - different compiler (GNU vs Intel)?
