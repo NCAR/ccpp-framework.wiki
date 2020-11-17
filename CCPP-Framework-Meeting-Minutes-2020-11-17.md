@@ -5,7 +5,9 @@
 - other business
 
 ### `cap_gen.py` progress
-- ...
+- Steve is making progress, working on build issues (compile all suites if none specified; can use wildcards etc.)
+- need to talk about how to implement the unit conversion in `cap_gen.py`
+- October 6 meetings notes list all issues that need to be addressed - add label to issues to identify
 
 ### Transition to `cap_gen.py`
 - Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
