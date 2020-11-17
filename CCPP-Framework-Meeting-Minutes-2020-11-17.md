@@ -25,6 +25,8 @@
         - truncate using some logic, and then put the full name in a comment
         - recommend users to use shorter names for suites and groups to avoid having their cap names truncated
 - Consolidation of standard names (Ligia and Grant) - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
+    - No progress since last week
+    - Grant working with Dave in the context of getting MPAS physics into CCPP
 
 ### NOAA / NCAR-ACOM model development
 - ...
