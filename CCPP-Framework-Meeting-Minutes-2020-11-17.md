@@ -36,7 +36,7 @@
 - The "ACOM way" would require every model to implement the Fortran API in their model, something that the CCPP is avoiding
 - How much of this has been discussed with the SIMA and MUSICA working groups? Is there a communication issue?
 - Should we invite ACOM again to discuss the issues? Developing in different directions may also impact GSL chemistry work etc.
-- We (some of us at least) should look at the documented prototype of ACOM's approach to understand better what they are trying to do
+- We (some of us at least) should look at the documented prototype of ACOM's approach to understand better what they are trying to do; see https://github.com/NCAR/DemoChemMapping
 
 ### Other business
 - Progress on CCPP physics governance: Louisa Nance (DTC) has contacted several organizations to name representatives
