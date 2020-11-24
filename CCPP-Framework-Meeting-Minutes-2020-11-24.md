@@ -33,6 +33,7 @@
 - If chemistry connections are done outside of CCPP, this will be a major drawback for collaboration - other efforts at GSL aim at breaking the chemistry up into CCPP components
 - Complication: chemistry may use complex derived data types, this will require good documentation in metadata for CCPP to work
     - CCPP-ized runtime data structures for chemistry arrays - this needs to be worked on
+- Should we ask the MUSICA working group to give an update in this meeting?
 
 ### Other business
 - Progress on CCPP physics governance?
