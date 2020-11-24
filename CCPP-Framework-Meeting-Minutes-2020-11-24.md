@@ -9,6 +9,7 @@
 - This fixed #278 and #293
 - Now working on #259 and #306, another PR will be #314, #328, #329 and #337
 - We don't have a plan yet how to handle optional arguments
+- Also looking at "advective species feature" requested by NRL (#282)
 
 ### Transition to `capgen.py`
 - Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
