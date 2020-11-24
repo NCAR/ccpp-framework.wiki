@@ -11,6 +11,7 @@
 - We don't have a plan yet how to handle optional arguments
 - Also looking at "advective species feature" requested by NRL (#282)
     - We should touch base with them in one of the following ccpp-framework meetings; want Cheryl, Dave, Francis, Steve, Grant, Dom as well
+    - DTC needs to develop a mechanism to avoid using the `field_table` - use an internal field table approach, similar to the internal input file?
 
 ### Transition to `capgen.py`
 - Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
