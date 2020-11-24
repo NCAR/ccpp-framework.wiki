@@ -6,7 +6,7 @@
 
 ### `capgen.py` progress
 - Build updates for unification: https://github.com/NCAR/ccpp-framework/pull/339
-- ...
+- This fixed #278 and #293, now working on #259 and #306
 
 ### Transition to `capgen.py`
 - Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
