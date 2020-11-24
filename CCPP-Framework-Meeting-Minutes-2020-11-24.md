@@ -1,0 +1,26 @@
+## Agenda
+- `capgen.py` progress
+- Transition to `capgen.py`
+- NOAA / NCAR-ACOM model development
+- Other business
+
+### `capgen.py` progress
+- Build updates for unification: https://github.com/NCAR/ccpp-framework/pull/339
+- ...
+
+### Transition to `capgen.py`
+- Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
+- Things that need to happen for transitioning UFS to `capgen.py` (https://docs.google.com/document/d/1M3mCO3ESR9OJqLyUbQf-ahJtmfmGKilZlWaBTxsfMRk/edit?usp=sharing)
+- Follow up on discussion of last week on removal of optional arguments (or not)
+    - From two weeks ago: Do we need consent from developers to not support optional arguments? Do we tell developers to not use them right away? Do they need alternatives? Whom to contact? EMC, GSL, Robert & Dustin
+    - Dom will do - after Thanksgiving
+- `timestep_init`, `timestep_finalize` - Dom is working on this
+- Consolidation of standard names (Ligia and Grant) - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
+    - No progress since last week
+    - Grant working with Dave in the context of getting MPAS physics into CCPP
+
+### NOAA / NCAR-ACOM model development
+- ...
+
+### Other business
+- Progress on CCPP physics governance?
