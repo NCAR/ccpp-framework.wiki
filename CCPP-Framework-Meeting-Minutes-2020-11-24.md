@@ -31,6 +31,8 @@
     (1) Connecting a chemistry suite with a host model will still be done using CCPP
     (2) How to connect chemistry internally - could use CCPP (we believe that it would be possible to do this) or something else (this seems like what they want to do)
 - If chemistry connections are done outside of CCPP, this will be a major drawback for collaboration - other efforts at GSL aim at breaking the chemistry up into CCPP components
+- Complication: chemistry may use complex derived data types, this will require good documentation in metadata for CCPP to work
+    - CCPP-ized runtime data structures for chemistry arrays - this needs to be worked on
 
 ### Other business
 - Progress on CCPP physics governance?
