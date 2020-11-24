@@ -24,7 +24,6 @@
 - cleanup of grandfathered stuff (Xia): See https://docs.google.com/spreadsheets/d/1rUMEG0yhZaJvbsl3OawlBzYwLYzo1XBPQfsBZZto63I/edit?usp=sharing
 - Consolidation of standard names (Ligia and Grant) - https://docs.google.com/spreadsheets/d/1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o/edit#gid=613941307
     - No progress since last week
-    - Grant working with Dave in the context of getting MPAS physics into CCPP
 
 ### NOAA / NCAR-ACOM model development
 - ...
