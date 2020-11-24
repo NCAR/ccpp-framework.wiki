@@ -26,7 +26,11 @@
     - No progress since last week
 
 ### NOAA / NCAR-ACOM model development
-- ...
+- Ligia and Dom met with Georg and Jordan (Schnell); Georg and Jordan are under the impression that ACOM will still use CCPP?
+- Steve met with SIMA co-leads to seek clarification. Need to distinguish between two different things:
+    (1) Connecting a chemistry suite with a host model will still be done using CCPP
+    (2) How to connect chemistry internally - could use CCPP (we believe that it would be possible to do this) or something else (this seems like what they want to do)
+- If chemistry connections are done outside of CCPP, this will be a major drawback for collaboration - other efforts at GSL aim at breaking the chemistry up into CCPP components
 
 ### Other business
 - Progress on CCPP physics governance?
