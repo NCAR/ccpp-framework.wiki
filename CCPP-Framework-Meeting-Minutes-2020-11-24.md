@@ -34,6 +34,7 @@
 - Complication: chemistry may use complex derived data types, this will require good documentation in metadata for CCPP to work
     - CCPP-ized runtime data structures for chemistry arrays - this needs to be worked on
 - Should we ask the MUSICA working group to give an update in this meeting?
+    - possibly after MUSICA meeting in early December
 
 ### Other business
 - Progress on CCPP physics governance?
