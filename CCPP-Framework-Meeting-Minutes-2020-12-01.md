@@ -24,6 +24,8 @@
     - Biggest part of the work is how to allocate memory and initialize variables for the LSM
 - Work on our end could be to autogenerate the NUOPC cap using the ccpp-framework, and the ESMF team would be glad to support us
 - Steve will not be able to work on this, but support DTC in the development
+- Steve's current work on the proof of concept for a "NUOPC Compliant CCPP Framework": see https://github.com/NCAR/ccpp-framework/projects/2
+    - issue is that nobody has a use case for this capability
 
 ### Other business
 - ...
