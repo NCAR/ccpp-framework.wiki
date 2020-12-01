@@ -18,7 +18,11 @@
 - Transition now pushed out to end of February, hopefully for the last time!
 
 ### CCPP/NUOPC interoperability
-- ...
+- Upcoming funding cycle for the DTC, this would be an opportunity to submit this work
+- The ESMF group submitted a JTTI proposal to call the land surface model (from CCPP) as a NUOPC component
+    - Not a general implementation for CCPP-NUOPC integration, but specific to LSMs
+    - Biggest part of the work is how to allocate memory and initialize variables for the LSM
+- Work on our end could be to autogenerate the NUOPC cap using the ccpp-framework, and the ESMF team would be glad to support us
 
 ### Other business
 - ...
