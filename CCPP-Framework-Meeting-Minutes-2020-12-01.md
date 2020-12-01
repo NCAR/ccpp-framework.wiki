@@ -1,0 +1,22 @@
+## Agenda
+- `capgen.py` progress
+- Transition to `capgen.py`
+- CCPP/NUOPC interoperability
+- Other business
+
+### `capgen.py` progress
+- Action item from last week: Need plan yet how to handle optional arguments (Dom to reach out to developers - EMC, GSL, Robert & Dustin - whether this is needed)
+- Action item from last week: "Advective species feature" requested by NRL (#282)
+    - We should touch base with them in one of the following ccpp-framework meetings; want Cheryl, Dave, Francis, Steve, Grant, Dom as well
+    - DTC needs to develop a mechanism to avoid using the `field_table` - use an internal field table approach, similar to the internal input file?
+
+### Transition to `capgen.py`
+- Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
+- Things that need to happen for transitioning UFS to `capgen.py` (https://docs.google.com/document/d/1M3mCO3ESR9OJqLyUbQf-ahJtmfmGKilZlWaBTxsfMRk/edit?usp=sharing)
+- Transition now pushed out to end of February, hopefully for the last time!
+
+### CCPP/NUOPC interoperability
+- ...
+
+### Other business
+- ...
