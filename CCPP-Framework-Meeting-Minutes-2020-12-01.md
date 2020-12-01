@@ -28,4 +28,4 @@
     - issue is that nobody has a use case for this capability
 
 ### Other business
-- ...
+- Stay tuned for the DTC holiday party on Dec 15 4pm!
