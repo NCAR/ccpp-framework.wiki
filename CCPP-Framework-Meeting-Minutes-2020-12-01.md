@@ -5,6 +5,7 @@
 - Other business
 
 ### `capgen.py` progress
+- update list of ccpp-framework issues with `capgen_unification` label
 - Action item from last week: Need plan yet how to handle optional arguments (Dom to reach out to developers - EMC, GSL, Robert & Dustin - whether this is needed)
 - Action item from last week: "Advective species feature" requested by NRL (#282)
     - We should touch base with them in one of the following ccpp-framework meetings; want Cheryl, Dave, Francis, Steve, Grant, Dom as well
