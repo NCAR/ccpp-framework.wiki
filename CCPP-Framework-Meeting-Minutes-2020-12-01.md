@@ -23,6 +23,7 @@
     - Not a general implementation for CCPP-NUOPC integration, but specific to LSMs
     - Biggest part of the work is how to allocate memory and initialize variables for the LSM
 - Work on our end could be to autogenerate the NUOPC cap using the ccpp-framework, and the ESMF team would be glad to support us
+- Steve will not be able to work on this, but support DTC in the development
 
 ### Other business
 - ...
