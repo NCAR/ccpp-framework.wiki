@@ -23,4 +23,3 @@
 ### Other business
 - Update on CCPP/NUOPC interoperability?
 - Random number generators
-- Stay tuned for the DTC holiday party on Dec 15 4pm! ?!?!?!?!?!
