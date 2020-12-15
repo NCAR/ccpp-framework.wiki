@@ -9,7 +9,7 @@
 - DTC needs to develop a mechanism to avoid using the `field_table` - use an internal field table approach, similar to the internal input file? --> Dom to create issue in UFS
 
 ### Advective species feature
-- from last week: upload presentation from Steve to 12/08/2020 meeting minutes
+- continue discussion from last week: upload presentation from Steve to meeting minutes
 - ...
 
 ### Transition to `capgen.py`
