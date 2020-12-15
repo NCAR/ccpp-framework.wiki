@@ -15,7 +15,7 @@
 ### Transition to `capgen.py`
 - Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
 - Things that need to happen for transitioning UFS to `capgen.py` (https://docs.google.com/document/d/1M3mCO3ESR9OJqLyUbQf-ahJtmfmGKilZlWaBTxsfMRk/edit?usp=sharing)
-- Dom is making great progress on the `timestep_init` and `timestep_final` implementation
+- Dom is making good progress on the `timestep_init` and `timestep_final` implementation
     - PRs will be ready for first review soon
 - GFS v16 reference tag created in ufs-weather-model develop code on 12/14/2020 --> time to remove IPD
 - Transition at the end of February
