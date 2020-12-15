@@ -24,3 +24,4 @@
 - Update on CCPP/NUOPC interoperability?
 - Random number generators
     - CCPP should provide a number generator if not provided by something else
+- next meeting on Dec 29!
