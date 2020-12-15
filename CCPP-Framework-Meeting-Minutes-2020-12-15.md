@@ -23,3 +23,4 @@
 ### Other business
 - Update on CCPP/NUOPC interoperability?
 - Random number generators
+    - CCPP should provide a number generator if not provided by something else
