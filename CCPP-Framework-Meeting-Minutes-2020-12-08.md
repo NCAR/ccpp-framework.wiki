@@ -11,8 +11,8 @@
 ### Advective species feature
 - "Advective species feature" requested by NRL (#282, #276)
 - possible avenue for removing the duplication of state variables (`Statein`, `Stateout`) - need to check fv3atm code
-- **upload presentation from Steve here**
-- ...
+- [presentation from Steve](https://drive.google.com/file/d/165U4FgDP5w5EXqQu2BUFUNg0vNEUd_UT/view?usp=sharing)
+- [In-progress design document](https://docs.google.com/document/d/1X2bEs-hrb1Kb-ZS8IpR5VMemURs4CZlk60yWy068Qy8/edit?usp=sharing)
 
 ### Transition to `capgen.py`
 - Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
