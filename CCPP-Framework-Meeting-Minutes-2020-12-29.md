@@ -20,6 +20,15 @@
 
 ### Other business
 - Update on CCPP/NUOPC interoperability?
+    - we are not going to submit a proposal to the NOAA OAR funds through DTC (would have taken too much of the available resources)
+    - waiting for other opportunities
+- GPU capabilities for CCPP
+    - GFDL working with Vulcan Inc on GPU port of FV3
+        - using DOE resources
+        - done so far: basic port of FV3 to GPU (using GridTools4Py)
+        - plan is to drop this dycore into NASA's GEOS model
+        - need GPU-enabled physics, possibility to use CCPP
+        - conversation ongoing
 - Random number generators
     - CCPP should provide a number generator if not provided by something else
     - see https://github.com/ufs-community/ufs-weather-model/issues/324
