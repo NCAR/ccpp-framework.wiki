@@ -15,7 +15,7 @@
 - Dom is making good progress on the `timestep_init` and `timestep_final` implementation
     - PRs will ready for review
     - all tests b4b identical except three!
-- GFS v16 reference tag created in ufs-weather-model develop code on 12/14/2020 --> time to remove IPD
+- GFS v16 reference tag created in ufs-weather-model develop code on 12/14/2020 --> IPD removed (at least all source files) on 12/29/2020
 - Transition at the end of February
 
 ### Other business
