@@ -22,4 +22,5 @@
 - Update on CCPP/NUOPC interoperability?
 - Random number generators
     - CCPP should provide a number generator if not provided by something else
-- next meeting on Dec 29!
+    - see https://github.com/ufs-community/ufs-weather-model/issues/324
+
