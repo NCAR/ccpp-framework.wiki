@@ -29,6 +29,10 @@
         - plan is to drop this dycore into NASA's GEOS model
         - need GPU-enabled physics, possibility to use CCPP
         - conversation ongoing
+    - Questions:
+        - Which programming paradigm will work for us?
+        - Different scenarios: run everything on GPUs, or offload only selected parameterizations (more difficult)
+        - For better performance, some work may be needed on the actual parameterizations
 - Random number generators
     - CCPP should provide a number generator if not provided by something else
     - see https://github.com/ufs-community/ufs-weather-model/issues/324
