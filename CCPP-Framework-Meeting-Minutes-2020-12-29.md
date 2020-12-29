@@ -34,6 +34,7 @@
         - Different scenarios: run everything on GPUs, or offload only selected parameterizations (more difficult)
         - For better performance, some work may be needed on the actual parameterizations
 - Random number generators
-    - CCPP should provide a number generator if not provided by something else?
+    - Should CCPP provide a number generator if not provided by something else?
+    - Or make it an external dependency? Which interface?
     - See https://github.com/ufs-community/ufs-weather-model/issues/324
 
