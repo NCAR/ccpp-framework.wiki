@@ -14,6 +14,7 @@
 - Things that need to happen for transitioning UFS to `capgen.py` (https://docs.google.com/document/d/1M3mCO3ESR9OJqLyUbQf-ahJtmfmGKilZlWaBTxsfMRk/edit?usp=sharing)
 - `timestep_init` and `timestep_final` implementation will be merged mid January
 - Transition at the end of February
+- Dictionary of standard names:
 
 ### Other business
 - Physics interoperability / shared code - example NoahMP
