@@ -13,6 +13,7 @@
 - CCPP error handler (another lightweight module)
     - when switch over from current error handling variables?
     - probably best after the transition to `capgen.py`
+    - possibility for a smooth transition (could use either new error handler or keep using `errmsg` and `errflg` in scheme, framework does the rest)
 
 ### Transition to `capgen.py`
 - Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
