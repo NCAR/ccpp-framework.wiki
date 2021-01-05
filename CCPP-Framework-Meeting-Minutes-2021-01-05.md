@@ -17,6 +17,9 @@
 - Dictionary of standard names:
     -  https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o%2Fedit%23gid%3D1778121391
     - largely in agreement, a few clarifications and suggestions for abbreviations, what is the default if not explicitly spelled out
+    - binary mask versus other types of masks (three categories, ...)
+    - flag, option, switch, control, ... --> use flag for boolean true/false, control for integer
+    - CCPP error handling variables - better standard names
 - Is the `active` attribute implementation in `ccpp_prebuild.py` a good one, or the implementation in `capgen.py`? What is the best way forward?
 
 ### Other business
