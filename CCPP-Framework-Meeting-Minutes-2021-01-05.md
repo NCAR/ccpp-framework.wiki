@@ -17,3 +17,4 @@
 
 ### Other business
 - Physics interoperability / shared code - example NoahMP
+    - error handling
