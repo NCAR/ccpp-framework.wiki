@@ -21,6 +21,7 @@
     - flag, option, switch, control, ... --> use flag for boolean true/false, control for integer
     - CCPP error handling variables - better standard names
     - need a convention on how to order the components that make up a standard name: variable name, at xyz, for abc, ...; where does "tendency_of" go?
+    - CF does define rules for the order of standard name components
 - Is the `active` attribute implementation in `ccpp_prebuild.py` a good one, or the implementation in `capgen.py`? What is the best way forward?
 
 ### Other business
