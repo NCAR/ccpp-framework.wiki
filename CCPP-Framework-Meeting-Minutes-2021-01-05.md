@@ -8,6 +8,11 @@
 ### `capgen.py` progress
 - Need plan yet how to handle optional arguments (Dom to reach out to developers - EMC, GSL, Robert & Dustin, Phil, NRL)
 - DTC needs to develop a mechanism to avoid using the `field_table` - use an internal field table approach, similar to the internal input file? --> Dom to create issue in UFS
+- where to put little helper libraries such as a hash table etc?
+    - for now, make a submodule of ccpp-framework
+- CCPP error handler (another lightweight module)
+    - when switch over from current error handling variables?
+    - probably best after the transition to `capgen.py`
 
 ### Transition to `capgen.py`
 - Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing)
