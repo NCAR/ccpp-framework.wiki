@@ -34,3 +34,4 @@
 ### Other business
 - Physics interoperability / shared code - example NoahMP
     - error handling
+- Suite definition file examples from the UFS: https://github.com/NOAA-EMC/fv3atm/tree/develop/ccpp/suites
