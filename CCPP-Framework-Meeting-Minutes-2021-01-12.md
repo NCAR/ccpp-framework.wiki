@@ -29,3 +29,4 @@
         - External contributions to the code
         - Need code owners for physics sitting in ccpp-physics repository
         - Need sufficient test coverage and agreement who creates, maintains and runs the tests
+        - Can we define what a suitable test set looks like?
