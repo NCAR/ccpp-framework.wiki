@@ -24,3 +24,6 @@
     - One solution is to have operations maintains their own fork with the necessary modifications based on a tag from the authoritative repository
     - An example where it works well is RRTMGP, but we expect it to be more difficult for Thompson MP
     - Other candidates: NoahMP, MYNN, ...
+    - How far does CCPP governance (coding standards, ...) go? Just to the CCPP entry points or further down?
+        - But models have their own standards and requirements
+        - External contributions to the code
