@@ -30,3 +30,4 @@
         - Need code owners for physics sitting in ccpp-physics repository
         - Need sufficient test coverage and agreement who creates, maintains and runs the tests
         - Can we define what a suitable test set looks like?
+        - Statistics (e.g. ensemble consistence tests) can help with accepting answer changes, but do not solve the problem
