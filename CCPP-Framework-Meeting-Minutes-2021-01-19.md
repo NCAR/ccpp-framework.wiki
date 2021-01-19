@@ -10,7 +10,7 @@
     - Is this good enough for everyone? Build time or runtime requirement?
     - Or make "optional" a keyword that evaluates to "true" or "false" in the suite definition file?
     - Brainstorming: always look for "exclude" or "include" list of variables for the scheme in suite definition file?
-    - How does this related to the "active" attribute - does it?
+    - How does this relate to the "active" attribute - does it?
 - DTC needs to develop a mechanism to avoid using the `field_table` - use an internal field table approach, similar to the internal input file?
     - Dom talked to Jun Wang and Rusty Benson, seems possible to do but need to test
 
