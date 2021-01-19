@@ -4,6 +4,7 @@
 - Other business
 
 ### `capgen.py` progress
+- Steve working on a restructured, more general code
 - Need plan yet how to handle optional arguments (Dom to reach out to developers - EMC, GSL, Robert & Dustin, Phil, NRL)
 - DTC needs to develop a mechanism to avoid using the `field_table` - use an internal field table approach, similar to the internal input file?
     - Dom talked to Jun Wang and Rusty Benson, seems possible to do but need to test
