@@ -9,7 +9,8 @@
     - Suite needs `horizontal_loop_begin` and `horizontal_loop_end`
     - Chunked data turns into a flat array for suite-created data
     - UFS provides information on number of blocks, blocksizes, ... - information is scattered (some in host model, some in ccpp-framework)
-    - Host model most either provide these details when using blocked data structures, or `horizontal_loop_begin`/`horizontal_loop_end` when using flat data structures 
+        - what we have now might work as it is
+    - Host model most either provide these details when using blocked data structures, or `horizontal_loop_begin`/`horizontal_loop_end` when using flat data structures
     - UFS only does "no blocks at all" (init/final) phases, or the same blocks throughout the run
     - CCPP has a requirement to be able to use different block sizes for different parts of the physics
 
