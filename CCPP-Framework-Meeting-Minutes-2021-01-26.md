@@ -10,7 +10,8 @@
     - Chunked data turns into a flat array for suite-created data
 
 ### Transition to `capgen.py`
-- 
+- Still working on the last IPD cleanup steps, and updating/simplifying the codebase
+- Is it still realistic to target a transition to `capgen.py` by the end of February?
 
 ### Other business
 - 
