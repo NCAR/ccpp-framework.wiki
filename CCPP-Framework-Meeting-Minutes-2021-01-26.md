@@ -14,6 +14,7 @@
     - UFS only does "no blocks at all" (init/final) phases, or the same blocks throughout the run
     - CCPP has a requirement to be able to use different block sizes for different parts of the physics
 - CCPP technical documentation - needs to be updated for `capgen.py`. Who is going to do that? And when?
+    - Update as we transition the UFS to `capgen.py` (repository is NCAR ccpp-doc)
 
 ### Transition to `capgen.py`
 - Still working on the last IPD cleanup steps, and updating/simplifying the codebase
