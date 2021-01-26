@@ -13,6 +13,7 @@
     - Host model most provide these block details when using blocked data structures, and/or `horizontal_loop_begin`/`horizontal_loop_end` when using flat data structures
     - UFS only does "no blocks at all" (init/final) phases, or the same blocks throughout the run
     - CCPP has a requirement to be able to use different block sizes for different parts of the physics
+- CCPP technical documentation - needs to be updated for `capgen.py`. Who is going to do that? And when?
 
 ### Transition to `capgen.py`
 - Still working on the last IPD cleanup steps, and updating/simplifying the codebase
@@ -21,4 +22,4 @@
    - Need to consider Hurricane Supplemental projects that utilize `capgen.py` with the UFS (deliverable is end of June 2021)
 
 ### Other business
-- 
+- n/a
