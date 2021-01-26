@@ -17,6 +17,7 @@
 ### Transition to `capgen.py`
 - Still working on the last IPD cleanup steps, and updating/simplifying the codebase
 - Is it still realistic to target a transition to `capgen.py` by the end of February?
+   - Plan on beginning the transition at the end of February - this would mean end of March
 
 ### Other business
 - 
