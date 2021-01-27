@@ -23,4 +23,4 @@
    - Need to consider Hurricane Supplemental projects that utilize `capgen.py` with the UFS (deliverable is end of June 2021)
 
 ### Other business
-- n/a
+- CCPP-MUSICA: invite developers from NCAR side to ccpp-framework meeting on February 16 (Ligia will do)
