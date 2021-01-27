@@ -11,6 +11,7 @@
     - UFS provides information on number of blocks, blocksizes, ... - information is scattered (some in host model, some in ccpp-framework)
         - what we have now might work as it is
     - Host model most provide these block details when using blocked data structures, and/or `horizontal_loop_begin`/`horizontal_loop_end` when using flat data structures
+        - Possible issue with the _and_, we could end up with two (different) definitions of `horizontal_loop_begin`/`horizontal_loop_end`.
     - UFS only does "no blocks at all" (init/final) phases, or the same blocks throughout the run
     - CCPP has a requirement to be able to use different block sizes for different parts of the physics
 - CCPP technical documentation - needs to be updated for `capgen.py`. Who is going to do that? And when?
