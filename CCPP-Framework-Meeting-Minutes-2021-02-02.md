@@ -9,6 +9,7 @@
 - Concern about new rule for host model provision of 'block' information:
     - Host model most provide these block details when using blocked data structures, and/or `horizontal_loop_begin`/`horizontal_loop_end` when using flat data structures
         - Possible issue with the _and_, we could end up with two (different) definitions of `horizontal_loop_begin`/`horizontal_loop_end`.
+    - Need to restrict the host model to use either/or, not both
 
 ### Transition to `capgen.py`
 - Updated DTC timeline and resource chart (https://docs.google.com/spreadsheets/d/1XbSF1ejYcPMrVtZtk1OSiMX-vI5srLkwEUhyAirGr8k/edit?usp=sharing) - final date for transition is April 5, 2021
