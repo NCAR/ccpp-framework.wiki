@@ -21,3 +21,7 @@
     - Clean up grandfathered stuff (use of constants)
 
 ### Other business
+- need to create issues for additional tasks in DTC statement of work:
+    - automatic array transformations (e.g. k,i to i,k)
+    - calculate derived variables (e.g. potential temperature from temperature and geopotential)
+    - ...
