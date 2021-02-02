@@ -10,5 +10,6 @@
         - Possible issue with the _and_, we could end up with two (different) definitions of `horizontal_loop_begin`/`horizontal_loop_end`.
 
 ### Transition to `capgen.py`
+- Dom started working on the last IPD cleanup steps, and updating/simplifying the codebase
 
 ### Other business
