@@ -25,3 +25,5 @@
     - automatic array transformations (e.g. k,i to i,k)
     - calculate derived variables (e.g. potential temperature from temperature and geopotential)
     - ...
+- Steve will prepare the material for the meeting with Andrew & Co.
+    - Feb 16
