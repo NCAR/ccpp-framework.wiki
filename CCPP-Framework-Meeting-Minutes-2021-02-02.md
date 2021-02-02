@@ -5,6 +5,7 @@
 
 ### `capgen.py` progress
 - Working? on PR addressing #346 (ignore missing optional arguments)
+    - merged
 - Concern about new rule for host model provision of 'block' information:
     - Host model most provide these block details when using blocked data structures, and/or `horizontal_loop_begin`/`horizontal_loop_end` when using flat data structures
         - Possible issue with the _and_, we could end up with two (different) definitions of `horizontal_loop_begin`/`horizontal_loop_end`.
