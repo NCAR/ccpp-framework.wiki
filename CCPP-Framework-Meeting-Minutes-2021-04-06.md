@@ -24,7 +24,8 @@
     - Auto-transformation of arrays with different index ordering (one simple example suffices)
 
 ## Process for creating master cross-lab standard name resource
-- Anything to discuss?
+- Slightly different approach than previously discussed: take Ligia's and Grant's standard name updates (that go into a branch) and add to standard name dictionary, update later if changes are requested
+- Cheryl's PR goes in first, then Ligia's/Grant's PR
 
 ## Other business
 - n/a
