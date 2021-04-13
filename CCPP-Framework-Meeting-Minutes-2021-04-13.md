@@ -8,6 +8,10 @@
     - Cancel 2021-05-04 meeting?
 
 ## capgen.py process
+- Dom created a few issues when using Julie's version of the parser
+    - Fortran parser must report error in dimension string correctly (https://github.com/NCAR/ccpp-framework/issues/362) - not urgent
+    - Fortran/metadata comparison incorrectly reporting bug when comparing Fortran variable declarations and metadata for derived types (https://github.com/NCAR/ccpp-framework/issues/360) - slightly more important to fix
+    - Fortran parser not recognizing nested subroutines/functions (https://github.com/NCAR/ccpp-framework/issues/359) - slightly more important to fix
 
 ## Transition to `capgen.py`
 - Dom is working on the PR that fixes issues with dimensions, intents etc using Julie's version of the parser
