@@ -36,4 +36,6 @@
 - Rename "master" branch ... to "main" ?
     - NCAR is doing this for CAM, it is not very difficult and GitHub has resources to help with this process
     - It seems that there is no "forward" when trying to checkout the old name (unlike when moving repositories)
+    - https://github.com/github/renaming
+    - What happens to open PRs? Simply change the target branch or will GitHub update the PRs automatically?
 - Cancel May 4 meeting
