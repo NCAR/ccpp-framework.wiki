@@ -16,6 +16,7 @@
 ## Transition to `capgen.py`
 - Dom is working on the PR that fixes issues with dimensions, intents etc using Julie's version of the parser
     - https://github.com/NCAR/ccpp-physics/pull/611/
+- Weiwei is working on the Python script to update the standard names in the ccpp-physics metadata files based on the standard name spreadsheet (this will go to a separate branch); will use the same script to create PR to standard name repo
 
 ## Process for creating a master cross-lab standard name resource
 - Issue of wind: `meridional_wind`, `zonal_wind`, `x_wind`, `y_wind`, ...
