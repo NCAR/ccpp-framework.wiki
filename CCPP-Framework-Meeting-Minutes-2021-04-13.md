@@ -34,4 +34,6 @@
     - Need to introduce persistent `GFS_suite_interstitial` DDT and move interstitial variables over from `GFS_interstitial` DDT, as few as possible (to reduce memory footprint)
     - currently bruteforce approach, move everything: https://github.com/NCAR/ccpp-physics/pull/615 (includes two other PRs for easier merging later on)
 - Rename "master" branch ... to "main" ?
+    - NCAR is doing this for CAM, it is not very difficult and GitHub has resources to help with this process
+    - It seems that there is no "forward" when trying to checkout the old name (unlike when moving repositories)
 - Cancel May 4 meeting
