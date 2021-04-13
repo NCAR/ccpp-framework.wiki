@@ -37,4 +37,5 @@
     - NCAR is doing this for CAM, it is not very difficult and GitHub has resources to help with this process
     - It seems that there is no "forward" when trying to checkout the old name (unlike when moving repositories)
     - What happens to open PRs? See https://github.com/github/renaming
+    - To consider: also rename variables such as "master" to "root" for MPI codes
 - Cancel May 4 meeting
