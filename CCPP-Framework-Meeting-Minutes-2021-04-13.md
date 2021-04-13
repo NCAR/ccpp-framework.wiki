@@ -32,3 +32,4 @@
     - Need to split `physics` group into `surface_physics` and `atmosphere_physics` (after `GFS_surface_generic_post`)
     - Need to introduce persistent `GFS_suite_interstitial` DDT and move interstitial variables over from `GFS_interstitial` DDT, as few as possible (to reduce memory footprint)
     - currently bruteforce approach, move everything: https://github.com/NCAR/ccpp-physics/pull/615 (includes two other PRs for easier merging later on)
+- Cancel May 4 meeting
