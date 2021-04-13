@@ -38,4 +38,5 @@
     - It seems that there is no "forward" when trying to checkout the old name (unlike when moving repositories)
     - What happens to open PRs? See https://github.com/github/renaming
     - To consider: also rename variables such as "master" to "root" for MPI codes
+- Use of DDTs in CCPP: do we need to clarify our rules/requirements for using DDTs, in particular when it comes to chemical constituents?
 - Cancel May 4 meeting
