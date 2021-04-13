@@ -18,6 +18,13 @@
     - https://github.com/NCAR/ccpp-physics/pull/611/
 
 ## Process for creating a master cross-lab standard name resource
+- Issue of wind: `meridional_wind`, `zonal_wind`, `x_wind`, `y_wind`, ...
+    - Many models don't have `meridional_wind` or `zonal_wind`, and what are those over the poles?
+    - `x_wind`, `y_wind` are more general
+    - FV3 does convert winds to meridional/zonal winds before running physics
+    - Do we want to have standard name aliases? Only if the meaning is identical, i.e. no translation necessary?
+    - Let's wait and see what happens when we talk to the physics developers
+        - Physics basically cares about the wind speed, not the direction (dycore cares)
 
 ## Other business
 - Chemistry in UFS prototype 7 (one of the candidates for GFS v17) requires calling chemistry between physics
