@@ -25,3 +25,4 @@
     - Steve's error handler could be augmented to allow specifying prefices for the different error levels that can be set by the host model
     - DTC also has a deliverable to improve the error handling in CCPP in the next period of performance (07/21-06/22)
     - Need to define a set of error levels and provide instructions for CCPP scheme writers
+    - Can we talk to NCO to get information on what levels they use (and what format)?
