@@ -19,4 +19,14 @@
 - https://www.nco.ncep.noaa.gov/idsb/implementation_standards/Implementation%20Standards%20v10.2.pdf?
 
 ## Other business
-- ...
+- Allocatable/pointer arrays as arguments to CCPP schemes (question from a user)
+```
+subroutine phys_scheme(..., array, ...)
+    ...
+    real, dimension(:,:), intent(inout), allocatable :: array
+    ...
+    if (allocated(array)) then
+       ! use array
+    end if
+end subroutine
+```
