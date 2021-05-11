@@ -32,7 +32,7 @@
     - Review of current PR should help to settle on the changes, then involve the bigger CCPP community in a few weeks time?
     - DTC deliverable is end of June 2021
     - NCAR needs a stable list of names to give to the developers, by the end of the month?
-    - It would be good to complete the "internal" (Cheryl, Steve, Dave) review in about two weeks time
+    - It would be good to complete the "internal" (Cheryl, Steve, Dave, Jimy) review in about two weeks time
 
 ## NCEP Central Operations WCOSS Implementation Standards
 - https://www.nco.ncep.noaa.gov/idsb/implementation_standards/Implementation%20Standards%20v10.2.pdf?
