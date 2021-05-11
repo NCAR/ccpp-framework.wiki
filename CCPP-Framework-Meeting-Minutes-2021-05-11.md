@@ -16,6 +16,7 @@
     - We need to watch out for future PRs to follow the new rules/guidelines (sent to physics developers)
         - Order of arguments in subroutine must be same as in metadata (why?)
         - Use assumed-size array dimensions where possible
+- Next up on our transition plan is to add capgen to the UFS, get build system and code to work, ...
 
 ## Process for creating a master cross-lab standard name resource
 - PRs for ccpp-physics and CCPPStandardNames are there:
