@@ -33,6 +33,8 @@
     - DTC deliverable is end of June 2021
     - NCAR needs a stable list of names to give to the developers, by the end of the month?
     - It would be good to complete the "internal" (Cheryl, Steve, Dave, Jimy) review in about two weeks time
+- Do we want to maintain the categories in https://github.com/ESCOMP/CCPPStandardNames? The PR above adds everything under "no category" for the time being
+- There is an ESPCI effort on a dictionary of standard names for constants; since we also have constants, we need to cross-reference with them at some point later
 
 ## NCEP Central Operations WCOSS Implementation Standards
 - https://www.nco.ncep.noaa.gov/idsb/implementation_standards/Implementation%20Standards%20v10.2.pdf?
