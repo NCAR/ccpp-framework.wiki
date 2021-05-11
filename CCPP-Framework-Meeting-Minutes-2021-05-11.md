@@ -18,6 +18,7 @@
         - Use assumed-size array dimensions where possible
 - Next up on our transition plan is to add capgen to the UFS, get build system and code to work, ...
 - Spreadsheet: https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o%2Fedit%23gid%3D1778121391
+- Doc: https://docs.google.com/document/d/1AEtGEqFiXIL2iHUhpZtBadBvIhF4fR4Oru0XlzhTtAs/edit
 
 ## Process for creating a master cross-lab standard name resource
 - PRs for ccpp-physics and CCPPStandardNames are there:
