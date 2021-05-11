@@ -11,7 +11,7 @@
     - One DTC deliverable is to transition NCAR developments of the CCPP framework to the UFS
     - Our current timeline foresees to transition to `capgen` by the end of June 2021, this may not be realistic
     - How is `capgen` used currently in the NCAR models? Is it fully functional?
-        - NCAR is using the `feature/capgen` branch
+        - Cheryl is using a branch in Steve's fork
         - MPAS+CCPP is still work in progress, target is end of June for running a CCPP suite in MPAS
     - How many of the current `ccpp_prebuild` capabilities are still missing
         - List of open issues should give us an answer
