@@ -17,17 +17,18 @@
         - Order of arguments in subroutine must be same as in metadata (why?)
         - Use assumed-size array dimensions where possible
 - Next up on our transition plan is to add capgen to the UFS, get build system and code to work, ...
-- Spreadsheet: https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o%2Fedit%23gid%3D1778121391
-- Doc: https://docs.google.com/document/d/1AEtGEqFiXIL2iHUhpZtBadBvIhF4fR4Oru0XlzhTtAs/edit
 
 ## Process for creating a master cross-lab standard name resource
 - PRs for ccpp-physics and CCPPStandardNames are there:
     - https://github.com/NCAR/ccpp-physics/pull/637 - some b4b issues with SCM to resolve, not tested with UFS yet
-    - https://github.com/ESCOMP/CCPPStandardNames/pull/13 - now we need to engage NCAR and others?
+    - https://github.com/ESCOMP/CCPPStandardNames/pull/13
         - Vertical dimension: `vertical_dimension`, vertical_dimension_plus_one`
         - Interface, layer: layer is the default, thus omit; if it is on interfaces then add `interface` identifier
 - Existing PRs cover about 2/3 of the existing standard names in the UFS, 1/3 is still missing
 - Still need to submit a set of proposed rules to the repository
+- Spreadsheet: https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o%2Fedit%23gid%3D1778121391
+- Doc: https://docs.google.com/document/d/1AEtGEqFiXIL2iHUhpZtBadBvIhF4fR4Oru0XlzhTtAs/edit
+- **When do we need to engage NCAR and others? Now?**
 
 ## NCEP Central Operations WCOSS Implementation Standards
 - https://www.nco.ncep.noaa.gov/idsb/implementation_standards/Implementation%20Standards%20v10.2.pdf?
