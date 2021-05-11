@@ -8,6 +8,12 @@
 
 ## capgen.py process
 - What is the process forward with getting `capgen` ready for the UFS?
+    - One DTC deliverable is to transition NCAR developments of the CCPP framework to the UFS
+    - Our current timeline foresees to transition to `capgen` by the end of June 2021, this may not be realistic
+    - How is `capgen` used currently in the NCAR models? Is it fully functional?
+        - NCAR is using the `feature/capgen` branch
+    - How many of the current `ccpp_prebuild` capabilities are still missing
+        - List of open issues should give us an answer
 
 ## Transition to `capgen.py`
 - PR _Use assumed-size arrays in CCPP, Fortran/metadata consistency fixes in CCPP_ (https://github.com/ufs-community/ufs-weather-model/pull/527) was merged on April 30
