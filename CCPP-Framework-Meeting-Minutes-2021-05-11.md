@@ -29,6 +29,9 @@
 - Spreadsheet: https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o%2Fedit%23gid%3D1778121391
 - Doc: https://docs.google.com/document/d/1AEtGEqFiXIL2iHUhpZtBadBvIhF4fR4Oru0XlzhTtAs/edit
 - **When do we need to engage NCAR and others? Now?**
+    - Review of current PR should help to settle on the changes
+    - Then involve the bigger CCPP community in a few weeks time
+    - DTC deliverable is end of June 2021
 
 ## NCEP Central Operations WCOSS Implementation Standards
 - https://www.nco.ncep.noaa.gov/idsb/implementation_standards/Implementation%20Standards%20v10.2.pdf?
