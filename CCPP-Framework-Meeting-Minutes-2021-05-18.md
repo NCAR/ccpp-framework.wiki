@@ -15,6 +15,7 @@
     - How many of the current `ccpp_prebuild` capabilities are still missing
         - List of open issues should give us an answer
     - Steve and Dom will meet on Thursday to discuss how to work together on `capgen`
+        - Steve will merge his fork into the feature/capgen branch before the meeting
 
 ## Transition to `capgen.py`
 - ...
