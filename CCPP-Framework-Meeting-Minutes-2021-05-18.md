@@ -24,6 +24,9 @@
 
 ## Process for creating a master cross-lab standard name resource
 - Discussion on how to capture tags or versions of ESCOMP/CCPPStandardNames repo
+    - Need to create a page that can be searched (webpage, ...)
+    - What should the scientist be looking at? Fixed tags?
+    - Being able to publish documents for tags that can be added elsewhere is a good thing
 - PRs for ccpp-physics and CCPPStandardNames:
     - https://github.com/NCAR/ccpp-physics/pull/637 - some b4b issues with SCM to resolve, not tested with UFS yet
     - https://github.com/ESCOMP/CCPPStandardNames/pull/13
