@@ -34,4 +34,4 @@
     - Once there is a CCPP physics governance committee, hand it over to them
 
 ## Other business
-- ...
+- none
