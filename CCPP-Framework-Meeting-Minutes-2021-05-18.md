@@ -18,7 +18,8 @@
         - Steve will merge his fork into the feature/capgen branch before the meeting
 
 ## Transition to `capgen.py`
-- ...
+- What metadata does `ccpp_prebuild` expect for DDTs etc, and what `capgen`?
+    - to be discussed with this group next week
 
 ## Process for creating a master cross-lab standard name resource
 - Discussion on how to capture tags or versions of ESCOMP/CCPPStandardNames repo
