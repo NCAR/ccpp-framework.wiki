@@ -19,7 +19,7 @@
 
 ## Transition to `capgen.py`
 - What metadata does `ccpp_prebuild` expect for DDTs etc, and what `capgen`?
-    - to be discussed with this group next week
+    - to be discussed with this group on June 1st
 
 ## Process for creating a master cross-lab standard name resource
 - Discussion on how to capture tags or versions of ESCOMP/CCPPStandardNames repo
