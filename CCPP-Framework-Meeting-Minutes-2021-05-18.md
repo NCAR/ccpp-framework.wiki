@@ -27,22 +27,8 @@
     - Need to create a page that can be searched (webpage, ...)
     - What should the scientist be looking at? Fixed tags?
     - Being able to publish documents for tags that can be added elsewhere is a good thing
-- PRs for ccpp-physics and CCPPStandardNames:
-    - https://github.com/NCAR/ccpp-physics/pull/637 - some b4b issues with SCM to resolve, not tested with UFS yet
-    - https://github.com/ESCOMP/CCPPStandardNames/pull/13
-        - Vertical dimension: `vertical_dimension`, vertical_dimension_plus_one`
-        - Interface, layer: layer is the default, thus omit; if it is on interfaces then add `interface` identifier
-- Existing PRs cover about 2/3 of the existing standard names in the UFS, 1/3 is still missing
-- Still need to submit a set of proposed rules to the repository
-- Spreadsheet: https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1kWDC7_2sagm-PTP_tXaGyI3O3sJFK8FY9FElQbb6V3o%2Fedit%23gid%3D1778121391
-- Doc: https://docs.google.com/document/d/1AEtGEqFiXIL2iHUhpZtBadBvIhF4fR4Oru0XlzhTtAs/edit
-- **When do we need to engage NCAR and others? Now?**
-    - Review of current PR should help to settle on the changes, then involve the bigger CCPP community in a few weeks time?
-    - DTC deliverable is end of June 2021
-    - NCAR needs a stable list of names to give to the developers, by the end of the month?
-    - It would be good to complete the "internal" (Cheryl, Steve, Dave, Jimy) review in about two weeks time
-- Do we want to maintain the categories in https://github.com/ESCOMP/CCPPStandardNames? The PR above adds everything under "no category" for the time being
-- There is an ESPCI effort on a dictionary of standard names for constants; since we also have constants, we need to cross-reference with them at some point later
+- We still need a set of agreed-upon standard names for processes
+- The current version should be v0.1.0; after accepting the "big PRs 13 & 14", bump it up to v1.0.0
 
 ## Other business
 - ...
