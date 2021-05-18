@@ -29,6 +29,9 @@
     - Being able to publish documents for tags that can be added elsewhere is a good thing
 - We still need a set of agreed-upon standard names for processes
 - The current version should be v0.1.0; after accepting the "big PRs 13 & 14", bump it up to v1.0.0
+- Governance for the ESCOMP/CCPPStandardNames repo
+    - For now, the ccpp-framework developer committee
+    - Once there is a CCPP physics governance committee, hand it over to them
 
 ## Other business
 - ...
