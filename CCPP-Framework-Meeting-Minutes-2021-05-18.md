@@ -19,7 +19,8 @@
 
 ## Transition to `capgen.py`
 - What metadata does `ccpp_prebuild` expect for DDTs etc, and what `capgen`?
-    - to be discussed with this group on June 1st
+    - To be discussed with this group on June 1st
+    - Also discuss how to handle two suites (fast and slow physics) in one suite definition file
 
 ## Process for creating a master cross-lab standard name resource
 - Discussion on how to capture tags or versions of ESCOMP/CCPPStandardNames repo
