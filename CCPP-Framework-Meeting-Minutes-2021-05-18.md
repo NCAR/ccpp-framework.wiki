@@ -3,11 +3,10 @@
 - `capgen.py` progress
 - Transition to `capgen.py`
 - Process for creating a master cross-lab standard name resource
-- NCEP Central Operations WCOSS Implementation Standards
 - Other business
 
 ## capgen.py process
-- What is the process forward with getting `capgen` ready for the UFS?
+- Process forward with getting `capgen` ready for the UFS
     - One DTC deliverable is to transition NCAR developments of the CCPP framework to the UFS
     - Our current timeline foresees to transition to `capgen` by the end of June 2021, this may not be realistic
     - How is `capgen` used currently in the NCAR models? Is it fully functional?
@@ -15,15 +14,10 @@
         - MPAS+CCPP is still work in progress, target is end of June for running a CCPP suite in MPAS
     - How many of the current `ccpp_prebuild` capabilities are still missing
         - List of open issues should give us an answer
+    - Steve and Dom will meet on Thursday to discuss how to work together on `capgen`
 
 ## Transition to `capgen.py`
-- PR _Use assumed-size arrays in CCPP, Fortran/metadata consistency fixes in CCPP_ (https://github.com/ufs-community/ufs-weather-model/pull/527) was merged on April 30
-    - A few fixed array dimensions were forgotten, Grant will fix some in a forthcoming ccpp-physics PR
-    - Using assumedd-size arrays helped to identify and fix a few bugs already (part of #527)
-    - We need to watch out for future PRs to follow the new rules/guidelines (sent to physics developers)
-        - Order of arguments in subroutine must be same as in metadata (why?)
-        - Use assumed-size array dimensions where possible
-- Next up on our transition plan is to add capgen to the UFS, get build system and code to work, ...
+- ...
 
 ## Process for creating a master cross-lab standard name resource
 - Discussion on how to capture tags or versions of ESCOMP/CCPPStandardNames repo
@@ -43,9 +37,6 @@
     - It would be good to complete the "internal" (Cheryl, Steve, Dave, Jimy) review in about two weeks time
 - Do we want to maintain the categories in https://github.com/ESCOMP/CCPPStandardNames? The PR above adds everything under "no category" for the time being
 - There is an ESPCI effort on a dictionary of standard names for constants; since we also have constants, we need to cross-reference with them at some point later
-
-## NCEP Central Operations WCOSS Implementation Standards
-- https://www.nco.ncep.noaa.gov/idsb/implementation_standards/Implementation%20Standards%20v10.2.pdf?
 
 ## Other business
 - ...
