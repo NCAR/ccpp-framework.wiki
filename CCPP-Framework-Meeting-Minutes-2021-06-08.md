@@ -1,9 +1,17 @@
 ## Agenda
 
 - Process for creating a cross-lab standard name resource
+- `horizontal_dimension`, `horizontal_loop_extent`, ...
 - ...
 
 ## Process for creating a cross-lab standard name resource
 - PR "Updated CCPP standard names": https://github.com/ESCOMP/CCPPStandardNames/pull/13
 - PR "Rules for creating CCPP standard names": https://github.com/ESCOMP/CCPPStandardNames/pull/14
 - What is the purpose and the scope of the CCPP standard names dictionary?
+
+## `horizontal_dimension`, `horizontal_loop_extent`, ...
+- Revisiting the old topic. Could the framework substitute horizontal dimensions behind the scenes, so that scheme developers don't have to worry about it?
+- See https://github.com/NCAR/ccpp-doc/pull/45
+
+## Other business
+- ...
