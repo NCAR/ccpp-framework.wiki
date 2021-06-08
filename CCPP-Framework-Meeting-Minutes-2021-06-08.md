@@ -21,7 +21,11 @@
 
 ## `horizontal_dimension`, `horizontal_loop_extent`, ...
 - Revisiting the old topic. Could the framework substitute horizontal dimensions behind the scenes, so that scheme developers don't have to worry about it?
-- See https://github.com/NCAR/ccpp-doc/pull/45
+    - See https://github.com/NCAR/ccpp-doc/pull/45
+    - Best to maintain the explicit distinction and educate developers
+- For debugging, it would be useful to have a standardized way to pass information on global indices and location to the physics
+    - What would be good standard names for these variables?
+    - Different models have different requirements (global vs regional, regular grid vs unstructured meshes vs ...)
 
 ## Other business
 - ...
