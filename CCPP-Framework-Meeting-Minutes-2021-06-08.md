@@ -9,8 +9,9 @@
 - PR "Rules for creating CCPP standard names": https://github.com/ESCOMP/CCPPStandardNames/pull/14
 - What is the purpose and the scope of the CCPP standard names dictionary?
 - Dictionary is a lookup resource, not used actively during build
-    - for interoperability, not for functionality
-    - can add a lint tool to verify standard names against it
+    - Add a statement at the top of the repository to make this clear
+    - For interoperability, not for functionality
+    - Can add a lint tool to verify standard names against it
     - Should it contain units? If so, which? Defaults? Probably not.
 
 ## `horizontal_dimension`, `horizontal_loop_extent`, ...
