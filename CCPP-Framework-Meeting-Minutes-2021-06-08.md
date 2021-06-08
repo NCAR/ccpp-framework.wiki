@@ -12,7 +12,9 @@
     - Add a statement at the top of the repository to make this clear
     - For interoperability, not for functionality
     - Can add a lint tool to verify standard names against it
-    - Should it contain units? If so, which? Defaults? Probably not.
+    - Should it contain units?
+        - If so, which? Defaults? All supported units?
+        - Jimy: units can help to identify "wrong" standard names (e.g. heat flux vs potential temperature flux), useful
 - What about lumped chemical species?
     - The standard name won't change, can the long name be used to describe that X consists of A+B+C here, but only A+B somewhere else?
 - Andrew will create a PR for the standard name repo with a short statement what the dictionary means for chemistry
