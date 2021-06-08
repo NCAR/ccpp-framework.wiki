@@ -2,7 +2,6 @@
 
 - Process for creating a cross-lab standard name resource
 - `horizontal_dimension`, `horizontal_loop_extent`, ...
-- ...
 
 ## Process for creating a cross-lab standard name resource
 - PR "Updated CCPP standard names": https://github.com/ESCOMP/CCPPStandardNames/pull/13
@@ -26,6 +25,3 @@
 - For debugging, it would be useful to have a standardized way to pass information on global indices and location to the physics
     - What would be good standard names for these variables?
     - Different models have different requirements (global vs regional, regular grid vs unstructured meshes vs ...)
-
-## Other business
-- ...
