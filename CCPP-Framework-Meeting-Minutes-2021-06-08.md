@@ -13,6 +13,8 @@
     - For interoperability, not for functionality
     - Can add a lint tool to verify standard names against it
     - Should it contain units? If so, which? Defaults? Probably not.
+- What about lumped chemical species?
+    - The standard name won't change, can the long name be used to describe that X consists of A+B+C here, but only A+B somewhere else?
 
 ## `horizontal_dimension`, `horizontal_loop_extent`, ...
 - Revisiting the old topic. Could the framework substitute horizontal dimensions behind the scenes, so that scheme developers don't have to worry about it?
