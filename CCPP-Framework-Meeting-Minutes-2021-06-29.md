@@ -21,4 +21,5 @@
 - Dom should update the PR with information on what is in the array (get input from Eric)
 
 ## Other business
-- ...
+- Training for CAM scientists to port their parameterizations to CCPP, a few of them will start this work soon
+    - Training material: ... PLEASE UPLOAD CHERYL
