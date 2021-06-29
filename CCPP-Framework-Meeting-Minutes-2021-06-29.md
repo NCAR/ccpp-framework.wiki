@@ -23,3 +23,7 @@
 ## Other business
 - Training for CAM scientists to port their parameterizations to CCPP, a few of them will start this work soon
     - Training material: ... PLEASE UPLOAD CHERYL
+- Thompson MP development meeting
+    - Scheme should be run with smaller time step
+    - Can either use CCPP subcycling capability or implement an inner loop inside the scheme itself
+    - Is subcycling capability in CCPP too prone to errors (because changes need to be made inside the scheme as well, at least until we automatically pass the correct time step down to the scheme)
