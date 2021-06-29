@@ -17,6 +17,7 @@
 ## Lumping scheme-specific internal diagnostics together
 - See https://github.com/NCAR/ccpp-physics/pull/679
 - This approach makes sense but we should strive for consistency and update the documentation to explicitly allow this
+- Not consistent with plans for the future (diagnostic output from CCPP)
 
 ## Other business
 - ...
