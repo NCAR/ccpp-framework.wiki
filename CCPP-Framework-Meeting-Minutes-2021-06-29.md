@@ -18,6 +18,7 @@
 - See https://github.com/NCAR/ccpp-physics/pull/679
 - This approach makes sense but we should strive for consistency and update the documentation to explicitly allow this
 - Not consistent with plans for the future (diagnostic output from CCPP)
+- Dom should update the PR with information on what is in the array (get input from Eric)
 
 ## Other business
 - ...
