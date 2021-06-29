@@ -22,7 +22,13 @@
 
 ## Other business
 - Training for CAM scientists to port their parameterizations to CCPP, a few of them will start this work soon
-    - Training material: ... PLEASE UPLOAD CHERYL
+    - video of training: https://drive.google.com/file/d/1-_Cem_O_Zo-rnrQtob3SnMDo37fwKC9z/view?usp=sharing
+    - The powerpoint presentation (non-recording version) is at: https://docs.google.com/presentation/d/13mLaCEsmRJfigiY4GyyhKMN790_hqc_u/edit#slide=id.p12
+    - The link for the actual conversion document with all the details is at:
+https://docs.google.com/presentation/d/13mLaCEsmRJfigiY4GyyhKMN790_hqc_u/edit#slide=id.p1
+    - These may or may not be accessible to everyone (google drive settings).  Please request access if needed
+
+
 - Thompson MP development meeting
     - Scheme should be run with smaller time step
     - Can either use CCPP subcycling capability or implement an inner loop inside the scheme itself
