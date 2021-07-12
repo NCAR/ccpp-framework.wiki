@@ -1,3 +1,5 @@
+* [2021-07-13](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2021-07-13)
+* [2021-07-05] no meeting
 * [2021-06-29](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2021-06-29)
 * [2021-06-22] no meeting
 * [2021-06-15] no meeting (CESM workshop)
