@@ -7,8 +7,16 @@
 - Other business
 
 ## Consolidation of MYNN versions
-- Lessons learned?
-- ...
+- Lessons learned (from Laura and Joe)
+- Mostly agreement with naming conventions
+- Interstitial code for schemes coming from a specific model should be short, for other models likely a bit longer
+    - Automating some of these tasks can help reducing the interstitial code
+- Structural differences between how MPAS and the UFS use the surface layer scheme
+    - Related to land categories (binary mask versus fractional mask versus ...)
+    - WRF approach: call scheme once and use lookup tables inside to do the right thing for each grid point
+    - UFS approach: call scheme a number of times for different categories, then aggregate fluxes afterwards
+    - Preliminary conclusion: there will be schemes with multiple versions of the CCPP interface (wrapper code)
+    - This relates to the DDRF proposal on compositing variables for fractional land mask - but this capability is not yet there. What do we do in the meantime?
 
 ## GNU-10 compatibility
 - GNU 10 much stricter w.r.t. argument mismatches, so far we had to add compiler flags to turn them into warnings (bad)
