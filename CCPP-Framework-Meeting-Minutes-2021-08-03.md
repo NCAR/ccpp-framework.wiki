@@ -17,6 +17,7 @@
     - UFS approach: call scheme a number of times for different categories, then aggregate fluxes afterwards
     - Preliminary conclusion: there will be schemes with multiple versions of the CCPP interface (wrapper code)
     - This relates to the DDRF proposal on compositing variables for fractional land mask - but this capability is not yet there. What do we do in the meantime?
+        - Write interstitials or put it in the wrapper (model dependency)?
 
 ## GNU-10 compatibility
 - GNU 10 much stricter w.r.t. argument mismatches, so far we had to add compiler flags to turn them into warnings (bad)
