@@ -32,7 +32,7 @@
     - ccpp-physics: https://github.com/NCAR/ccpp-physics/pull/687 - merged last week
     - UFS/fv3atm: https://github.com/NOAA-EMC/fv3atm/pull/337 - merged last week
     - SCM: https://github.com/NCAR/ccpp-scm/pull/269 - not yet merged
-- Update of "rules for standard names" in PR https://github.com/ESCOMP/CCPPStandardNames/pull/16 - ready to merge?
+- Update of "rules for standard names" in PR https://github.com/ESCOMP/CCPPStandardNames/pull/16 - merged during the meeting
 - Then need to update https://github.com/ESCOMP/CCPPStandardNames/pull/13 and create follow-up PRs for ccpp-physics, fv3atm, scm
 
 ## Transition to capgen.py
