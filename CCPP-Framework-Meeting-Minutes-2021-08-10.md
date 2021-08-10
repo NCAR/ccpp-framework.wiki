@@ -46,6 +46,7 @@
         - Interoperability (that is, should not contain host-model specific names)
         - Resource for developers to look up existing names (should contain host-model specific names)
     - Create a dictionary with a set of common names (that are host-model independent), and then have the capability to select a host-model specific superset?
+        - Start out with the generic/minimal dictionary
 
 ## Transition to capgen.py
 - Dom started to update `feature/capgen` from `main` to simplify future work and merge back
