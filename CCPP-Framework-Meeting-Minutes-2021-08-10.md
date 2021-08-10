@@ -42,7 +42,10 @@
         - How should this be called? `tracer` is not correct, because tracers are by definition advected
     - Host-specific variables: Some standard names in the ESCOMP PR 13 are specific to FV3, should they be part of the dictionary?
         - Use different branches or repositories, or metadata associated with a variable?
-        
+    - Two reasons for the dictionary:
+        - Interoperability (that is, should not contain host-model specific names)
+        - Resource for developers to look up existing names (should contain host-model specific names)
+
 ## Transition to capgen.py
 - Dom started to update `feature/capgen` from `main` to simplify future work and merge back
 - Code now compiles, need to run regression tests, then update main and send updates back to feature/capgen
