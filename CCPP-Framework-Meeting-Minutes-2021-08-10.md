@@ -20,6 +20,7 @@
     - Can this be used to also test the performance of the physics (which change much more often than the framework)?
     - Stub suite with only one stub scheme that exercises the relevant parts of the framework (with/without unit conversions, with/without blocking/deblocking data, ...)
     - SCM already has a timing utility in the run scripts (can use N iterations to smooth out some of the machine variability)
+    - Possible to integrate with regression testing framework of ufs-weather-model
 
 ## GNU-10 compatibility
 - GNU 10 much stricter w.r.t. argument mismatches, so far we had to add compiler flags to turn them into warnings (bad)
