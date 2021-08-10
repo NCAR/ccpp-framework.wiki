@@ -27,6 +27,7 @@
     - `use mpi` or `include mpif.h` don't work w/o these flags; need to use `use mpi_f08`
     - this turns the MPI communicator into a DDT (no longer an integer), does the framework support this w/o a definition of the DDT?
     - Does `use mpi_f08` work with all systems that need to be supported
+        - No, it doesn't - but it is on the agenda to roll it out to the community
 
 ## Dictionary of standard names
 - Rules for standard names PRs https://github.com/ESCOMP/CCPPStandardNames/pull/14 and https://github.com/ESCOMP/CCPPStandardNames/pull/16 merged
