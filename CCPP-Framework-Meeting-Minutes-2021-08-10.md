@@ -10,7 +10,16 @@
 - Transition to capgen.py
 
 ## Development of computational performance evaluation testing
-- ...
+- Part of Hurricane Supplemental project at NCAR, software testing for ccpp-framework: unit testing, functional testing, computational performance testing
+- Limited resources left on this project
+- Use existing functional testing and add basic timing/memory testing to it? Other ideas?
+    - Instead of using SCM model and data, create a stub model?
+    - Goal: assess computational performance of framework, not physics
+    - In most cases, single column testing is fine, exceptions: blocked data structures that need to be copied into contiguous arrays and back, and MPI broadcasting at physics init time
+    - Run-to-run variability can make it hard to detect actual changes in the performance
+    - Can this be used to also test the performance of the physics (which change much more often than the framework)?
+    - Stub suite with only one stub scheme that exercises the relevant parts of the framework (with/without unit conversions, with/without blocking/deblocking data, ...)
+    - SCM already has a timing utility in the run scripts (can use N iterations to smooth out some of the machine variability)
 
 ## GNU-10 compatibility
 - GNU 10 much stricter w.r.t. argument mismatches, so far we had to add compiler flags to turn them into warnings (bad)
