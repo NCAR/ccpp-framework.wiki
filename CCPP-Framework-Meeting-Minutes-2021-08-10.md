@@ -37,7 +37,12 @@
     - UFS/fv3atm: https://github.com/NOAA-EMC/fv3atm/pull/337 - merged
     - SCM: https://github.com/NCAR/ccpp-scm/pull/269 - not yet merged
 - Need to update https://github.com/ESCOMP/CCPPStandardNames/pull/13 based on PR 16 and create follow-up PRs for ccpp-physics, fv3atm, scm
-
+- Open discussion points:
+    - Tracer array versus constituent array: NOAA and NCAR models have several components in one array, e.g. mixing ratios, number concentrations, cloud fraction, TKE, ... - not all of these are to be advected by the dycore
+        - How should this be called? `tracer` is not correct, because tracers are by definition advected
+    - Host-specific variables: Some standard names in the ESCOMP PR 13 are specific to FV3, should they be part of the dictionary?
+        - Use different branches or repositories, or metadata associated with a variable?
+        
 ## Transition to capgen.py
 - Dom started to update `feature/capgen` from `main` to simplify future work and merge back
 - Code now compiles, need to run regression tests, then update main and send updates back to feature/capgen
