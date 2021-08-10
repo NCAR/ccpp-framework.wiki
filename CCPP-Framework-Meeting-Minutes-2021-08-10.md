@@ -48,6 +48,7 @@
     - Create a dictionary with a set of common names (that are host-model independent), and then have the capability to select a host-model specific superset?
         - Start out with the generic/minimal dictionary?
         - Or, add the host-model specific variable in a separate category (e.g. UFS) for now?
+        - Clarification of some of the standard names may be helpful
 
 ## Transition to capgen.py
 - Dom started to update `feature/capgen` from `main` to simplify future work and merge back
