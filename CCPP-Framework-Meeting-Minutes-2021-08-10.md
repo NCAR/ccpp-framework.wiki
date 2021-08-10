@@ -28,6 +28,7 @@
 
 ## Transition to capgen.py
 - Dom started to update `feature/capgen` from `main` to simplify future work and merge back
+- Code now compiles, need to run regression tests, then update main and send updates back to feature/capgen
 
 ## Other business
 - ...
