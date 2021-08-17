@@ -28,7 +28,7 @@
     - UFS/fv3atm: https://github.com/NOAA-EMC/fv3atm/pull/337 - merged
     - SCM: https://github.com/NCAR/ccpp-scm/pull/269 - not yet merged
 - Need to update https://github.com/ESCOMP/CCPPStandardNames/pull/13 based on PR 16 and create follow-up PRs for ccpp-physics, fv3atm, scm
-    - Need to identify which variables are specific to a model or a single scheme
+    - Need to identify which variables are specific to a model or a single scheme - will be done later (see below)
     - Create a mechanism to filter the model- or scheme-specific entries out
         - An easy way is to extend the xml format to include model information etc. - a lot of maintenance
         - An alternative/better way is to query host model standard names and combine with the dictionary
