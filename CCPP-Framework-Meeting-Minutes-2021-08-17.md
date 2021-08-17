@@ -34,6 +34,8 @@
         - An alternative/better way is to query host model standard names and combine with the dictionary
     - Need to come up with a better name for `tracer_concentration`, because it contains quantities that are not tracers
     - Improve the flag names: need to be more descriptive, and `flag_for_` can be removed from these names
+    - The way forward: merge PR, then convert sections into categories, then add capability to use host model metadata to create the filtering capability
+
 
 ## Other business
 - ...
