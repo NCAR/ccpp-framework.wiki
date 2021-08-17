@@ -10,7 +10,7 @@
 ## Transition to capgen.py
 - Dom started to update `feature/capgen` from `main` to simplify future work and merge back
     - https://github.com/NCAR/ccpp-framework/pull/391
-    - Code now compiles, regression tests are b4b, in the commit queue (August 20), send updates back to feature/capgen afterwards?
+    - Code now compiles, regression tests are b4b, to be committed today
 - Tasks and efforts: https://docs.google.com/spreadsheets/d/1u_yA9PyG9aVHMvlXDjmVIaxcgaKo2nR7NPVV2Kmw0Ck/edit?usp=sharing 
 
 ## Dictionary of standard names
