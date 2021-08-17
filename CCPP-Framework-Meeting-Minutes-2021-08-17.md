@@ -16,7 +16,8 @@
         - NOAA will plan to transition to a dedicated branch
         - This requires ironing out a testing plan for the main branch, which is somewhat similar to the ongoing ccpp-physics governance discussion
         - Liga to present a few of the ccpp-physics governance slides at the meeting next week
-- Necessary to agree on correct units for dimensionless variables: Dom to create issues in ccpp-framework and ESCOMP CCPP standard names
+- Necessary to agree on correct units for dimensionless variables
+    - Dom to create issues in ccpp-framework and ESCOMP CCPP standard names
 - Tasks and efforts: https://docs.google.com/spreadsheets/d/1u_yA9PyG9aVHMvlXDjmVIaxcgaKo2nR7NPVV2Kmw0Ck/edit?usp=sharing
     - It is difficult to put meaningful numbers against the individual tasks without spending a significant amount of time that could be used for doing actual development work
 
