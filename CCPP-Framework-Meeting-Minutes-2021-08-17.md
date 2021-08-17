@@ -30,6 +30,7 @@
 - Need to update https://github.com/ESCOMP/CCPPStandardNames/pull/13 based on PR 16 and create follow-up PRs for ccpp-physics, fv3atm, scm
     - Need to identify which variables are UFS specific or specific to a single scheme
     - Create a mechanism to filter the model- or scheme-specific entries out
+        - An easy way is to extend the xml format to include model information etc.
     - Need to come up with a better name for `tracer_concentration`, because it contains quantities that are not tracers
     - Improve the flag names: need to be more descriptive, and `flag_for_` can be removed from these names
 
