@@ -18,7 +18,7 @@
         - Liga to present a few of the ccpp-physics governance slides at the meeting next week
 - Necessary to agree on correct units for dimensionless variables: Dom to create issues in ccpp-framework and ESCOMP CCPP standard names
 - Tasks and efforts: https://docs.google.com/spreadsheets/d/1u_yA9PyG9aVHMvlXDjmVIaxcgaKo2nR7NPVV2Kmw0Ck/edit?usp=sharing
-    - It is difficult to put meaningful numbers against the individual tasks without spending a significant amount of time that could be spent for doing actual development work
+    - It is difficult to put meaningful numbers against the individual tasks without spending a significant amount of time that could be used for doing actual development work
 
 ## Dictionary of standard names
 - Rules for standard names PRs https://github.com/ESCOMP/CCPPStandardNames/pull/14 and https://github.com/ESCOMP/CCPPStandardNames/pull/16 merged
