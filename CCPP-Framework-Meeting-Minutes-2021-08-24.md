@@ -33,4 +33,4 @@
 - Dom started working on cleanup up the `_real` vegetation/soil/slope type variables in FV3
     - Expect an uphill battle, also FV3 as of now cannot write out integer variables (...)
     - We will take those `_real` vegetation/soil/slope type variables out of PR 13
-    - Address reviewer comments about unit one vs. none vs. index if there are any left
+    - Address reviewer comments about unit one vs. none vs. index
