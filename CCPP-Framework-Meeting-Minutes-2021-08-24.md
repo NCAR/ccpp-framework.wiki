@@ -32,4 +32,4 @@
         - From last week: Merge PR 13, then convert sections into categories, then add capability to query host model metadata to create the filtering capability
 - Dom started working on cleanup up the `_real` vegetation/soil/slope type variables in FV3
     - Expect an uphill battle, also FV3 as of now cannot write out integer variables (...)
-    - Take those `_real` vegetation/soil/slope type variables out of PR 13, or label as "deprecated"/"do not use" (but needs someone to develop these features)
+    - We will take those `_real` vegetation/soil/slope type variables out of PR 13
