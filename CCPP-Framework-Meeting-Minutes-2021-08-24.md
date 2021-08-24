@@ -17,7 +17,7 @@
 - NCAR will create an issue to express that they want to also use the ccpp-framework main branch in the near future
     - NOAA will plan to transition to a dedicated branch
     - This requires ironing out a testing plan for the main branch, which is somewhat similar to the ongoing ccpp-physics governance discussion
-    - Ligia to present a few of the ccpp-physics governance slides at this meeting
+    - ccpp-physics governance slides can be a useful starting point
 
 ## Dictionary of standard names
 - Necessary to agree on correct units for dimensionless variables; Dom created issues in ccpp-framework and ESCOMP CCPP standard names:
