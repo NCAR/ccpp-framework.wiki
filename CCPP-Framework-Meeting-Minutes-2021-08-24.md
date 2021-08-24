@@ -8,7 +8,7 @@
 - Dictionary of standard names
 
 ## Reschedule meeting?
-- ...
+- We will set up a Doodle poll to see if there is a better time earlier
 
 ## Transition to capgen.py
 - Dom updated `main` from `feature/capgen` to simplify future work, and merged `main` back to `feature/capgen`
@@ -17,7 +17,7 @@
 - NCAR will create an issue to express that they want to also use the ccpp-framework main branch in the near future
     - NOAA will plan to transition to a dedicated branch
     - This requires ironing out a testing plan for the main branch, which is somewhat similar to the ongoing ccpp-physics governance discussion
-    - Liga to present a few of the ccpp-physics governance slides at this meeting
+    - Ligia to present a few of the ccpp-physics governance slides at this meeting
 
 ## Dictionary of standard names
 - Necessary to agree on correct units for dimensionless variables; Dom created issues in ccpp-framework and ESCOMP CCPP standard names:
