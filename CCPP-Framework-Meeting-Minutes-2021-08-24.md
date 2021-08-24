@@ -1,10 +1,14 @@
 ## Agenda
 
 ### New business
+- Time to reschedule meeting?
 
 ### Old business
 - Transition to capgen.py
 - Dictionary of standard names
+
+## Reschedule meeting?
+- ...
 
 ## Transition to capgen.py
 - Dom updated `main` from `feature/capgen` to simplify future work, and merged `main` back to `feature/capgen`
