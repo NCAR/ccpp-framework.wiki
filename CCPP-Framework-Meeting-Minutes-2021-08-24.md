@@ -29,3 +29,6 @@
     - Recent updates of PR 13 (based on PR 16 - updated rules) requires follow-up PRs for ccpp-physics, fv3atm, scm
     - Need to identify which variables are specific to a model or a single scheme - what was the final decision and what has been done so far?
         - From last week: Merge PR 13, then convert sections into categories, then add capability to query host model metadata to create the filtering capability
+- Dom started working on cleanup up the `_real` vegetation/soil/slope type variables in FV3
+    - Expect an uphill battle, also FV3 as of now cannot write out integer variables (...)
+
