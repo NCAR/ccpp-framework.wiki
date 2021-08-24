@@ -18,6 +18,7 @@
     - NOAA will plan to transition to a dedicated branch
     - This requires ironing out a testing plan for the main branch, which is somewhat similar to the ongoing ccpp-physics governance discussion
     - ccpp-physics governance slides are a useful starting point, but it may be possible to use tags/releases for the ccpp-framework (and parallel branches for ccpp-physics for the models that need it)
+        - CESM is working on a system that provides flexibility for setting runtime parameters
 
 ## Dictionary of standard names
 - Necessary to agree on correct units for dimensionless variables; Dom created issues in ccpp-framework and ESCOMP CCPP standard names:
