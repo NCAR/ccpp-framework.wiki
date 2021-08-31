@@ -9,6 +9,7 @@
 
 ## Reschedule meeting?
 - We almost did it ... almost: https://doodle.com/poll/qv285pkbm98iv8bx
+- Let's try another doodle with Thu 8.30-9.30am
 
 ## Transition to capgen.py
 - NCAR will create an issue to express that they want to also use the ccpp-framework main branch in the near future
