@@ -24,4 +24,14 @@
     - Potentially a GSL student project next year
 
 ## CCPP proposal NOFO/JTTI
-- ...
+- https://wpo.noaa.gov/Funding-Opportunities/FY22
+- Plan to submit a joint proposal CU/CIRES (at NOAA/GSL) and NCAR/CGD aiming at the following targets
+    - JTTI-1b: improve components and coupling Techniques, in particular double/single precision physics
+    - JTTI-1d,iii: improve UFS / CCPP physics, including aerosol-radiation-cloud-precip interactions
+        - This is of interest to NCAR, but needs to be aligned with parallel efforts that at NOAA
+        - There will be a meeting tomorrow between the "relevant" people at NCAR and NOAA to discuss this
+        - Funding for the NCAR side could go to people working on these aspects
+    - JTTI-1g: advance land model processes
+- Need to state that the proposed infrastructure work is enabling the science, because call for proposal has a focus on science
+- LOI due 09/14, but it needs to go to NCAR and CU/CIRES earlier for budget work etc.
+
