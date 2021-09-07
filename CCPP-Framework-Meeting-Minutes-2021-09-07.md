@@ -21,6 +21,7 @@
     - Hope to have remaining 1/3 completed by end of September
 - Need update PRs for ccpp-physics, fv3atm and scm based on latest updates of PR 13
 - Extract/filter host-model specific standard names?
+    - Potentially a GSL student project next year
 
 ## CCPP proposal NOFO/JTTI
 - ...
