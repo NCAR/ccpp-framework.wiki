@@ -1,7 +1,7 @@
 ## Agenda
 
 ### New business
-- Debrief from GFDL Formal Semina
+- Debrief from GFDL Formal Seminar
 
 ### Old business
 - Transition to capgen.py
