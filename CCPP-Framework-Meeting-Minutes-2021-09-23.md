@@ -24,6 +24,7 @@
 
 ## Dictionary of standard names
 - Discussion of standard name for general heating rate https://github.com/ESCOMP/CCPPStandardNames/issues/22#issuecomment-916361252
+- Basically settled, will open PR soon that will include a few additional standard names
 
 ## CCPP proposal NOFO/JTTI
 - https://wpo.noaa.gov/Funding-Opportunities/FY22
