@@ -8,6 +8,15 @@
 - Dictionary of standard names
 - CCPP proposal NOFO/JTTI
 
+## Debrief from GFDL Formal Seminar
+- There is a chance that GFDL will use the CCPP framework for their next (v5) model generation
+- Important features / requirements:
+    - handling of diagnostics - need to make sure that this fits in with the diagnostics features in capgen from NCAR/CGD
+    - large number of land types used in LM4 - this fits in nicely with the suggested surface composite rework by NOAA/GSL
+- Invite someone from GFDL to talk to us about their diagnostics package and what would be required from CCPP?
+- GFDL is experimenting with the WRFv4 version of MYNN EDMF, this would be a good candidate for a shared physics parameterization
+- A lot of interest / questions on governance and future development, including sunsetting old code
+
 ## Transition to capgen.py
 - GitHub project "capgen unification" https://github.com/NCAR/ccpp-framework/projects/3
 
@@ -16,3 +25,5 @@
 
 ## CCPP proposal NOFO/JTTI
 - https://wpo.noaa.gov/Funding-Opportunities/FY22
+- Submitted LOI 09/14/2021: see [here](https://docs.google.com/document/d/1N3T35oZIeXl6YVZx48OtNmytF28vNDCissjnJ7PykTo/edit)
+
