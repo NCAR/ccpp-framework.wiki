@@ -20,6 +20,7 @@
 
 ## Transition to capgen.py
 - GitHub project "capgen unification" https://github.com/NCAR/ccpp-framework/projects/3
+- Additional people at NCAR looking at CCPP for converting physics used by CESM
 
 ## Dictionary of standard names
 - Discussion of standard name for general heating rate https://github.com/ESCOMP/CCPPStandardNames/issues/22#issuecomment-916361252
