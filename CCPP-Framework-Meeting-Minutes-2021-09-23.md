@@ -16,6 +16,7 @@
 - Invite someone from GFDL to talk to us about their diagnostics package and what would be required from CCPP?
 - GFDL is experimenting with the WRFv4 version of MYNN EDMF, this would be a good candidate for a shared physics parameterization
 - A lot of interest / questions on governance and future development, including sunsetting old code
+- What makes the CCPP attractive are the standardized interfaces and rules around clear documentation (incl. metadata = units, dimensions, ...) and features such as automatic unit conversions
 
 ## Transition to capgen.py
 - GitHub project "capgen unification" https://github.com/NCAR/ccpp-framework/projects/3
