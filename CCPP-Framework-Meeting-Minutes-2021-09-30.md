@@ -14,7 +14,7 @@
     - Basically settled, will open PR soon that will include a few additional standard names
 
 ## CCPP proposal internal JTTI funding on surface composite physics
-- LOI: put link here
+- LOI: https://docs.google.com/document/d/1aQIzALbmy646_eGZG22o0UekykcMIQ40py03UyTyxwg/edit?usp=sharing
 - We were invited to submit a full proposal based on the LOI
 - Note that this is different from the NOFO/JTTI call for proposals discussed last week
 
