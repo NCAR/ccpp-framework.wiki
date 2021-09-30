@@ -9,6 +9,7 @@
 - Steve on leave until mid October
 - Create a new issue to capture the work on implementing the `var_action` class
 - Steve and Dom need to come up with estimated on how long the different tasks take
+- Navy would like to use `capgen` in their first operational implementation, but the implementation window is closing fast (when?)
 
 ## Dictionary of standard names
 - From last week:
