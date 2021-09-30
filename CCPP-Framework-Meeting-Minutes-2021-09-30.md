@@ -7,6 +7,8 @@
 ## Transition to capgen.py
 - GitHub project "capgen unification" https://github.com/NCAR/ccpp-framework/projects/3
 - Steve on leave until mid October
+- Create a new issue to capture the work on implementing the `var_action` class
+- Steve and Dom need to come up with estimated on how long the different tasks take
 
 ## Dictionary of standard names
 - From last week:
