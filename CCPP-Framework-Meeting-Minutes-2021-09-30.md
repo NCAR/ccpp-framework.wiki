@@ -1,0 +1,20 @@
+## Agenda
+
+### Old business
+- Transition to capgen.py
+- Dictionary of standard names
+
+## Transition to capgen.py
+- GitHub project "capgen unification" https://github.com/NCAR/ccpp-framework/projects/3
+- Steve on leave until mid October
+
+## Dictionary of standard names
+- From last week:
+    - Discussion of standard name for general heating rate https://github.com/ESCOMP/CCPPStandardNames/issues/22#issuecomment-916361252
+    - Basically settled, will open PR soon that will include a few additional standard names
+
+## CCPP proposal internal JTTI funding on surface composite physics
+- LOI: put link here
+- We were invited to submit a full proposal based on the LOI
+- Note that this is different from the NOFO/JTTI call for proposals discussed last week
+
