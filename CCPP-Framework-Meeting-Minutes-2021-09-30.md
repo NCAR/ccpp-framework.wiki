@@ -14,7 +14,7 @@
 ## Dictionary of standard names
 - From last week:
     - Discussion of standard name for general heating rate https://github.com/ESCOMP/CCPPStandardNames/issues/22#issuecomment-916361252
-    - Basically settled, will open PR soon that will include a few additional standard names
+    - Basically settled, Steve will open PR soon that will include a few additional standard names
 
 ## CCPP proposal internal JTTI funding on surface composite physics
 - LOI: https://docs.google.com/document/d/1aQIzALbmy646_eGZG22o0UekykcMIQ40py03UyTyxwg/edit?usp=sharing
