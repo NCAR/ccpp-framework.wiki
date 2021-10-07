@@ -24,7 +24,7 @@
 - Created a new issue to capture the work on implementing the `var_action` class
 - Steve and Dom need to come up with estimated on how long the different tasks take
 - Navy would like to use `capgen` in their first operational implementation, but the implementation window is closing fast (when?)
-    - Dom to reach out to Alex
+    - Dom sent an email to Alex (Oct 5) to ask about this (and about RAMS microphysics)
 
 ## Dictionary of standard names
 - ...
