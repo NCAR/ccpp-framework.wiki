@@ -20,6 +20,9 @@
     - Fixed https://github.com/NCAR/ccpp-physics/issues/704
     - Any follow-up work required? CCPPStandardNames repository?
 
+## capgen in MPAS
+- 
+
 ## Transition to capgen.py
 - GitHub project "capgen unification" https://github.com/NCAR/ccpp-framework/projects/3
 - Steve on leave until mid October
