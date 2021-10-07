@@ -2,6 +2,8 @@
 
 ### New business
 - Removal of real vegetation/soil/slope types in CCPP
+- capgen in MPAS
+- Debrief of chemistry meeting
 
 ### Old business / Standing items
 - Transition to capgen.py
