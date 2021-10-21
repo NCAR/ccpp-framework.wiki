@@ -16,6 +16,8 @@
 - Need interoperability standard_names clearly separated from host-model specific standard_names
 - Steve was asked to create a more focused version of the dictionary for interoperable standard names, because the full dictionary with all UFS standard names is too complex
     - We need to make sure that Steve's efforts are translated into a permanent solution, for example by adding host model qualifiers to standard names
+    - Once still has gathered enough experience with the process, he will report back
+- Once matured, we need to share this dictionary with the CCPP physics governance group to gain visibility
 
 ## Other business
 - We need a process to update the CCPP requirements (e.g. optional arguments, single precision, ...)
