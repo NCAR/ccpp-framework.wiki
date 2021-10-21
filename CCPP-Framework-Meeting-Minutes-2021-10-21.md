@@ -14,6 +14,7 @@
 
 ## Dictionary of standard names
 - Need interoperability standard_names clearly separated from host-model specific standard_names
+- Steve was asked to create a more focused version of the dictionary for interoperable standard names, because the full dictionary with all UFS standard names is too complex
 
 ## Other business
 - We need a process to update the CCPP requirements (e.g. optional arguments, single precision, ...)
