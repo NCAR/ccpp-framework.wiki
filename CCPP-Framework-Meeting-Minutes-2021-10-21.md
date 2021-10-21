@@ -8,5 +8,12 @@
     - https://docs.google.com/spreadsheets/d/1u_yA9PyG9aVHMvlXDjmVIaxcgaKo2nR7NPVV2Kmw0Ck/edit#gid=0
 - Could use help to write unit tests that will pass once new capgen features are implemented (e.g., blocked data, unit conversion)
 
+## Dropping support for optional arguments
+- Use flags to determine which branch to take in the code and whether to access certain variables (can be optional), instead of testing for presence
+- Together with the `active` attribute and the extended usage of `present` in the Fortran 2008 standard, we do not need the `optional` attribute in the CCPP metadata
+
 ## Dictionary of standard names
 - Need interoperability standard_names clearly separated from host-model specific standard_names.
+
+## Other business
+- We need a process to update the CCPP requirements (e.g. optional arguments, single precision, ...)
