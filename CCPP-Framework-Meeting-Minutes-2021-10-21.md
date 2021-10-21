@@ -20,4 +20,5 @@
     - Does this committee have the authority?
     - Who should be involved to provide input, feedback, ...
     - CCPP physics governance group must be included (scheme point of contacts / codeowners)
+    - In kind contributors should also have the right to comment on requirements, not only the funding agencies
 - We need a procedure with established timelines
