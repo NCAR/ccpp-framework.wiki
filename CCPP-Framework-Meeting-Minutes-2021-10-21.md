@@ -19,3 +19,5 @@
 - We need a process to update the CCPP requirements (e.g. optional arguments, single precision, ...)
     - Does this committee have the authority?
     - Who should be involved to provide input, feedback, ...
+    - CCPP physics governance group must be included (scheme point of contacts / codeowners)
+- We need a procedure with established timelines
