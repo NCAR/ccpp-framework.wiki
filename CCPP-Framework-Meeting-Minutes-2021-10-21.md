@@ -13,7 +13,9 @@
 - Together with the `active` attribute and the extended usage of `present` in the Fortran 2008 standard, we do not need the `optional` attribute in the CCPP metadata
 
 ## Dictionary of standard names
-- Need interoperability standard_names clearly separated from host-model specific standard_names.
+- Need interoperability standard_names clearly separated from host-model specific standard_names
 
 ## Other business
 - We need a process to update the CCPP requirements (e.g. optional arguments, single precision, ...)
+    - Does this committee have the authority?
+    - Who should be involved to provide input, feedback, ...
