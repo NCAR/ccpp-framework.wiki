@@ -3,6 +3,7 @@
 - Transition to capgen.py
 - Dropping support for optional arguments
 - Dictionary of standard names
+- Other business
 
 ***
 
@@ -15,6 +16,7 @@
 ## Dropping support for optional arguments
 - Use flags to determine which branch to take in the code and whether to access certain variables (can be optional), instead of testing for presence
 - Together with the `active` attribute and the extended usage of `present` in the Fortran 2008 standard, we do not need the `optional` attribute in the CCPP metadata
+    - Section in Fortran 2008 standard: 12.5.2.12 (Argument presence and restrictions on arguments not present), in https://wg5-fortran.org/N1751-N1800/N1791.pdf page 299
 - Fortran variables can still have the `optional` attribute (in the Fortran source code), presence of variable in CCPP metadata decides if the variable gets passed or not (i.e. at compile-time)
 - Remove optional attribute from CCPP framework (ccpp_prebuild) and ccpp-physics metadata
     - https://github.com/NCAR/ccpp-framework/pull/408
@@ -23,6 +25,9 @@
 ## Dictionary of standard names
 - Bug fix PRs that should be merged: "janic" --> "janjic" (https://github.com/ESCOMP/CCPPStandardNames/pull/23)
 - Inconsistent standard names for vertical dimensions for radiation (issue https://github.com/ESCOMP/CCPPStandardNames/issues/24)
+    - As mentioned in https://github.com/NCAR/ccpp-framework/pull/410, the decorated vertical dimensions for radiation have not been discussed in the context of the framework metadata parser, but the framework needs to know about them to function correctly
+    - The decorated vertical dimensions for radiation are listed in the variables section in https://github.com/ESCOMP/CCPPStandardNames, but not in the dimensions section
+    - The rules for creating standard names list the decorator `_for_radiation`
 
 ## Other business
 - We were encouraged to submit a full proposal for the CCPP surface composites work for the JTTI internal funding opportunity. Proposal almost ready, will share when sent off
@@ -30,6 +35,7 @@
     - finalize unification of CCPP framework between NOAA and NCAR
     - surface composites (redundant with the internal call)
     - single precision physics
+- It is still possible to submit a full proposal, focus on single/half/mixed precision physics only?
 - NRL has created a single precision physics version based on CCPP v5, currently battling a few NaNs, PR will be created soon
     - DTC will update the PR (which will be for v5) to the head of main
 - From last week: We need a process to update the CCPP requirements (e.g. optional arguments, single precision, ...)
