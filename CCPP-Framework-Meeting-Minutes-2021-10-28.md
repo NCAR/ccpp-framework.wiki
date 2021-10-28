@@ -36,10 +36,16 @@
     - surface composites (redundant with the internal call)
     - single precision physics
 - It is still possible to submit a full proposal, focus on single/half/mixed precision physics only?
+    - At the last ICAM ESPCI meeting: single precision (or even half precision) and mixed precision seems to be of interest to everyone
 - NRL has created a single precision physics version based on CCPP v5, currently battling a few NaNs, PR will be created soon
     - DTC will update the PR (which will be for v5) to the head of main
 - From last week: We need a process to update the CCPP requirements (e.g. optional arguments, single precision, ...)
-    - Does this committee have the authority?
-    - Who should be involved to provide input, feedback, ...
-    - CCPP physics governance group must be included (scheme point of contacts / codeowners)
-    - In kind contributors should also have the right to comment on requirements, not only the funding agencies
+    - Does this committee have the authority? Not alone, because the CCPP requirements document contains framework, physics, host model aspects
+    - CCPP physics governance group must be included (scheme point of contacts/codeowners) for physics
+    - CCPP framework developer team for framework
+    - UFS infrastructure team for host model? How about other models?
+    - Ligia to bring this up at the next CCPP physics governance meeting, Dom at the next UFS infrastructure team meeting
+    - From last week: In kind contributors should also have the right to comment on requirements, not only the funding agencies
+    - References
+        - https://dtcenter.org/community-code/common-community-physics-package-ccpp/requirements
+        - https://dtcenter.org/sites/default/files/community-code/ccpp-requirements-may2018.pdf
