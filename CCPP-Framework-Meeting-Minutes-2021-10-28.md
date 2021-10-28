@@ -25,10 +25,10 @@
 - Inconsistent standard names for vertical dimensions for radiation (issue https://github.com/ESCOMP/CCPPStandardNames/issues/24)
 
 ## Other business
-- We were encouraged to submit a full proposal for the CCPP surface composites work for the JTTI internal funding opportunity
+- We were encouraged to submit a full proposal for the CCPP surface composites work for the JTTI internal funding opportunity. Proposal almost ready: https://docs.google.com/document/d/1snuvygXnBv9dMd1yx_laM5yu8TVk_MN8qWUlYSBNTN0/edit#
 - We got negative feedback for our LOI for the NOFO WPO JTTI proposal, which included the following features:
     - finalize unification of CCPP framework between NOAA and NCAR
-    - surface composites (redundant with internal call)
+    - surface composites (redundant with the internal call)
     - single precision physics
 - NRL has created a single precision physics version based on CCPP v5, currently battling a few NaNs, PR will be created soon
     - DTC will update the PR (which will be for v5) to the head of main
