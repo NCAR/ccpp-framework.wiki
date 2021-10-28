@@ -10,7 +10,7 @@
 - Estimates of dedicated time needed to complete unification tasks added to GitHub issues
     - https://docs.google.com/spreadsheets/d/1u_yA9PyG9aVHMvlXDjmVIaxcgaKo2nR7NPVV2Kmw0Ck/edit#gid=0
 - Could use help to write unit tests that will pass once new capgen features are implemented (e.g., blocked data, unit conversion)
-- Refactor capgen PR: https://github.com/NCAR/ccpp-framework/pull/410#event-5524461306
+- Refactor capgen PR: https://github.com/NCAR/ccpp-framework/pull/410
 
 ## Dropping support for optional arguments
 - Use flags to determine which branch to take in the code and whether to access certain variables (can be optional), instead of testing for presence
