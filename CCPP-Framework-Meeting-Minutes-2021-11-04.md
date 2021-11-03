@@ -14,6 +14,7 @@
 - README out of date (e.g., "... C functions calling Fortran routines."), please update
 - Handling constituent information originating from a physics scheme
 - Specifying a data source for an input variable (see below)
+- Staff rotations
 
 ***
 
