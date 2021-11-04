@@ -1,6 +1,7 @@
 ## Agenda
 
 - [Transition to capgen.py](#transition-to-capgenpy)
+- [Dictionary of standard names](#dictionary-of-standard-names)
 - [Other business](#other-business)
 
 ***
@@ -11,6 +12,9 @@
 - Optional arguments have been removed from main (`ccpp_prebuild` scripts and all physics schemes)
     - https://github.com/ufs-community/ufs-weather-model/pull/892
     - Need to merge main into feature/capgen and resolve conflicts (Dom)
+
+## Dictionary of standard names
+- After combined PR that removed optional arguments and fixed janic -> janjic, create tag (v1.0.0?) and add reference to top-level README.md in ccpp-physics main
 
 ## Other business
 - November 11 meeting?
