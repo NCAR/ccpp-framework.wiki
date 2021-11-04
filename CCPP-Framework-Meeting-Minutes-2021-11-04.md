@@ -19,7 +19,8 @@
 - Naming inconsistency mentionedd by Dom should be fixed, but no need to worry about extra vertical dimensions in capgen for now
 
 ## Dictionary of standard names
-- After combined PR that removed optional arguments and fixed janic -> janjic, create tag (v1.0.0?) and add reference to top-level README.md in ccpp-physics main
+- After combined PR that removed optional arguments and fixed janic -> janjic, create tag (v0.1.1) and add reference to top-level README.md in ccpp-physics main
+    - While we are at it, update NCAR ccpp-physics main `README.md`
 - Missing standard names? https://github.com/ESCOMP/CCPPStandardNames/issues/25
     - ...
 
