@@ -15,11 +15,12 @@
 
 ## Dictionary of standard names
 - After combined PR that removed optional arguments and fixed janic -> janjic, create tag (v1.0.0?) and add reference to top-level README.md in ccpp-physics main
+- Missing standard names? https://github.com/ESCOMP/CCPPStandardNames/issues/25
+    - ...
 
 ## Other business
 - November 11 meeting?
 - README out of date (e.g., "... C functions calling Fortran routines."), please update
-- Missing standard names? https://github.com/ESCOMP/CCPPStandardNames/issues/25
 - Handling constituent information originating from a physics scheme
 - Specifying a data source for an input variable (see below)
 - Staff rotations
