@@ -8,6 +8,8 @@
 ## Transition to capgen.py
 - Do we need any special handling of vertical coordinates for radiation?
     - If so, what are the semantics?
+- Optional arguments have been removed from main (`ccpp_prebuild` scripts and all physics schemes).
+    - Need to merge main into feature/capgen and resolve conflicts (Dom)
 
 ## Other business
 - November 11 meeting?
