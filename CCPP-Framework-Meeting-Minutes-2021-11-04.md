@@ -25,8 +25,8 @@
     - ...
 
 ## Other business
-- November 11 meeting?
-- README out of date (e.g., "... C functions calling Fortran routines."), please update
+- Cancel November 11 meeting (Veterans Day)
+- NCAR ccpp-framework `README.md` out of date (e.g., "... C functions calling Fortran routines."), needs updating
 - Handling constituent information originating from a physics scheme
 - Specifying a data source for an input variable (see below)
 - Staff rotations
