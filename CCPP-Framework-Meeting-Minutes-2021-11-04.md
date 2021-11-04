@@ -7,11 +7,16 @@
 ***
 
 ## Transition to capgen.py
-- Do we need any special handling of vertical coordinates for radiation?
-    - If so, what are the semantics?
 - Optional arguments have been removed from main (`ccpp_prebuild` scripts and all physics schemes)
     - https://github.com/ufs-community/ufs-weather-model/pull/892
-    - Need to merge main into feature/capgen and resolve conflicts (Dom)
+    - Dom will merge main into feature/capgen, resolve conflicts and test that it still works with the UFS using `ccpp_prebuild.py`
+- Do we need any special handling of vertical coordinates for radiation?
+- Maybe no special handling needed for vertical dimension
+    - No problem for transformations (permutations)
+    - But how about flipping? We don't have a standard for what is top and what is bottom
+        - Vertical preference could be in the table-properties section to enable flipping
+    - Alterrnative I-don't-care-approach for physics (scheme works it out by itself)
+- Naming inconsistency mentionedd by Dom should be fixed, but no need to worry about extra vertical dimensions in capgen for now
 
 ## Dictionary of standard names
 - After combined PR that removed optional arguments and fixed janic -> janjic, create tag (v1.0.0?) and add reference to top-level README.md in ccpp-physics main
