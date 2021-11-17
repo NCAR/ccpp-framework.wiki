@@ -2,6 +2,7 @@
 
 - [Transition to capgen.py](#transition-to-capgenpy)
 - [Dictionary of standard names](#dictionary-of-standard-names)
+- [CCPP requirements document](#ccpp-requirements-document)
 - [Other business](#other-business)
 
 ***
@@ -17,6 +18,10 @@
 - Why is standard name dictionary organized by GFS type?
 - Is specific humidity the mass mixing ratio of vapor with respect to moist air or with respect to total mass (rule 5)?
 - The lengthy discussion about units for dimensionless quantities (all triggered by relative humidity - https://github.com/ESCOMP/CCPPStandardNames/issues/26)
+
+## CCPP requirements document
+- https://dtcenter.org/community-code/common-community-physics-package-ccpp/requirements
+- https://docs.google.com/presentation/d/1ZYnxxKK70tb2muPn5Os7V1Z23Rwj2Q5EcdqzqHx7Kpg/edit#slide=id.g102054263e9_0_21
 
 ## Other business
 - Handling constituent information originating from a physics scheme
