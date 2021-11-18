@@ -19,9 +19,13 @@
 - Inconsistency of naming mass mixing ratios vs. volume mixing ratios
     - `cloud_liquid_water_mixing_ratio_wrt_moist_air` but `volume_mixing_ratio_of_ch4`
     - Why not `mixing_ratio_of_cloud_liquid_water_wrt_moist_air` or `ch4_volume_mixing_ratio`?
+    - Preference is to use `mixing_ratio_of_cloud_liquid_water_wrt_moist_air`
 - Why is standard name dictionary organized by GFS type?
+    - Convenience when the standard names were updated, will move away from it in the future
 - Is specific humidity the mass mixing ratio of vapor with respect to moist air or with respect to total mass (rule 5)?
+    - Correct would be w.r.t. total mass, but UFS / ccpp-physics are using it incorrectly as w.r.t. moist air
 - The lengthy discussion about units for dimensionless quantities (all triggered by relative humidity - https://github.com/ESCOMP/CCPPStandardNames/issues/26)
+    - didn't get to discuss this
 
 ## CCPP requirements document
 - https://dtcenter.org/community-code/common-community-physics-package-ccpp/requirements
