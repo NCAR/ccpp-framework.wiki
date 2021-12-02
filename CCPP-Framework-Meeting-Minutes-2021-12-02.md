@@ -20,6 +20,7 @@
 - Update from last CCPP Physics Code Management committee meeting
 
 ## Other business
+- Changes to Google Meet settings - need to enable quick access (Steve)
 - Handling constituent information originating from a physics scheme
     - Postponed discussion
 - Specifying a data source for an input variable (see [#413](https://github.com/NCAR/ccpp-framework/issues/413))
