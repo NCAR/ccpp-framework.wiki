@@ -49,4 +49,10 @@
     - GSL will hire someone to replace Dom and do the framework development, but this will take months
     - NCAR will also hire someone, but this will take months as well
 - CCPP visioning workshop
-    - ...
+    - Mike and Ligia are spearheading a proposal due mid-Dec
+    - Needed to gather community input needed on framework development
+    - Framework development should be guided by science needs
+    - Possible developments that come to mind are: half/single/double precision, advanced/mixed architectures (GPU etc.), 3D physics, etc.
+    - Also desire to clean the plethora of interstitial schemes and streamline suites
+    - TBD: How to gather science needs from communities associated with MPAS/WRF/CAM-CESM. Could connect with the Winter CESM Atmos Working Group in Feb
+    - TBD: How to deal with requests for things that the CCPP cannot do due to its structural design (possible limitations wrt aerosol/chem interfaces)
