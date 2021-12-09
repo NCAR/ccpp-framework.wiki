@@ -8,7 +8,7 @@
 ***
 
 ## Transition to capgen.py
-- ...
+- Not discussed, no progress to report
 
 ## Dictionary of standard names
 - Convenience units, etc (all triggered by https://github.com/ufs-community/ufs-weather-model/pull/907 and associated PRs)
@@ -34,19 +34,21 @@
 ## Other business
 - Reschedule meeting to accommodate new schedules
     - Steve will look at the NCAR calendars and coordinate with Ligia and Grant (share calendars maybe?)
-    - Hot candidate is Tuesday 4pm from January on
+    - Hot candidate is Tuesday 4pm from December 16 on.
 - Who will prepare and run the framework meetings in Dom's absence?
     - Dom will participate until Feb 27, 2022, but stop preparing and leading the meeting by the end of 2021
     - Steve will take over in the interim, Dom will take notes
 - Handling constituent information originating from a physics scheme
-    - Waiting for Steve to return from AL
+    - Not sure what the question is, postponed
 - Specifying a data source for an input variable (see [#413](https://github.com/NCAR/ccpp-framework/issues/413))
-    - Waiting for Steve to return from AL
+    - Keep it simple for now: Use only filename input (with custom standard name) and assume that scheme knows what to read from the file.
+    - Matt asks about what tools will always be available to read NetCDF files?
+        - Look into NetCDF support initiatives (ESPC?)
+        - Grant finds: according to https://github.com/NOAA-EMC/NCEPLIBS-external, UFS requires the following NetCDF libraries: netcdf-c-4.7.4, netcdf-fortran-4.5.3 
+    - Will need more complex interface for data which the host model needs to read, possibly regrid, and provide to schemes.
 - CCPP visioning workshop
-    - Mike and Ligia are spearheading a proposal due mid-Dec
-    - Needed to gather community input needed on framework development
-    - Framework development should be guided by science needs
-    - Possible developments that come to mind are: half/single/double precision, advanced/mixed architectures (GPU etc.), 3D physics, etc.
-    - Also desire to clean the plethora of interstitial schemes and streamline suites
-    - TBD: How to gather science needs from communities associated with MPAS/WRF/CAM-CESM. Could connect with the Winter CESM Atmos Working Group in Feb
-    - TBD: How to deal with requests for things that the CCPP cannot do due to its structural design (possible limitations wrt aerosol/chem interfaces)
+    - Everyone agrees that this workshop is a good idea, see [previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2021-12-02) for details
+    - Mike and Ligia are spearheading a proposal due mid-Dec. Mike will share working doc
+- New hires:
+    - NOAA-GSL is proceeding with new hire for a senior Federal position. New hire will be partly on CCPP framework development but also partly in other areas such as coupling
+    - Mike is putting together a PD for a new hire in DTC. Will get feedback from CCPP Framework committee members and try to get a posting up this month.
