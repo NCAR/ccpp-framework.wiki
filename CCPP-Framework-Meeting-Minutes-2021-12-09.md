@@ -28,7 +28,7 @@
 ## CCPP requirements document
 - Update from last CCPP Physics Code Management committee meeting: Matt's suggestion acceptable to all
     - Keep requirements doc as historical evidence
-        - Add watermark on each page? Laurie knows how to do this
+        - Add watermark on each page? Laurie knows how to do this, Ligia will do it
     - Then use CCPP tech doc for current capabilities/requirements + github issues for future development
 
 ## Other business
