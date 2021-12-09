@@ -32,16 +32,16 @@
     - Then use CCPP tech doc for current capabilities/requirements + github issues for future development
 
 ## Other business
-- Changes to Google Meet settings - need to enable quick access (Steve)
+- Reschedule meeting to accommodate new schedules
+    - Steve will look at the NCAR calendars and coordinate with Ligia and Grant (share calendars maybe?)
+    - Hot candidate is Tuesday 4pm from January on
+- Who will prepare and run the framework meetings in Dom's absence?
+    - Dom will participate until Feb 27, 2022, but stop preparing and leading the meeting by the end of 2021
+    - Steve will take over in the interim, Dom will take notes
 - Handling constituent information originating from a physics scheme
     - Waiting for Steve to return from AL
 - Specifying a data source for an input variable (see [#413](https://github.com/NCAR/ccpp-framework/issues/413))
     - Waiting for Steve to return from AL
-- Who will prepare and run the framework meetings in Dom's absence?
-    - Dom will participate until Feb 27, 2022, but stop preparing and leading the meeting by the end of 2021
-    - Best done by the actual developers
-    - GSL will hire someone to replace Dom and do the framework development, but this will take months
-    - NCAR will also hire someone, but this will take months as well
 - CCPP visioning workshop
     - Mike and Ligia are spearheading a proposal due mid-Dec
     - Needed to gather community input needed on framework development
