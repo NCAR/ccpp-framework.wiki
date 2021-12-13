@@ -30,4 +30,5 @@
 
 ## Other business
 - Handling constituent information originating from a physics scheme
+    - First added to agenda on 11/4/2021 (https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2021-11-04) by Steve, but we didn't get to discuss it
     - What is the question?
