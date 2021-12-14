@@ -11,7 +11,7 @@
 -  [CCPP Physics Code Mgmt Meeting](https://docs.google.com/presentation/d/16J_AzpL3CteNVgWKMEk7M-tm-YxBzEKcDF067xsmhOc/edit?usp=sharing)
 - See slides 7 (workshop goals), 9 (workshop audience), and 10 (potential participation in the workshop organizing committee).
 - Ligia and Mike are trying to put together a DTC proposal shortly to make this happen.
-- The timeline for such a workshop was late 2022 or after.
+- The timeline for such a workshop is late 2022 or after.
 
 ## Dictionary of standard names
 - Convenience units, etc (all triggered by https://github.com/ufs-community/ufs-weather-model/pull/907 and associated PRs)
