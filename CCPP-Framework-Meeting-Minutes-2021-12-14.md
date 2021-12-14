@@ -26,6 +26,7 @@
     - If we do want to pass log(pressure), then is there a way to know whether we need to do unit conversions
         - For example, if only diffs of log are used, ore ratios of Pa**kappa are used --> no need to do conversions
         - Could use unit log(Pa) if it matters, and 1 if it doesn't
+        - Should be `ln()` if it is natural log
         - Dom to check
     - Corresponding standard names:
         - finite_volume_mean_edge_pressure_raised_to_the_power_of_kappa
