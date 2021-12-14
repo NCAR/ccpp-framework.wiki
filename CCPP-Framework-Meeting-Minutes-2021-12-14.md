@@ -1,14 +1,17 @@
 ## Agenda
 
-- [Transition to capgen.py](#transition-to-capgenpy)
+- [CCPP Visioning Workshop](#ccpp-visioning-workshop)
 - [Dictionary of standard names](#dictionary-of-standard-names)
 - [CCPP requirements document](#ccpp-requirements-document)
 - [Other business](#other-business)
 
 ***
 
-## Transition to capgen.py
-- ...
+## CCPP Visioning Workshop
+-  [CCPP Physics Code Mgmt Meeting](https://docs.google.com/presentation/d/16J_AzpL3CteNVgWKMEk7M-tm-YxBzEKcDF067xsmhOc/edit?usp=sharing)
+- See slides 7 (workshop goals), 9 (workshop audience), and 10 (potential participation in the workshop organizing committee).
+- Ligia and Mike are trying to put together a DTC proposal shortly to make this happen.
+- The timeline for such a workshop was late 2022 or after.
 
 ## Dictionary of standard names
 - Convenience units, etc (all triggered by https://github.com/ufs-community/ufs-weather-model/pull/907 and associated PRs)
@@ -29,7 +32,5 @@
 - Historical document created?
 
 ## Other business
-- Handling constituent information originating from a physics scheme
-    - First added to agenda on 11/4/2021 (https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2021-11-04) by Steve, but we didn't get to discuss it
-    - What is the question?
 - cmake build instructions/standardization for host models
+    - ??
