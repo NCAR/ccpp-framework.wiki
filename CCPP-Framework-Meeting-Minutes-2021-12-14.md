@@ -10,6 +10,8 @@
 ## CCPP Visioning Workshop
 -  [CCPP Physics Code Mgmt Meeting](https://docs.google.com/presentation/d/16J_AzpL3CteNVgWKMEk7M-tm-YxBzEKcDF067xsmhOc/edit?usp=sharing)
 - See slides 7 (workshop goals), 9 (workshop audience), and 10 (potential participation in the workshop organizing committee).
+    - We should provide the workshop participants with a list of improvements that have been made, and others that have been discussed, maybe already implemented in capgen, or are in development
+    - Need to provide education on the topics provided so that people understand what it implies to do actual 3D physics, how to create performant GPU code, ...
 - Ligia and Mike are trying to put together a DTC proposal shortly to make this happen.
 - The timeline for such a workshop is late 2022 or after.
 
