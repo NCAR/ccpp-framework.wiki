@@ -23,7 +23,14 @@
         - We need to be able to support modified variables such as `xyz_multiplied_by_timestep_abc`, but this is not interoperable
         - Are these non-portable qualifiers in the dictionary?
         - Add information to section "Best practices" in the CCPP technical documentation to try to avoid using these non-portable variables and units, but don't make it a rule
-    - Current exampled in ccpp-physics: `log(Pa)` and `Pa**kappa` (Dom to check if we could pass the actual quantities instead
+    - If we do want to pass log(pressure), then is there a way to know whether we need to do unit conversions
+        - For example, if only diffs of log are used, ore ratios of Pa**kappa are used --> no need to do conversions
+        - Could use unit log(Pa) if it matters, and 1 if it doesn't
+        - Dom to check
+    - Corresponding standard names:
+        - finite_volume_mean_edge_pressure_raised_to_the_power_of_kappa
+        - natural_log_of_ozone_forcing_data_pressure_levels
+        - natural_log_of_h2o_forcing_data_pressure_levels
 - Is specific humidity the mass mixing ratio of vapor with respect to moist air or with respect to total mass (rule 5)?
     - Correct would be w.r.t. total mass, but UFS / ccpp-physics are using it incorrectly as w.r.t. moist air
     - AMS glossary says specific humidity is w.r.t. total mass, but there are other definitions in the literature
