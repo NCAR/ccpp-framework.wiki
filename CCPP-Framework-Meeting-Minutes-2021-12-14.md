@@ -39,8 +39,12 @@
     - Dom to discuss this with Moorthi and Fanglin (Moorthi on AL until the end of the year)
 
 ## CCPP requirements document
-- Historical document created?
+- Historical document created? Check with Ligia next week
 
 ## Other business
-- cmake build instructions/standardization for host models
-    - ??
+- CMake build instructions/standardization for host models?
+- Idea: provide CMake macro that runs capgen and provides certain information back
+    - Standard set of information that the host model needs, e.g. names of all auto-generated files
+- Need to specify all input requirements: list of metadata files (host, scheme), list of type definitions, list of suite definition files, ...
+    - Change to: Instead of list of scheme files, take search path (plus list of suites) --> capgen returns list of schemes
+    - This works with capgen, but not with prebuild (thus don't bother implementing it there)
