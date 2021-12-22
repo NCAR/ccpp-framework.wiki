@@ -1,3 +1,4 @@
+* [2022-01-04](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2022-01-04)
 * [2021-12-28] no meeting (Christmas Break)
 * [2021-12-21] no meeting (Christmas Break)
 * [2021-12-14](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2021-12-14)
