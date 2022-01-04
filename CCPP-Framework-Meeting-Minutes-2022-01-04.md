@@ -9,7 +9,7 @@
 ***
 
 ## capgen unification
-- ...
+- We merged one PR! https://github.com/NCAR/ccpp-framework/pull/424
 
 ## CCPP Visioning Workshop
 - ...
