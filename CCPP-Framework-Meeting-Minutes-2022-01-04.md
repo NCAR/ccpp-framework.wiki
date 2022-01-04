@@ -79,6 +79,8 @@
             endif
           enddo
 ```
+- In `ccpp_prebuild`, there is no syntax checker - it checks if the units are the same and if not, if there is a conversion registered
+- In `capgen`, there is a syntax checker - but we need to know what exceptions/extensions to udunits are acceptable/should be ignored
 
 - Is specific humidity the mass mixing ratio of vapor with respect to moist air or with respect to total mass (rule 5)?
     - Correct would be w.r.t. total mass, but UFS / ccpp-physics are using it incorrectly as w.r.t. moist air
