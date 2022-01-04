@@ -42,7 +42,9 @@
 #endif
 #endif
 ```
-        - Use case `log(pressure)` in UFS (NCAR ccpp-physics `physics/ozphys_2015.{F90,meta}`):
+
+- Use case `log(pressure)` in UFS (NCAR ccpp-physics `physics/ozphys_2015.{F90,meta}`):
+
 ```
 ### physics/ozphys_2015.meta
 [po3]
