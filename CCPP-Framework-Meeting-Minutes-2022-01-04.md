@@ -90,6 +90,9 @@
     - AMS glossary says specific humidity is w.r.t. total mass, but there are other definitions in the literature
     - Outlow use of specific humidity, and always use `mixing_ratio_of_vapor_wrt_xyz`?
     - UFS: Fanglin ok with always using `mixing_ratio_of_vapor_wrt_moist_air`
+    - Need to create an issue in ccpp-physics and the dictionary of standard names
+
+- Is there a standard name for "pi"?
 
 ## CCPP requirements document
 - Historical document created?
