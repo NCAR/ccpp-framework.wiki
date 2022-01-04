@@ -93,6 +93,7 @@
     - Need to create an issue in ccpp-physics and the dictionary of standard names
 
 - Is there a standard name for "pi"?
+- Move `gravitational_acceleration` to the "constants" section? Currently in "dimensions"
 
 ## CCPP requirements document
 - Historical document created?
