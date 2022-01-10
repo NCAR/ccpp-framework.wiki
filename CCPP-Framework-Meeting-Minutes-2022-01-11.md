@@ -1,0 +1,22 @@
+## Agenda
+
+- [capgen unification](#capgen-unification)
+- [CCPP Visioning Workshop](#ccpp-visioning-workshop)
+- [CCPP requirements document](#ccpp-requirements-document)
+- [Other business](#other-business)
+
+***
+
+## Welcome new members
+
+## capgen unification
+- No activity except for merging changes from main back into feature/capgen
+
+## CCPP Visioning Workshop
+- Any update?
+
+## CCPP requirements document
+- Historical document created? If so, where is it?
+
+## Other business
+- Use of CCPP for surface flux computations on the exchange grid?
