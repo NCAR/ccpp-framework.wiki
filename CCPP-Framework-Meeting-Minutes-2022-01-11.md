@@ -24,7 +24,5 @@ Hi Arun and Fanglin!
     - https://dtcenter.org/community-code/common-community-physics-package-ccpp/requirements
     - https://dtcenter.org/sites/default/files/community-code/ccpp-requirements-historical.pdf
 
-https://dtcenter.org/sites/default/files/community-code/ccpp-requirements-historical.pdf
-
 ## Other business
 - Use of CCPP for surface flux computations on the exchange grid?
