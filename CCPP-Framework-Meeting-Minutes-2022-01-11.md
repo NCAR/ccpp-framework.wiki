@@ -8,6 +8,7 @@
 ***
 
 ## Welcome new members
+Hi Arun and Fanglin!
 
 ## capgen unification
 - No activity except for merging changes from main back into feature/capgen
