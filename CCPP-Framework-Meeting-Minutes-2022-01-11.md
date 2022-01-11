@@ -16,10 +16,15 @@ Hi Arun and Fanglin!
 - Dom started working on issue https://github.com/NCAR/ccpp-framework/issues/397
 
 ## CCPP Visioning Workshop
-- Any update?
+- Defer to next week, need Ligia and/or Mike Ek
 
 ## CCPP requirements document
 - Historical document created? If so, where is it?
+- Current document is here:
+    - https://dtcenter.org/community-code/common-community-physics-package-ccpp/requirements
+    - https://dtcenter.org/sites/default/files/community-code/ccpp-requirements-historical.pdf
+
+https://dtcenter.org/sites/default/files/community-code/ccpp-requirements-historical.pdf
 
 ## Other business
 - Use of CCPP for surface flux computations on the exchange grid?
