@@ -11,6 +11,7 @@
 Hi Arun and Fanglin!
 
 ## capgen unification
+- GitHub projects page describing the unification efforts: https://github.com/NCAR/ccpp-framework/projects/3
 - No activity except for merging changes from main back into feature/capgen
 - Dom started working on issue https://github.com/NCAR/ccpp-framework/issues/397
 
