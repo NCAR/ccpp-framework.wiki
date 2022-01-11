@@ -11,6 +11,7 @@
 
 ## capgen unification
 - No activity except for merging changes from main back into feature/capgen
+- Dom started working on issue https://github.com/NCAR/ccpp-framework/issues/397
 
 ## CCPP Visioning Workshop
 - Any update?
