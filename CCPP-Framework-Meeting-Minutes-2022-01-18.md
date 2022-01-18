@@ -8,7 +8,8 @@
 
 ***
 ## Use of CCPP for surface flux computations on the exchange grid?
-- Presentation by Ufuk Turuncoglu/Rocky Dunlap followed by Q&A.
+- Presentation by Ufuk Turuncoglu/Rocky Dunlap followed by Q&A
+    - Slides: https://docs.google.com/presentation/d/11bprCmMyeB2Jgrnx9BJhS5VCYErAIJEFGEkeR0oURa0/edit#slide=id.g10da078906e_0_294
 - Initial implementation of calling CCPP from the CMEPS mediator to calculate atmosphere-ocean fluxes on the atmosphere grid or the exchange grid
 - Not using ccpp-framework yet, calling ccpp-physics schemes directly
     - This creates a big overhead, looking for better ways
