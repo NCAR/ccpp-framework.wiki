@@ -13,6 +13,8 @@
 - Initial implementation of calling CCPP from the CMEPS mediator to calculate atmosphere-ocean fluxes on the atmosphere grid or the exchange grid
 - Not using ccpp-framework yet, calling ccpp-physics schemes directly
     - This creates a big overhead, looking for better ways
+    - If the framework is used, need a way to handle the fields required by the physics (allocation, initialization)
+    - Simplifying and splitting apart some of the complicated surface physics will make this a bit easier
 
 ## capgen unification
 - GitHub projects page describing the unification efforts: https://github.com/NCAR/ccpp-framework/projects/3
