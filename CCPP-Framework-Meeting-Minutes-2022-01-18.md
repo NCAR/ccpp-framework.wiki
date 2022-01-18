@@ -11,6 +11,7 @@
 - Presentation by Ufuk Turuncoglu/Rocky Dunlap followed by Q&A.
 - Initial implementation of calling CCPP from the CMEPS mediator to calculate atmosphere-ocean fluxes on the atmosphere grid or the exchange grid
 - Not using ccpp-framework yet, calling ccpp-physics schemes directly
+    - This creates a big overhead, looking for better ways
 
 ## capgen unification
 - GitHub projects page describing the unification efforts: https://github.com/NCAR/ccpp-framework/projects/3
