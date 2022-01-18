@@ -15,7 +15,7 @@
 ## capgen unification
 - GitHub projects page describing the unification efforts: https://github.com/NCAR/ccpp-framework/projects/3
 - capgen tasks and efforts (need permission): https://docs.google.com/spreadsheets/d/1u_yA9PyG9aVHMvlXDjmVIaxcgaKo2nR7NPVV2Kmw0Ck/edit#gid=0
-- Dom added test to address #369
+- Dom added test to address #369, fixed #397 (all that is left is to merge #428) and previously #359
 
 ## CCPP Visioning Workshop
 - Any update?
