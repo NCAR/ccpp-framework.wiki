@@ -9,6 +9,7 @@
 ***
 ## Use of CCPP for surface flux computations on the exchange grid?
 - Presentation by Rocky Dunlap followed by Q&A.
+- Initial implementation of calling CCPP from the CMEPS mediator to calculate atmosphere-ocean fluxes on the atmosphere grid or the exchange grid
 
 ## capgen unification
 - GitHub projects page describing the unification efforts: https://github.com/NCAR/ccpp-framework/projects/3
