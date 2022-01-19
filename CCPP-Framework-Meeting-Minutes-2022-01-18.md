@@ -15,6 +15,7 @@
     - This creates a big overhead, looking for better ways
     - If the framework is used, need a way to handle the fields required by the physics (allocation, initialization)
     - Simplifying and splitting apart some of the complicated surface physics will make this a bit easier
+    - As a first step, make the CMEPS mediator a host model and call the physics through the framework, worry about the allocation/initialization of data later
 
 ## capgen unification
 - GitHub projects page describing the unification efforts: https://github.com/NCAR/ccpp-framework/projects/3
