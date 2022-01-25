@@ -17,7 +17,7 @@
 - NCAR hiring effort to backfill some of the departures at DTC and help with CCPP development is ongoing
 
 ## CCPP Visioning Workshop
-- Any update?
+- Currently submitting proposals for funding, looking at the end of 2022 for the workshop
 
 ## Other business
 - ?
