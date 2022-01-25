@@ -2,8 +2,6 @@
 
 - [capgen unification](#capgen-unification)
 - [CCPP Visioning Workshop](#ccpp-visioning-workshop)
-- [CCPP requirements document](#ccpp-requirements-document)
-- [Other business](#other-business)
 
 ***
 
@@ -18,6 +16,3 @@
 
 ## CCPP Visioning Workshop
 - Currently submitting proposals for funding, looking at the end of 2022 for the workshop
-
-## Other business
-- ?
