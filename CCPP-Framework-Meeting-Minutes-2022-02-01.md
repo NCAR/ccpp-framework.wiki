@@ -12,3 +12,4 @@
 
 ## Other business
 - Currently submitting proposals for funding, looking at the end of 2022 for the workshop
+- Dom gave a 2-hour code walkthrough of CCPP+UFS to NOAA-EMC and other interested developers/users
