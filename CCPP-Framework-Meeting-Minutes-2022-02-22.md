@@ -18,5 +18,6 @@
     - Further information: https://wiki.ucar.edu/display/SIMA
 - Ufuk and Dom made good progress on calling CCPP from the CMEPS mediator, related CCPP framework PR #439 is currently in draft mode
     - Ufuk can now reproduce the fluxes from the FV3 atmospheric model in the CMEPS mediator
-- #419 (visualization of variable traversing through suite) is still work in progress, due in June 2022 (part of DTC's statement of work)
+- Demo of #419 (visualization of variable traversing through suite)
+    - Still work in progress, due in June 2022 (part of DTC's statement of work)
 - Reconsider meeting time with an increasing attendance from the East Coast
