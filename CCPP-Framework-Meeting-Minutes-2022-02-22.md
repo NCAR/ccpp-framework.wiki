@@ -15,6 +15,7 @@
 ## Other business
 - SIMA review at NCAR has started (this includes CCPP)
     - From the DTC side, Ligia, Grant, Mike E., Mike K., will participate in the review; maybe also Dom
+    - Further information: https://wiki.ucar.edu/display/SIMA
 - Ufuk and Dom made good progress on calling CCPP from the CMEPS mediator, related CCPP framework PR #439 is currently in draft mode
     - Ufuk can now reproduce the fluxes from the FV3 atmospheric model in the CMEPS mediator
 - #419 (visualization of variable traversing through suite) is still work in progress, due in June 2022 (part of DTC's statement of work)
