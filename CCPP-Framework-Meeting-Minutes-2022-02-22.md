@@ -24,4 +24,7 @@
         - highlight unit conversions, array transformations, ...
         - compare the flow of two variables through a suite
         - persistence of variables
-- Reconsider meeting time with an increasing attendance from the East Coast
+- Debrief from aerosol-chemistry workshop
+    - Implementation wasn't discussed, therefore little information for us now
+    - If abstract types are required, then capgen is needed (ccpp_prebuild can't handle those?)
+
