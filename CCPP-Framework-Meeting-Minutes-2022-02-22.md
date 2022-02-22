@@ -20,4 +20,8 @@
     - Ufuk can now reproduce the fluxes from the FV3 atmospheric model in the CMEPS mediator
 - Demo of #419 (visualization of variable traversing through suite)
     - Still work in progress, due in June 2022 (part of DTC's statement of work)
+    - Good discussion around potential future use, current wishlist:
+        - highlight unit conversions, array transformations, ...
+        - compare the flow of two variables through a suite
+        - persistence of variables
 - Reconsider meeting time with an increasing attendance from the East Coast
