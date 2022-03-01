@@ -22,6 +22,7 @@
 - Allow writing from schemes?
     - Schemes could write out statistics using standard names such as `log_output_unit` (integer) and `do_log_output` (logical) as standard names.
     - Probably not allowed at run time
+    - But many developers want and need to write diagnostics out, also in the time integration phase
 - Wrappers for physics schemes: some schemes were taken from WRF, they got a CCPP wrapper over the WRF wrapper etc.
     - Is this a good time to simplify these layers of wrappers? Thompson, GF, MYNN, new: NSSL MP
     - Thompson MP would be a good place to start
