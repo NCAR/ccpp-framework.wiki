@@ -10,6 +10,10 @@
 
 ## Other business
 - Participation from EMC: Are there any items that Chunxi and Minsuk can work on to become familiar with the system?
+    - Potential candidates:
+        - https://github.com/NCAR/ccpp-framework/issues/284
+        - https://github.com/NCAR/ccpp-framework/issues/177
+        - look at currently open issues in ccpp-framework and ccpp-physics and identify projects that involve some work on the framework side but also physics
 - [#419 (visualization of variable traversing through suite)](https://github.com/NCAR/ccpp-framework/pull/419) PR under review
     - How to future-proof this methodology?
     - Currently this work is based on the suite class in prebuild's `mkstatic.py` - therefore dependent on `ccpp_prebuild.py`
