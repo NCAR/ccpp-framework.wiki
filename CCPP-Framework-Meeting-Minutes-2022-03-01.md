@@ -26,3 +26,5 @@
 - Wrappers for physics schemes: some schemes were taken from WRF, they got a CCPP wrapper over the WRF wrapper etc.
     - Is this a good time to simplify these layers of wrappers? Thompson, GF, MYNN, new: NSSL MP
     - Thompson MP would be a good place to start
+- Constants dictionary to support interoperability
+    - This has matured, Ligia was contacted to encourage CCPP to adopt it
