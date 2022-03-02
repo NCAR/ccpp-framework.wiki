@@ -30,4 +30,5 @@
     - This has matured, Ligia was contacted to encourage CCPP to adopt it
     - Relies on some sort of standard names - do we need a map to translate standard names?
     - They have published consistent set of constants to use
+    - Talk to host model and physics developers first
     - https://github.com/ESCOMP/PhysicalConstantsDictionary
