@@ -7,6 +7,8 @@
 
 ## capgen unification
 - Vertical flipping of arrays?
+    - Ongoing work with IAP model (old version of CESM)
+    - All physics schemes are "upside down"
 
 ## Other business
 - Add initial version of ccpp_track_variables.py
