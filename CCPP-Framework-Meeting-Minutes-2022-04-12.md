@@ -13,6 +13,7 @@
     - Needs the code to automatically flip it
     - Needs a way to encode this in the metadata: by scheme or by variable
     - A better solution is to rewrite schemes so that they don't care
+        - This should be a recommendation because it is faster than copying arrays
 
 ## Other business
 - Add initial version of ccpp_track_variables.py
