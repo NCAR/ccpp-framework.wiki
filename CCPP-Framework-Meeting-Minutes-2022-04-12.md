@@ -9,6 +9,8 @@
 - Vertical flipping of arrays?
 
 ## Other business
+- Add initial version of ccpp_track_variables.py
+    - https://github.com/NCAR/ccpp-framework/pull/419
 - Three cleanup/bugfix PRs merged:
     - https://github.com/NCAR/ccpp-framework/pull/447
     - https://github.com/NCAR/ccpp-framework/pull/445
