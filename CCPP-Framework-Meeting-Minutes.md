@@ -1,3 +1,4 @@
+* [2022-04-12](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2022-04-12)
 * [2022-04-05] no meeting
 * [2022-03-29](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2022-03-29)
 * [2022-03-22] no meeting
