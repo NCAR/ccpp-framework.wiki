@@ -9,6 +9,9 @@
 - Vertical flipping of arrays?
     - Ongoing work with IAP model (old version of CESM)
     - All physics schemes are "upside down"
+    - Can the framework help with this?
+    - Needs the code to automatically flip it
+    - Needs a way to encode this in the metadata
 
 ## Other business
 - Add initial version of ccpp_track_variables.py
