@@ -11,7 +11,7 @@
     - All physics schemes are "upside down"
     - Can the framework help with this?
     - Needs the code to automatically flip it
-    - Needs a way to encode this in the metadata
+    - Needs a way to encode this in the metadata: by scheme or by variable
 
 ## Other business
 - Add initial version of ccpp_track_variables.py
