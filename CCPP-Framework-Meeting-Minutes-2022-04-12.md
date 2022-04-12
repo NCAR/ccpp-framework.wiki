@@ -12,6 +12,7 @@
     - Can the framework help with this?
     - Needs the code to automatically flip it
     - Needs a way to encode this in the metadata: by scheme or by variable
+    - A better solution is to rewrite schemes so that they don't care
 
 ## Other business
 - Add initial version of ccpp_track_variables.py
