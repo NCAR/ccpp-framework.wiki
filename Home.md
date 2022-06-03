@@ -4,7 +4,7 @@
 The Developmental Testbed Center (DTC) hosts a comprehensive site with information about the CCPP and its framework. 
 * [CCPP Requirements](https://dtcenter.org/community-code/common-community-physics-package-ccpp/requirements)
 * [CCPP Overview](https://dtcenter.org/community-code/common-community-physics-package-ccpp)
-* [CCPP Technical Documentation v4.0](https://ccpp-techdoc.readthedocs.io/en/v4.0/)
+* [CCPP Technical Documentation v5.0.0](https://ccpp-techdoc.readthedocs.io/en/v5.0.0/)
 * [CCPP Technical Documentation latest and unsupported code](https://ccpp-techdoc.readthedocs.io/en/latest/)
 * [CCPP Help Desk](mailto:gmtb-help@ucar.edu)
 * [Forum pertaining to using CCPP with NOAA's Unified Forecast System](https://forums.ufscommunity.org/forum/ufs-weather-model)
