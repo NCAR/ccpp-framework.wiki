@@ -7,7 +7,7 @@
 
 ## SIMA review
 - Next SIMA review meeting is next Tuesday (06/28) 4-5pm MT
-- Dom will provide a deeper dive into the CCPP system (framework, physics, how auto-generated code looks like)
+- Steve and Dom will provide a deeper dive into the CCPP system (short presentation, framework, physics, how auto-generated code looks like)
 
 ## Other business
 - CCPP DTC work for next period of performance funded by NOAA UFS-R2O project. Activities that are currently funded:
