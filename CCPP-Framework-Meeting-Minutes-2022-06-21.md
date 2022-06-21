@@ -6,7 +6,7 @@
 ***
 
 ## SIMA review
-- Next SIMA review meeting is next Tuesday 4-5pm MT
+- Next SIMA review meeting is next Tuesday (06/28) 4-5pm MT
 - Dom will provide a deeper dive into the CCPP system (framework, physics, how auto-generated code looks like)
 
 ## Other business
