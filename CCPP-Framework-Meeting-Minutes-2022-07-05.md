@@ -13,3 +13,6 @@
 ## Other business
 - CCPP v6 release happened on June 29, 2022 - great team effort by DTC
 - Mike Ek now physics co-chair in ICAMS
+- On ccpp-physics side: moving towards an authoritative repository shared across all models, and forks for the different models with frequent synchronization
+    - NOAA-EMC: fork hosted at ufs-community; also useful for maintaining multiple branches (operational, pre-/post-operational)
+    - Need good strategy for testing etc.
