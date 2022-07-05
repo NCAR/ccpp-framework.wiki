@@ -11,4 +11,4 @@
 - Person to implement a CCPP physics suite and the framework in MPAS has left NCAR, no replacement so far
 
 ## Other business
-- ...
+- CCPP v6 release happened on June 29, 2022 - great team effort by DTC
