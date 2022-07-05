@@ -12,3 +12,4 @@
 
 ## Other business
 - CCPP v6 release happened on June 29, 2022 - great team effort by DTC
+- Mike Ek now physics co-chair in ICAMS
