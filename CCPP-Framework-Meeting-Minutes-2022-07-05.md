@@ -16,3 +16,4 @@
 - On ccpp-physics side: moving towards an authoritative repository shared across all models, and forks for the different models with frequent synchronization
     - NOAA-EMC: fork hosted at ufs-community; also useful for maintaining multiple branches (operational, pre-/post-operational)
     - Need good strategy for testing etc.
+- Work is done on rules for creating forks of authoritative repositories to avoid divergence
