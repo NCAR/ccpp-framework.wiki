@@ -19,4 +19,4 @@
     - Also need to think about what happens if physics changes in fork require changes in framework 
     - Work is done on rules for creating forks of authoritative repositories to avoid divergence
 - PR https://github.com/NCAR/ccpp-framework/pull/452 (currently a draft) needs to be tested with UFS/SCM, if all works fine then get ready for merging (these changes are required for the IAP model to work, but are general bug fixes that should go in at some point)
-- Future ideas/wishlist: transform arrays, flip vertical dimension, GPU support, 3D physics
+- Future ideas/wishlist: transform arrays, flip vertical dimension, GPU support, 3D physics, ...
