@@ -7,6 +7,7 @@
 
 ## SIMA review
 - Next stets in SIMA review, following the informational sessions, will be more workshop-like
+- Should the shared physics library (MPAS/WRF/CM1), which is ccpp-compliant, be included in the discussion?
 
 ## Other business
 - ...
