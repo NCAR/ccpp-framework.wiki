@@ -6,7 +6,7 @@
 ***
 
 ## SIMA review
-- Next stets in SIMA review, following the informational sessions, will be more workshop-like
+- Next steps in SIMA review, following the informational sessions, will be more workshop-like
 - Should the shared physics library (MPAS/WRF/CM1), which is ccpp-compliant, be included in the discussion?
 - Person to implement a CCPP physics suite and the framework in MPAS has left NCAR, no replacement so far
 
