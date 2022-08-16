@@ -21,6 +21,12 @@ Action items:
 
  - Mike will go through issues and see if any are in need of further discussion in 2 weeks
  - In future meetings, we will discuss new issues and if any more action items are needed.
+ - Priority items
+   - Unit tests!
+   - What items in the framework are most important to the people who are funded to work on this?
+     - DTC
+     - NCAR CGD
+     - NCAR other?
 
 ## Wiki updates
 - As discussed previously, ccpp-framework Wiki is very out-of-date in places
@@ -31,4 +37,4 @@ Action items:
 - Should we still link to the [CCPP requirements page](https://dtcenter.org/community-code/common-community-physics-package-ccpp/requirements)? It has basically no current info, but it could be a nice place to store details for someone looking to start with an existing scheme and make it CCPP-compliant. Requirements are nominally in the Tech Doc, but that is currently lacking in detail and completeness.
 
 ## Other business
-- Other business?
+- Is there any objection to keeping these meeting notes in Google Docs? The live updating feature is quite useful for note-taking
