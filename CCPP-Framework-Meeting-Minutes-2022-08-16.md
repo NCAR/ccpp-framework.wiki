@@ -50,3 +50,4 @@ Action items:
 
 ## Other business
 - Is there any objection to keeping these meeting notes in Google Docs? The live updating feature is quite useful for note-taking
+- Use screen-sharing instead
