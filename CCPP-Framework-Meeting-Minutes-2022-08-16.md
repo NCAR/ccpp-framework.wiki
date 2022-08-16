@@ -30,6 +30,9 @@ Action items:
    - What items in the framework are most important to the people who are funded to work on this?
      - DTC (discuss at Thursday meeting)
      - NCAR CGD (results of SIMA review?)
+     - NCAR MMM
+       - CM1
+       - MPAS?
      - NCAR other?
 
 ## Wiki updates
