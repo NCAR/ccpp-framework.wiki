@@ -39,9 +39,14 @@ Action items:
 - As discussed previously, ccpp-framework Wiki is very out-of-date in places
 - Mike has made some updates where needed, but needs feedback on some pages:
   - Replaced gmtb-help@ucar.edu (unmonitored?) and linked to discussions pages
+    - https://dtcenter.org/forum/ccpp-user-support ?
   - Need to update and expand the [Development Workflow](https://github.com/NCAR/ccpp-framework/wiki/Development-Workflow) page, especially with regards to testing
   - Need to update [Governance](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Governance)
 - Should we still link to the [CCPP requirements page](https://dtcenter.org/community-code/common-community-physics-package-ccpp/requirements)? It has basically no current info, but it could be a nice place to store details for someone looking to start with an existing scheme and make it CCPP-compliant. Requirements are nominally in the Tech Doc, but that is currently lacking in detail and completeness.
+
+Action items:
+
+ - Open issues in repo about the above issues
 
 ## Other business
 - Is there any objection to keeping these meeting notes in Google Docs? The live updating feature is quite useful for note-taking
