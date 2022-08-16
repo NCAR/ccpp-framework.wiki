@@ -11,6 +11,11 @@
   - Review of open issues
   - Review and assign PRs that need attention
 
+Comments:
+ - Main problems are
+   A) We have no resources to address most of these issues
+   B) Capgen being incomplete is blocking most active development
+
 ## Wiki updates
 - As discussed previously, ccpp-framework Wiki is very out-of-date in places
 - Mike has made some updates where needed, but needs feedback on some pages:
