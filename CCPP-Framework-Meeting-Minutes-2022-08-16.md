@@ -15,6 +15,12 @@ Comments:
  - Main problems are
    A) We have no resources to address most of these issues
    B) Capgen being incomplete is blocking most active development
+ - Some discussion about SIMA review purgatory
+
+Action items:
+
+ - Mike will go through issues and see if any are in need of further discussion in 2 weeks
+ - In future meetings, we will discuss new issues and if any more action items are needed.
 
 ## Wiki updates
 - As discussed previously, ccpp-framework Wiki is very out-of-date in places
