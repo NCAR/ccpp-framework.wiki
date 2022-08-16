@@ -13,9 +13,13 @@
 
 Comments:
  - Main problems are
-   A) We have no resources to address most of these issues
-   B) Capgen being incomplete is blocking most active development
+   A. We have no resources to address most of these issues
+   B. Capgen being incomplete is blocking most active development
  - Some discussion about SIMA review purgatory
+ - Capgen differences from existing prebuild
+   1. Items that are different in prebuild but UFS would be willing to adopt
+   2. Items added for UFS needs and NCAR wants or is willing to adopt
+   3. Items added for UFS that NCAR/CGD does not need
 
 Action items:
 
