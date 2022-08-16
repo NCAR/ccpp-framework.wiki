@@ -7,9 +7,9 @@ The CCPP framework source code currently resides at https://github.com/NCAR/ccpp
 
 ## Scope of governance committee
 The role of the governance body is to 
-Review, provide feedback on, and approve new design documents and design changes
- Review, provide feedback on, and approve framework code changes
-Provide test cases and testing resources as necessary to ensure compatibility, viability, and correctness of all proposed code changes
+ - Review, provide feedback on, and approve new design documents and design changes
+ - Review, provide feedback on, and approve framework code changes
+ - Provide test cases and testing resources as necessary to ensure compatibility, viability, and correctness of all proposed code changes
 
 Approval by at least one member of each funding agency is required for the acceptance of new code. While the governing body may suggest new or revised requirements for the CCPP framework itself, approval of requirements for the CCPP framework is beyond the scope of this governance and is done by the funding agencies. The governance committee is aware of the needs and direction provided by the funding agencies. The governance described in this document pertains to the active development phase, and may evolve as the CCPP Framework matures.
 
