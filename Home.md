@@ -9,6 +9,7 @@ The Developmental Testbed Center (DTC) hosts a comprehensive site with informati
 * Questions and comments about CCPP can be posted on GitHub discussions
   * [CCPP Physics discussion page](https://github.com/NCAR/ccpp-physics/discussions)
   * [CCPP Framework discussion page](https://github.com/NCAR/ccpp-framework/discussions)
+  * Unsure where to ask? Try [this page](https://github.com/NCAR/ccpp-framework/wiki/How-to-ask-a-question,-report-a-bug,-or-ask-for-a-new-feature)
 * [Forum pertaining to using CCPP with NOAA's Unified Forecast System](https://forums.ufscommunity.org/forum/ufs-weather-model)
 
 ## CCPP Framework Development and Governance
