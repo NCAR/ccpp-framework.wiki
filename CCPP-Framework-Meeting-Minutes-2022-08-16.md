@@ -28,8 +28,8 @@ Action items:
  - Priority items
    - Unit tests!
    - What items in the framework are most important to the people who are funded to work on this?
-     - DTC
-     - NCAR CGD
+     - DTC (discuss at Thursday meeting)
+     - NCAR CGD (results of SIMA review?)
      - NCAR other?
 
 ## Wiki updates
