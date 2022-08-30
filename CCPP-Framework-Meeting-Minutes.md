@@ -1,3 +1,4 @@
+* [2022-08-30](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2022-08-30)
 * [2022-08-16](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2022-08-16)
 * [2022-08-02](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2022-08-02)
 * [2022-07-26] no meeting (SIMA review meeting)
