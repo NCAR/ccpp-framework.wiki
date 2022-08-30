@@ -7,6 +7,8 @@
 
 ## GitHub issues
 
+ - None new, see "Other business" discussion
+
 ## Other business
  - Discussed issue priority list at last week's DTC CCPP meeting, in no particular order:
    - ["Blocked" data structures (#314)](https://github.com/NCAR/ccpp-framework/issues/314)
