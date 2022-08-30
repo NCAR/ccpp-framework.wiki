@@ -39,4 +39,7 @@
        - Obviously huge uncertainties based on who exactly has time/resources to undertake this effort
        - Estimates based on initial UFS effort may be biased high, since we now have experience and learned lessons
        - Schemes already in the model are (maybe?) easier than brand new schemes
+     - Dustin used 0.5 FTE for 2 years for putting RRTMGP into the CCPP, but this funding also covered more than just that effort 
+   - Question from Hanli (relayed by Lulin) For WACCM-X, the thermosphere physics and ionospheric chemistry are mostly column based, and can be organized in a CCPP Suite Groups. However, the new ionospheric electrodynamics and ionospheric transport are solved along geomagnetic field lines, which cut through the geographic columns. Is there a way to organize them in geomagnetic field line “columns”? If not, can the host model (CESM/WACCM-X) be partially CCPP compliant and skip over the ionosphere?
+     - Need more discussion to decide whether it makes sense to adapt into CCPP compliance
  - Will meet again in 2 weeks
