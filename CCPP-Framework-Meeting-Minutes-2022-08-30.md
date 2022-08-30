@@ -15,6 +15,28 @@
    - [Implement debug switch (#325)](https://github.com/NCAR/ccpp-framework/issues/325)
    - [Implement "active" attribute (#328)](https://github.com/NCAR/ccpp-framework/issues/328)
    - [Limit cap name and subroutine name length (#337)](https://github.com/NCAR/ccpp-framework/issues/337)
-   - [Fix error in parsing Doxygen comments in Fortran (#369)](https://github.com/NCAR/ccpp-framework/issues/369)
+     - Needs some work on the implementation side: decide exactly *how* to do a robust truncation
+     - Mike Kavulich will work on coming up with a strategy
+   - ~~[Fix error in parsing Doxygen comments in Fortran (#369)](https://github.com/NCAR/ccpp-framework/issues/369)~~
+     - Already done!
    - [DDT metadata setup (#377)](https://github.com/NCAR/ccpp-framework/issues/377)
+     - Chunked data is not yet implemented in capgen, but need to solve this before it can be implemented.
  - This is an incomplete list, but hopefully can be used for setting priorities if/when time/resources are available for capgen development
+
+## Discussion notes
+ - Discussed issues above, assigned some work
+ - Hopefully not too much bad news about leadership leaving
+ - SIMA review: Can we contribute to cost estimates?
+   - Questions:
+     - How much for implementation?
+     - How much *saved* by implementation?
+       - Estimated ~1 FTE constant
+   - We need funding/hours to do the work needed to come up with these estimates
+     - Need to break down into parts:
+       - Physics conversion
+       - Full system testing/implementation
+     - Ligia believes it's possible to make a rough estimate
+       - Obviously huge uncertainties based on who exactly has time/resources to undertake this effort
+       - Estimates based on initial UFS effort may be biased high, since we now have experience and learned lessons
+       - Schemes already in the model are (maybe?) easier than brand new schemes
+ - Will meet again in 2 weeks
