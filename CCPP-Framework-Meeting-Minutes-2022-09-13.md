@@ -13,7 +13,9 @@
 
 ## GitHub issues
 
- - 
+ - [capgen should keep cap names under 63 characters (12 hours) #337](https://github.com/NCAR/ccpp-framework/issues/337)
+   - Currently no capnames hit this limit; the highest current subroutine name is 61 characters and the current state of CCPP suites allow for a max of 62
+   - If we enforce limits on suite and group name length to the current maxes, this will not be a problem in the future
 
 ## Other business
 
