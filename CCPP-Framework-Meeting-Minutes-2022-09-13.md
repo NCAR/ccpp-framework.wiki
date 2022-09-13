@@ -10,6 +10,13 @@
 
  - This is the capability to run the model using multiple physics schemes: one being fully used to update state variables and drive the dynamics, and one or more others used to calculate state and diagnostic variables at each timestep but without forward integration.
  - [Example with WRF in this paper](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2021MS002890)
+ 
+### Notes
+ - Lulin gave a presentation stating the case of the piggyback physics capability and answered questions
+ - As Steve was unable to attend we recorded this portion of the meeting so he could watch later, but brief summary:
+   - capgen probably would allow for this fairly easily, since it requires schemes return *tendencies*, and not modify the state variables directly
+   - Lulin will be writing proposal in next two months, in collaboration with framework team members, for funding to achieve this
+   - Would need to be applied to capgen and be dependent on capgen transition timeline.
 
 ## GitHub issues
 
