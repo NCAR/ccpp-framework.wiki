@@ -26,4 +26,4 @@
 
 ## Other business
 
- - 
+ - Steve proposes a re-visit of the syntax of the suite definition file
