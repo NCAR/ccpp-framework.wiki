@@ -18,6 +18,9 @@ Coding should take place in a branch, or ideally, in a fork
 
 ## Test Test Test
 
+tests/ is for ccpp_prebuild.py
+test/ is for ccpp_capgen.py
+
 **THIS SECTION IS OUT OF DATE, PLEASE IGNORE - UPDATE TO FOLLOW**
 
 ### NEMSfv3gfs regression testing on Cheyenne (work in progress)
