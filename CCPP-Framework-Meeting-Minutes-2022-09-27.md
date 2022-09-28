@@ -16,6 +16,7 @@
 ## Other business
 
  - Steve is leaving this continent
+ - JEDI *may* be adopting CCPP standard names conventions. Still need final approval from on high.
 
 ## Notes
 
