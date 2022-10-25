@@ -19,4 +19,10 @@ Attendees: Mike Kavulich
    - Say hi to Courtney Peverley and Jesse Nusbaumer 👋
 
 ## Notes
-
+ - Talking about the different models using framework (ccpp_prebuild)
+   - SCM
+   - UFS weather model
+   - NEPTUNE Navy model
+   - Musica (https://journals.ametsoc.org/view/journals/bams/101/10/bamsD190331.xml)
+     - A configuration of CESM (very old version)
+   - GIANT (related to Musica?)
