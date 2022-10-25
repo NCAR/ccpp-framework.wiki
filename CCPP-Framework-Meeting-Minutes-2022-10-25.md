@@ -26,3 +26,7 @@ Attendees: Mike Kavulich
    - Musica (https://journals.ametsoc.org/view/journals/bams/101/10/bamsD190331.xml)
      - A configuration of CESM (very old version)
    - GIANT (related to Musica?)
+   - Ligia Dom and Lulin (?) talked with Sara Lu from Taiwan CWB about implementing CWB
+ - SIMA approved?
+   - No discussion of implementation of infrastructure. Lots of questions.
+   - Steve suspects that this is something diplomatic in trying to get NSF to support software engineering
