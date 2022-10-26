@@ -32,6 +32,7 @@ Attendees: Mike Kavulich, Dustin, Dom, Matthew, Courtney, Ligia, Steve
    - Steve suspects that this is something diplomatic in trying to get NSF to support software engineering
  - NSF call for "bullet points" for next period of R2O funding
    - Need to be passed to funding agency by Thanksgiving, so we should come up with them in the next couple weeks
+   - Jamboard for bullet point ideas: https://jamboard.google.com/d/1GQhFzYQkGnc4LSImlG2gx6s_zTGCJVNYVLIJTd3Vlsc/viewer?f=0
  - Physics visioning workshop
    - Almost funded, anticipating "mid-2023"
  - JEDI going ahead with adopting common Standard names
