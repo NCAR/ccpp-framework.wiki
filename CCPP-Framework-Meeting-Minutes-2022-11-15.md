@@ -13,8 +13,7 @@ Attendees: Mike Kavulich, Cheryl, Ligia, Lulin, Dom, Jordan, Grant, Dustin, Cour
 
 ## Update from Cheryl on CCPP in CGD
 
- - CGD has officially announced that CAM7 will adopt CCPP to manage their physics
-   - 
+ - CGD has officially announced that CAM7 will adopt CCPP to manage their physics 
  - Likely starting next year. Officially "January" but there is no CCPP framework person in CGD.
    - Steve will be offered contract work, but will not be full time
    - Starting the process of opening a new position
