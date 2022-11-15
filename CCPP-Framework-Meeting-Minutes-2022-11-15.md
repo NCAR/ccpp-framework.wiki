@@ -29,6 +29,8 @@ There has been A LOT of discussion about improving the interoperability of inter
    - Automatically handling array size expansion (e.g. host provides (i,k) arrays, but scheme needs (i,j,k) arrays)
    - Taking over what is in GFS_debug.F90 (writing out all vars used by current suite -- framework knows the location in memory of all variables, so why not?)
 
+### Discussion notes
+
 CGD has a "wishlist" to get "nested suite" capability incorporated
  - This would help simplify/shorten suite definition files
 
