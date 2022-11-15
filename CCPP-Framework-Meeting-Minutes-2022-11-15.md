@@ -13,7 +13,11 @@ Attendees: Mike Kavulich
  - None new.
 
 ## Update from Cheryl on CCPP in CGD
- - Updates?
+ - CGD has officially announced that CAM7 will adopt CCPP to manage their physics
+ - Likely starting next year. Officially "January" but there is no CCPP framework person in CGD.
+   - Steve has been offered contract work, but will not be full time
+   - Starting the process of opening a new position
+ - Let's have more discussion to work together on getting CGD and DTC interests converged!
 
 ## Interstitial Scheme Changes
 There has been A LOT of discussion about improving the interoperability of interstitial schemes amongst both DTC and the larger CCPP Physics Management group. In addition, there has been a longstanding desire to reduce the amount of interstitial schemes needed to make a working suite. Therefore:
