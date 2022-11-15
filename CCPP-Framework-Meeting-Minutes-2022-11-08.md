@@ -6,7 +6,7 @@
 
 
 ***
-Attendees: Mike Kavulich
+Attendees: (Forgot roll call, oops!)
 
 ## GitHub issues
 
