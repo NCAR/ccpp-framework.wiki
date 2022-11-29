@@ -2,7 +2,7 @@
 
 - [GitHub issues](#GitHub-issues)
   - [notes](#GitHub-notes)
-- [Updates](#Updates)
+- [Updates](#Updates-from-last-time)
 - [Other business](#other-business)
   - [notes](#notes)
 
