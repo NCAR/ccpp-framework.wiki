@@ -26,10 +26,11 @@ Attendees: Mike Kavulich,
    - Should it be a ccpp framework code manager, or a ufs code manager?
 
 ## Other business
- - Would someone like to volunteer as note-taker for these meetings?
 
  - Mike is working on talk for AGU; not ready for review yet, but a few questions:
    - Are there any chemistry- or aerosol specific CCPP efforts that I should highlight? The session I am in (A56C: Evaluating Model Representations of Aerosol, Cloud, and Chemical Processes) is physics based but specifically highlights chemistry and aerosol modeling.
+
+ - Would someone like to volunteer as note-taker for these meetings?
 
  - Other items?
 
