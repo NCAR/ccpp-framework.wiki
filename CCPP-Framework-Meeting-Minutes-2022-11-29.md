@@ -15,6 +15,7 @@ Attendees: Mike Kavulich, Jordan, Matthew,
    - Fix in [PR 456](https://github.com/NCAR/ccpp-framework/pull/456)
      - Still needs some testing for older Python versions
      - Unit tests are not successful with Python 3.11
+     - Grant: we can add this to the fv3atm PR associated with https://github.com/ufs-community/ccpp-physics/pull/28 since Dustin owns it if it is ready to merge. It looks like it has been tested pretty thoroughly (Dom ran UFS RTs on supported platforms, Dusan ran on his Fedora box, Dustin ran w/ Python 3.11)
 
 ### GitHub notes
 
