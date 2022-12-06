@@ -7,7 +7,7 @@
   - [notes](#notes)
 
 ***
-Attendees: Mike Kavulich, Jordan, Matthew, 
+Attendees: Mike Kavulich, 
 
 ## GitHub issues
 
