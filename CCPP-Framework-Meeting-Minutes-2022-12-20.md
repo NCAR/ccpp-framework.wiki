@@ -24,7 +24,7 @@ Attendees: Mike Kavulich, Dustin Swales, Ligia Bernardet, Cheryl Craig, Grant Fi
 
 ## Other business
 
- - Mike Gave talk at AGU last week on CCPP Framework (https://agu.confex.com/agu/fm22/meetingapp.cgi/Paper/1184406)
+ - Mike K. gave talk at AGU last week on CCPP Framework (https://agu.confex.com/agu/fm22/meetingapp.cgi/Paper/1184406)
    - Looks like videos are not posted yet, but those curious can see slides here: https://docs.google.com/presentation/d/1Yqaqo9QTJBlC2_1Rf6YTOJFmD1gA7roZ/edit#slide=id.p1
 
   - Using abstract data types
