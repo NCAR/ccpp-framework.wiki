@@ -46,7 +46,9 @@ Attendees: Mike Kavulich, Dustin Swales, Ligia Bernardet, Cheryl Craig, Grant Fi
    - CIRA CCPP Framework job is posted: https://jobs.colostate.edu/postings/117554
 
    - We need to keep an eye on this phys-dyn coupling discussion: https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere/issues/230
-  - Would returning tendencies help what Kevin is trying to do?
-  - CESM/CAM requires returning tendencies
+      - Would returning tendencies help what Kevin is trying to do?
+     - CESM/CAM requires returning tendencies
+
+  - CCPP Framework paper is moving through the review process: https://egusphere.copernicus.org/preprints/2022/egusphere-2022-855/#discussion
 
 ### Notes
