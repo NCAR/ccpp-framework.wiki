@@ -41,11 +41,11 @@ Attendees: Mike Kavulich, Dustin Swales, Ligia Bernardet, Cheryl Craig, Grant Fi
       - One possibility is to have a bunch of abstract types, e.g., for clouds. It goes through suite. Radiation then can query this type. This allows extending basic information so that a simple scheme can have simple information, while a complex scheme can have extended information.
       - Fortran 2003 is needed (Fortran 90 will not support this)
 
-  - Cheryl is not so optimistic about Steve G. joining the CCPP-Framework effort in the near future. May be just on a limited fashion.
+   - Cheryl is not so optimistic about Steve G. joining the CCPP-Framework effort in the near future. May be just on a limited fashion.
 
-  - CIRA CCPP Framework job is posted: https://jobs.colostate.edu/postings/117554
+   - CIRA CCPP Framework job is posted: https://jobs.colostate.edu/postings/117554
 
-  - We need to keep an eye on this phys-dyn coupling discussion: https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere/issues/230
+   - We need to keep an eye on this phys-dyn coupling discussion: https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere/issues/230
   - Would returning tendencies help what Kevin is trying to do?
   - CESM/CAM requires returning tendencies
 
