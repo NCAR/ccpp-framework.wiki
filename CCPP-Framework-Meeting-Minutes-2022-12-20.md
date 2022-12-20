@@ -7,7 +7,7 @@
   - [notes](#notes)
 
 ***
-Attendees: Mike Kavulich, Dustin
+Attendees: Mike Kavulich, Dustin Swales, Ligia Bernardet, Cheryl Craig, Grant Firl, Jordan Powers, Dom Heinzeller, Matthew Dawson, Lulin Xue, Courtney Peverley
 
 ## GitHub issues
 
