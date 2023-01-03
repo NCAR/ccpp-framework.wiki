@@ -1,7 +1,8 @@
 # Happy New Year!
 
-Ligia has reached out for extension on [Federal Job](https://www.usajobs.gov/job/696852900), currently closing on Jan 6.
-Link to [CIRA CCPP Job](https://jobs.colostate.edu/postings/117554):
+Ligia has reached out for extension on [Federal CCPP Job](https://www.usajobs.gov/job/696852900), currently closing on Jan 6.
+
+Link to [CIRA CCPP Job](https://jobs.colostate.edu/postings/117554).
 
 Follow up on framework issue #457
 - Updating the physics before and after current physics timestep.
@@ -15,6 +16,22 @@ For ccpp-framework development, who can NCAR (Courtney) reach out to from NOAA? 
 - Which branch should their development go into? Capgen? Prebuild-develop? 
 - Keep future "unification" in mind!
 - [NCAR/ccpp-framework](https://github.com/NCAR/ccpp-framework/tree/main)
+
+Notes from Chat:
+Michael Kavulich4:12 PM
+Here is the presentation if people are interested to look at it: https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere/files/10167423/PDC.in.UFS.pptx
+And the github discussion: https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere/issues/230
+Dom Heinzeller4:20 PM
+Sorry I need to go ... will read minutes later!
+Adam Herrington4:28 PM
+https://github.com/NCAR/ccpp-framework
+Ligia Bernardet - NOAA Federal4:34 PM
+https://docs.google.com/spreadsheets/d/1u_yA9PyG9aVHMvlXDjmVIaxcgaKo2nR7NPVV2Kmw0Ck/edit#gid=0
+Adam Herrington4:38 PM
+aherring@ucar.edu
+Adam Herrington4:39 PM
+nusbaume@ucar.edu
+CCPP Framework
 
 ## Agenda
 
