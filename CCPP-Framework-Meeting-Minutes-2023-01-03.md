@@ -1,3 +1,5 @@
+# Happy New Year!
+
 ## Agenda
 
 - [GitHub issues](#GitHub-issues)
