@@ -1,7 +1,7 @@
 # Happy New Year!
 
-Ligia has reached out for extension on [Federal Job](https://www.usajobs.gov/job/696852900), currently close Jan 6.
-[CIRA CCPP Job](https://jobs.colostate.edu/postings/117554):
+Ligia has reached out for extension on [Federal Job](https://www.usajobs.gov/job/696852900), currently closing on Jan 6.
+Link to [CIRA CCPP Job](https://jobs.colostate.edu/postings/117554):
 
 Follow up on framework issue #457
 - Updating the physics before and after current physics timestep.
