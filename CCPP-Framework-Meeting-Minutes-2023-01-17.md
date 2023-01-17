@@ -36,4 +36,6 @@ Attendees:
 
 - Setting a different meeting time, so Jesse Nusbaumer can attend as well?
 
+- NCAR's CESM Atmospheric working group will be held the week of Jan 30.  We will not be able to attend this meeting that Tuesday
+
 ### Notes
