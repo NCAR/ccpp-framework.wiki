@@ -34,4 +34,6 @@ Attendees:
     - input_names: list (list of possible input names to be read from input data file)
   - Also adding a new interface that returns the list of input_names for each suite variable. 
 
+- Setting a different meeting time, so Jesse Nusbaumer can attend as well?
+
 ### Notes
