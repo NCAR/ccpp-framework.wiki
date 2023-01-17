@@ -27,6 +27,11 @@ Attendees:
   - NOAA Federal CCPP Framework job, still open? (https://www.usajobs.gov/job/696852900)
 
 ## Other business
-
+- Updates from Courtney and Steve:
+  - Adding three new metadata fields:
+    - advected: boolean
+    - molar_mass: float
+    - input_names: list (list of possible input names to be read from input data file)
+  - Also adding a new interface that returns the list of input_names for each suite variable. 
 
 ### Notes
