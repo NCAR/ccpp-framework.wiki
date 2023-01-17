@@ -52,3 +52,5 @@ Add new metadata constituents? (Advected, molar-mass, input name list -> maybe r
 Host-model needs to know the constituents
 
 Matt Dawson asked. Molar-mass units?
+
+Ligia brought up a good point about coordinating the framework development.
