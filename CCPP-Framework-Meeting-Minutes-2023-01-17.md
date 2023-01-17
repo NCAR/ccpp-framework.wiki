@@ -8,6 +8,7 @@
 
 ***
 Attendees: 
+Michael Kavulich, Dom Heinzeller, Ligia Bernardet, Cheryl Craig, Adam Harrington, Dustin Swales, Courtney Peverly, Jordan Powers, Lulin Xue, Grant Firl
 
 ## GitHub issues/PRs
 
@@ -39,3 +40,15 @@ Attendees:
 - NCAR's CESM Atmospheric working group will be held the week of Jan 30.  We will not be able to attend this meeting that Tuesday
 
 ### Notes
+Older GitHub Issue opened by Steve
+- Ready to merge into Capgen branch.
+- Mike will look into opening counterpart into CCPP-prebuild.
+
+CIRA job opening closes today.
+Federal job closed on 1/10.
+
+We still have some of Steve’s time…
+Add new metadata constituents? (Advected, molar-mass, input name list -> maybe rename “variable alias something…”)
+Host-model needs to know the constituents
+
+Matt Dawson asked. Molar-mass units?
