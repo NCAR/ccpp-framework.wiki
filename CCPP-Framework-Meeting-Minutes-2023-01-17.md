@@ -54,3 +54,6 @@ Host-model needs to know the constituents
 Matt Dawson asked. Molar-mass units?
 
 Ligia brought up a good point about coordinating the framework development.
+
+No meeting in two weeks (1/31). Will meet next week (1/24).
+
