@@ -63,6 +63,10 @@ Start there, see if UFS breaks. Dustin can help testing in UFS once feature_capg
 
 Courtney, should be down with adding constituents to capgen next week.
 
+Cheryl on standard names.
+Dom, we need to play nice and be open to users needs.
+
+
 Dom. Test in the SCM as well. Dustin will help.
 
 ACTION: Courtney will open issue for updating feature_capgen with Steves work.
