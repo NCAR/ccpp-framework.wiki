@@ -31,7 +31,7 @@ Michael Kavulich,
   - Thank you everyone for your feedback on the new survey! As before there is no time that works for everyone, but the potential times are more promising:
     - Best is the 30-minute slot from 3-3:30 on Mondays; only Steve and Chunxi can not make this time
       - To extend to one hour, we can do 3-4 (Grant and Fanglin will have a conflict for the last 30 minutes) or 2:30-3:30 (Jordan and Dom have a conflict the first 30 minutes)
-    - The next-best option would be for 10:30-11:30 on Wednesday. Lulin and Dom will not be able to make this time, but everyone else is available (I have a conflict at 11 but that conflict will be ending in a couple months, and I can probably skip it most days)
+    - The next-best option would be for 10:30-11:30 on Wednesday. Lulin and Dom will not be able to make this time, but everyone else is available (Jordan and Steve are not available for the first half hour, I have a conflict at 11 but that conflict will be ending in a couple months, and I can probably skip it most days)
     - Other options?
 - Code unification strategy
   - Continued discussion from last time
