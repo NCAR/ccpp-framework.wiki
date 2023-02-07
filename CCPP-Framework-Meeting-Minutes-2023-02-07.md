@@ -40,3 +40,18 @@ Michael Kavulich,
 
 ### Notes
 
+CCPP Framework management meeting
+02-07-2023
+Attendees: Michael Kavulich (N. Idaho), Ligia Bernardet, Cheryl Craig, Grant Firl, Matthew Dawson, Dustin Swales, Courtney Peverly, Jordan Powers
+
+Mike hopes to have bug fix for unit converter this week. 
+
+Courtney on optional metadata fields for “constituents”. Waiting until they have more chemistry in. Currently have workaround, need to revisit issue of using list of variable names or aliases. She will let us know.
+
+Future meeting time. First round of proposed times didn’t work for EMC folks. Second round there is some overlap. Looks like Monday at 3-4 is the winner! Still Bi-weekly.
+
+Anymore thoughts on code unification strategy?
+Courtney states they are marching along. Still harmonizing between the Capgen development and Steve’s branch, in their CAMDEN infrastructure (from Cheryl).
+
+From Ligia, meeting between DTC and CGD people tomorrow.
+More on code management and where code should live.
