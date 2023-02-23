@@ -16,6 +16,7 @@ Michael Kavulich,
    - Fix for capgen in [PR 460](https://github.com/NCAR/ccpp-framework/pull/460)
      - Merged
    - Fix for ccpp_prebuild pending
+ - [ccpp-physics 999: Allow multiple instances of CCPP physics in single executable for ensemble DA](https://github.com/NCAR/ccpp-physics/issues/999)
 
 ### GitHub notes
 
@@ -24,7 +25,7 @@ Michael Kavulich,
 - Items from Jesse
   - Does NOAA use "geopotential_height"?  If it does, do you have any issues with adding a suffix such as "wrt_surface" or "wrt_sea_level"?  Basically the CGD scientists wanted the geopotential height standard name(s) to specify a particular vertical reference level.
 
-  - Does NOAA use "reference_pressure".  If it does, is your "reference pressure" a single scalar value, or does it vary in space (such as via a reference profile with pressure that changes with height)?   
+  - Does NOAA use "reference_pressure".  If it does, is your "reference pressure" a single scalar value, or does it vary in space (such as via a reference profile with pressure that changes with height)? 
 
 ## Updates from last time
 
