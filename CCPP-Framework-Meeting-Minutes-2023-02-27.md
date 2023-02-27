@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Michael Kavulich, Cheryl Craig, Adam Harrington, Matthew Dawson, Dustin Swales, Courtney Peverly, Jesse Nusbaumer, Francis Vitt, Grant Fiel, John Michalakes, Jordan Powers, Alex Reinecke.
 
 ## GitHub issues/PRs
 <!-- https://github.com/NCAR/ccpp-framework/issues, https://github.com/ESCOMP/CCPPStandardNames/issues, https://github.com/NCAR/ccpp-framework/pulls, https://github.com/ESCOMP/CCPPStandardNames/pulls -->
@@ -37,3 +37,14 @@ Michael Kavulich,
 
 ### Notes
 
+#999 Multiple instances of ccpp-physics
+
+John Michalakes and Dom added instances for ccpp physics. John will open a draft PR soon.
+
+
+
+Jesse on standard_names,
+
+“geopotential_height” more specific? Dom, if we omit qualifier, assume wrt to mean sea level by default. Add specifier to wrt to local surface.
+reference_pressure in CAM. Grant, we have standard_atmospheric_pressure, scalar in Pa. Some schemes have their own local value within their schemes. Jesse, Can we make reference_pressure 1000?. Grant. Yes. Pressure in layer. Reference_profile_pressure? Add reference_pressure in atmospheric layer?
+PRs for ESCOMP standard_names repo? Up to the developer, be sensible.
