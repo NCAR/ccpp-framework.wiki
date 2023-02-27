@@ -15,7 +15,8 @@ Michael Kavulich,
  - [458: Unit converter does not handle a variable with units = 1](https://github.com/NCAR/ccpp-framework/issues/458)
    - Fix for capgen in [PR 460](https://github.com/NCAR/ccpp-framework/pull/460)
      - Merged
-   - Fix for ccpp_prebuild pending
+   - Fix for ccpp_prebuild done (https://github.com/mkavulich/ccpp-framework/tree/bugfix/unit_converter_1)
+     - Working on implementing a unit test to cover this case, will open PR by end of day.
  - [ccpp-physics 999: Allow multiple instances of CCPP physics in single executable for ensemble DA](https://github.com/NCAR/ccpp-physics/issues/999)
 
 ### GitHub notes
