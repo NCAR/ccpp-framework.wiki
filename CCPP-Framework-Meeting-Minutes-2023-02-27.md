@@ -11,6 +11,7 @@ Attendees:
 Michael Kavulich, 
 
 ## GitHub issues/PRs
+<!-- https://github.com/NCAR/ccpp-framework/issues, https://github.com/ESCOMP/CCPPStandardNames/issues, https://github.com/NCAR/ccpp-framework/pulls, https://github.com/ESCOMP/CCPPStandardNames/pulls -->
 
  - [458: Unit converter does not handle a variable with units = 1](https://github.com/NCAR/ccpp-framework/issues/458)
    - Fix for capgen in [PR 460](https://github.com/NCAR/ccpp-framework/pull/460)
