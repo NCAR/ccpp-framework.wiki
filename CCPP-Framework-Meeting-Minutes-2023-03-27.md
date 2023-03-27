@@ -8,8 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich,
-
+Michael Kavulich, Dom Heinzeller, Ligia Bernardet, Cheryl Craig, Grant Firl, Matthew Dawson, Dustin Swales, Courtney Peverly
 ## GitHub issues/PRs
 <!-- https://github.com/NCAR/ccpp-framework/issues, https://github.com/ESCOMP/CCPPStandardNames/issues, https://github.com/NCAR/ccpp-framework/pulls, https://github.com/ESCOMP/CCPPStandardNames/pulls -->
 
@@ -33,3 +32,13 @@ Michael Kavulich,
 ## Other business
 
 ### Notes
+
+Issues: Courtney opened new issue to errmsg length.
+
+Standard names repository:
+#29. Related to standard_names for Geopotential height and reference pressure.
+
+Issue for stateless schemes in the CCPP (aka Jon M’s Issue #999)
+Problem: Data on the heap with multiple CCPP instances. These cases occur during initialization for some schemes.
+Dustin is working on it. Stay tuned…
+
