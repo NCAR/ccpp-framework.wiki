@@ -28,7 +28,7 @@ Michael Kavulich,
 
 [Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2023-03-13)
 
- - Further discussion on John Michalakes's proposed changes?
+ - Further discussion on John Michalakes's proposed changes? (https://github.com/NCAR/ccpp-physics/issues/999)
 
 ## Other business
 
