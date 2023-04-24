@@ -19,7 +19,7 @@ Michael Kavulich,
 ### Standard names
  - [**PR 32**: Fix bugs in python table writing and checking scripts](https://github.com/ESCOMP/CCPPStandardNames/pull/32)
    - Still needs one more review from a code manager
-   - Grant: We should revisit admins and policies. Right now, Dom and Steve (in addition to Grant and Cheryl) are admins and 2 of the 4 are required to approve PRs.
+   - Grant: We should revisit admins and policies. Right now, Dom and Steve (in addition to Grant and Cheryl) are admins and merging PRs requires 2 approvals. Approvals must come from those with write permissions (Cheryl, Dom, Jimy, Steve, Grant, Ligia, Jesse, Courtney)
  - [Issue 33: Add check_xml_unique Github Action](https://github.com/ESCOMP/CCPPStandardNames/issues/33)
 
 ## New items for discussion
