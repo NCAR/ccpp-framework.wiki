@@ -10,7 +10,8 @@ Happy May everyone[!](https://www.youtube.com/watch?v=YCu-bYWVVMY)
 
 ***
 Attendees: 
-Michael Kavulich,
+Michael Kavulich, Dustin, Ligia, Jesse, Courtney, Dom, Grant, Cheryl, Jordan, Matthew
+
 ## GitHub issues/PRs
 <!-- https://github.com/NCAR/ccpp-framework/issues, https://github.com/ESCOMP/CCPPStandardNames/issues, https://github.com/NCAR/ccpp-framework/pulls, https://github.com/ESCOMP/CCPPStandardNames/pulls -->
 
