@@ -26,6 +26,9 @@ Michael Kavulich,
 
 ## New items for discussion
 
+ - Grant submitted a proposal for NOAA GSL "Shark Tank": https://docs.google.com/document/d/1igDWWnYhgjT-oJuXKeKoHkm3JONc7R8CEcN37uKka2M/edit#heading=h.yl6xdblia1jf
+ - This is similar to previous proposals from Dom in the past, RE: adding GPU support to the CCPP framework
+
 ## Updates from last time
 
 [Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2023-04-24)
