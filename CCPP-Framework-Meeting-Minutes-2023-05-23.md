@@ -16,7 +16,6 @@ Michael Kavulich,
 ### CCPP Framework
  - [PR 463: Support multiple concurrent instances per MPI task](https://github.com/NCAR/ccpp-framework/pull/463)
    - We need to define the size of the "initialized" array in the prebuild config, This is on Mike's to-do list
-     - Initial version: https://github.com/mkavulich/ccpp-framework/tree/jm-pr-multiple-instances-of-ccpp-physics
  - [PR 467: Need plan for implementing process and time-split physics in capgen](https://github.com/NCAR/ccpp-framework/issues/467)
  - [PR 468: Constituent updates](https://github.com/NCAR/ccpp-framework/pull/468)
 
