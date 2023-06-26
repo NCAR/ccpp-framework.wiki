@@ -21,6 +21,10 @@ Michael Kavulich,
    - Still needs review
    - Needs update to resolve merge conflict
 
+ - Questions from NCAR folks
+   - is it OK if we pursue containers for ccpp-framework testing
+   - in terms of the multi-instance PR... would it make sense to go for thread-safe physics schemes vs stateless physics schemes?
+
 ### Standard names
  - [PR 37: Add new cloud standard name rule, and update cloud_area_fraction](https://github.com/ESCOMP/CCPPStandardNames/pull/37)
    - Needs re-review from Grant, but should be ready to merge after that
