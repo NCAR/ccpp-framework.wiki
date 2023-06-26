@@ -24,7 +24,7 @@ Michael Kavulich,
  - Questions from NCAR folks
    - is it OK if we pursue containers for ccpp-framework testing
      - No procedural limitations since this is a repo in the NCAR organization
-     - Question: why container instead of just using GitHub runner directly?
+     - Question: why container instead of just using self-hosted runner or GitHub runner directly?
        - container needed for getting specific compilers and environment
    - In terms of best practices: would it make sense to go for thread-safe physics schemes vs stateless physics schemes?
 
