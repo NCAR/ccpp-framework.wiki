@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Mike Kavulich, Courtney Peverly, Jordan Powers, Matt Dawson, Ligia Bernardet, Dustin Swales, Jesse Nusbaumer, Cheryl Craig, Michael Waxmonsky, Dom Heinzeller
 
 ## GitHub issues/PRs
 <!-- https://github.com/NCAR/ccpp-framework/issues, https://github.com/ESCOMP/CCPPStandardNames/issues, https://github.com/NCAR/ccpp-framework/pulls, https://github.com/ESCOMP/CCPPStandardNames/pulls -->
@@ -38,6 +38,21 @@ Michael Kavulich,
 
 ## Other business
 
+CCPP Framework Meeting Notes (07/10/2023)
+
+Should we meet over the next two weeks? Mtg in Madison next week, UFS workshop the week after? NO. We will meet in three weeks.
+
+Framework repository 
+No open PRs into ccpp-framework
+#471. New Issue for Courtney wrt more testing. Pylib okay? Travis CI test? (Old…). Formatter for python? Code styles compliancy. https://black.readthedocs.io/en/stable/the_black_code_style/current_style.html One or two CI tests? One for ccpp-prebuild? One for capgen?
+From one big to three small PRs into Capgen branch.
+
+Standard Names repository
+#39. Definitions for gravity. From Mike, probably need to move to two gravitational interstitials, one constant, one varying w/ height.
+#40. Add filename for MICM. Waiting.
+#41 metadata file standard_name checking tool. From Jesse, NCAR wants it and will eventually work on it. Not sure when.
+#42 Github action to check standard names. Mike K. Is on it.
+#43 Typo in standard names. Straightforward. Ready to merge.
 
 ### Notes
 
