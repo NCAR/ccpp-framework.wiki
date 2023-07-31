@@ -40,4 +40,39 @@ Mike Kavulich, Courtney Peverly, Jordan Powers, Matt Dawson, Ligia Bernardet, Du
 ## Other business
 
 ### Notes
+Attendees: Mike Kavulich, Courtney Peverly, Ligia Bernardet, Dustin Swales, Jesse Nusbaumer, Cheryl Craig, Michael Waxmonsky, Cheryl Craig, Fanglin Yang, Grant Firl, Lulin Xue, Jordan Powers
+
+Framework repository:
+No new open PRs
+Capgen testing
+New issue from Jesse.
+
+Standard names repository:
+#39 Issue from Jesse. Gravity and the “coordinates” section. What to do next?
+From Grant, should we support two gravity interstitials? Constant and 2d?
+Spatially-varying gravity?
+
+#40, Issue for MCIM. Moved to draft PR
+
+#41 Filename standard name checking tool. Jesse will do it at some point, probably a few months
+
+#42 Standard name checking tool for character rules. Mike K is on it.
+
+#43 Fix typo in standard name. Merged, more changes to physics coming, from Mike K.
+
+#44 New PR from Jerome Barr. More variables for JCSDA.
+From Cheryl, “should we have section for host-model specific names?”
+From Grant, “Add attribute to variables, for which models use this variable”
+From Matt, “Also possible that host-specific names could be used across models (e.g. dust bin #1 => GOCART aerosol dust bin #1)”
+From Cheryl, “we need to stop kicking the can on addressing this”
+From Ligia, “Emphasize that this pertains to host-model specific naming conventions”
+We will discuss this at the CCPP visioning workshop.
+
+On CCPP Visioning Workshop.
+Agenda coming out this week.
+
+From Ligia. Recent discussion, high-level, on collaboration between NOAA/NCAR with respect to coupling. There was a broader wrap-up meeting last Friday afternoon. Not much feedback/take-aways wrt CCPP. Need to keep nurturing this relationship. 
+
+Testing in framework. No more python
+For Dustin, find out the minimum Python version for the framework.
 
