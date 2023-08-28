@@ -28,7 +28,7 @@ Mike Kavulich,
  - [PR 44: Adding atmospheric composition variables for JCSDA needs](https://github.com/ESCOMP/CCPPStandardNames/pull/44)
    - Related to [Issue 46: What to do about model-specific variable names?](https://github.com/ESCOMP/CCPPStandardNames/issues/46)
  - [PR 47: (https://github.com/ESCOMP/CCPPStandardNames/pull/47)
-   - I added a few comments, could use another review
+   - Mike K added a few comments, could use another review
  - [Issue 48: Allow for a "subsection" element in the dictionary](https://github.com/ESCOMP/CCPPStandardNames/issues/48)
    - Who will implement? This is holding up PR 44.
 
