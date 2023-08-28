@@ -43,3 +43,17 @@ We were still discussing the possibility of an abstract base class at the end of
 ## Other business
 
 ### Notes
+Attendees: Mike Kavulich, Dustin Swales, Matt Dawson, Courtney Peverly, Grant Firl, Jesse Nusbaumer, Cheryl Craig, Ligia Bernardet, Dom Heinzeller,
+
+CCPP Framework: No new PRs
+
+Standard names:
+Merged PR #39
+
+#44 (JCSDA needs) Subsections for model specific standard names (e.g. bin sizes for dust)
+Still can’t put the same standard name in two sub folders!
+Move forward w/ PR.
+#47
+New PR from Jesse to check standard_names.
+
+Possibility of adding an abstract base class for aerosol/chemistry. Matt’s on leave, so we will touch base next time.
