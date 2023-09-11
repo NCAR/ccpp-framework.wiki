@@ -7,8 +7,7 @@
   - [notes](#notes)
 
 ***
-Attendees: 
-Mike Kavulich, 
+Attendees: Mike Kavulich, Dustin Swales, Matt Dawson, Courtney Peverly, Grant Firl, Jesse Nusbaumer, Cheryl Craig, Ligia Bernardet, Dom Heinzeller,
 
 ## GitHub issues/PRs
 <!-- https://github.com/NCAR/ccpp-framework/issues, https://github.com/ESCOMP/CCPPStandardNames/issues, https://github.com/NCAR/ccpp-framework/pulls, https://github.com/ESCOMP/CCPPStandardNames/pulls -->
@@ -43,7 +42,7 @@ We were still discussing the possibility of an abstract base class at the end of
 ## Other business
 
 ### Notes
-Attendees: Mike Kavulich, Dustin Swales, Matt Dawson, Courtney Peverly, Grant Firl, Jesse Nusbaumer, Cheryl Craig, Ligia Bernardet, Dom Heinzeller,
+
 
 CCPP Framework: No new PRs
 
