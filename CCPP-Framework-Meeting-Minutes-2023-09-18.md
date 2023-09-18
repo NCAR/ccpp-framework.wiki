@@ -21,10 +21,12 @@ Mike Kavulich,
  - capgen PRs
    - [PR 493: Capgen cleanup](https://github.com/NCAR/ccpp-framework/pull/493)
      - Has some comments that need addressing
+     - Dom brought up f-string conversions, this seems like a good issue to open.
+     - What is our minimum supported Python version?
    - [PR 494: Testing updates](https://github.com/NCAR/ccpp-framework/pull/494)
      - Needs to be merged after 493
    - [PR 495: Constituents](https://github.com/NCAR/ccpp-framework/pull/495)
-     - Needs reviews
+     - Does this need to wait for other PRs or is it independent?
    - [PR 499: Merge main into feature/capgen (merge after #493)](https://github.com/NCAR/ccpp-framework/pull/499)
      - Waiting for PR 493
  - No new Issues
