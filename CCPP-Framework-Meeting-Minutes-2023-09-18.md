@@ -12,7 +12,7 @@ Attendees:
 Mike Kavulich, 
 
 ## Presentation
- - Francis Vitt will give a guest presentation on his work on a new interface for aerosols
+ - Francis Vitt will give a brief guest presentation on his work on a new interface for aerosols
 
 ## GitHub issues/PRs
 <!-- https://github.com/NCAR/ccpp-framework/issues, https://github.com/ESCOMP/CCPPStandardNames/issues, https://github.com/NCAR/ccpp-framework/pulls, https://github.com/ESCOMP/CCPPStandardNames/pulls -->
