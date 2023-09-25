@@ -1,0 +1,52 @@
+## Agenda
+
+- [GitHub issues/PRs](#GitHub-issuesPRs)
+- [New items](#New-items-for-discussion)
+- [Updates](#Updates-from-last-time)
+- [Other business](#other-business)
+  - [notes](#notes)
+
+***
+Attendees: 
+Mike Kavulich, 
+
+## GitHub issues/PRs
+<!-- https://github.com/NCAR/ccpp-framework/issues, https://github.com/ESCOMP/CCPPStandardNames/issues, https://github.com/NCAR/ccpp-framework/pulls, https://github.com/ESCOMP/CCPPStandardNames/pulls -->
+
+### CCPP Framework
+ - capgen PRs
+   - [PR 493: Capgen cleanup](https://github.com/NCAR/ccpp-framework/pull/493)
+     - Has some conflicts/comments that need addressing
+   - [PR 494: Testing updates](https://github.com/NCAR/ccpp-framework/pull/494)
+     - Looks ready to merge, but needs to wait for #493?
+   - [PR 495: Constituents](https://github.com/NCAR/ccpp-framework/pull/495)
+     - Does this need to wait for other PRs or is it independent?
+ - [Issue 500: Integrate prebuild tests into capgen CI](https://github.com/NCAR/ccpp-framework/issues/500)
+
+### Standard names
+ - [Issue 42: Want Github Action to ensure standard names are following character rules](https://github.com/ESCOMP/CCPPStandardNames/issues/42)
+   - Have started work on this, hopefully PR soon
+ - [PR 43: Fix typo in standard names](https://github.com/ESCOMP/CCPPStandardNames/pull/43)
+   - Merged, Mike K will work on getting correction into ccpp-physics and elsewhere
+ - [PR 44: Adding atmospheric composition variables for JCSDA needs](https://github.com/ESCOMP/CCPPStandardNames/pull/44)
+   - Merged! 🎉 
+ - [PR 47: Add CCPP metadata file standard name checking script](https://github.com/ESCOMP/CCPPStandardNames/pull/47)
+   - Some unresolved discussion
+ - [Issue 49: Standardize and create rules for the names of chemical species in CCPPStandardNames](https://github.com/ESCOMP/CCPPStandardNames/issues/49)
+   - Please review if you missed last week's meeting, it has implications on future Standard Names
+
+## New items for discussion
+
+## Updates from last time
+
+[Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2023-09-11)
+
+### Recording/transcript from last week
+In case you missed it: 
+ - [Recording](https://drive.google.com/file/d/1hnX6-iyTzqp1qQJnCqaS2OD1H-siwfFP/view?usp=drive_web)
+ - [Transcript](https://docs.google.com/document/d/1hfqmr9Mc8CocJY1zMlSGGzg7hbwpxPXey7XzF9yU2Ms/edit)
+
+Brief summary: Francis has created an abstract class for chemistry variables in CAM, in a way that CARMA and MAM can both connect to CAM. Currently, there are MAM dependencies in CAM, and vice versa; this work is eliminating those dependencies in both ways. Currently implemented in the Radiation/Optics and Cloud Aerosol parts of the code, will eventually be throughout CAM, and should eventually be host-agnostic. When it is finished, hopefully it (or something like it) can be adopted by CCPP framework.
+
+
+## Other business
