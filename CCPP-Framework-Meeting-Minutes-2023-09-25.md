@@ -46,7 +46,7 @@ In case you missed it:
  - [Recording](https://drive.google.com/file/d/1hnX6-iyTzqp1qQJnCqaS2OD1H-siwfFP/view?usp=drive_web)
  - [Transcript](https://docs.google.com/document/d/1hfqmr9Mc8CocJY1zMlSGGzg7hbwpxPXey7XzF9yU2Ms/edit)
 
-Brief summary: Francis has created an abstract class for chemistry variables in CAM, in a way that CARMA and MAM can both connect to CAM. Currently, there are MAM dependencies in CAM, and vice versa; this work is eliminating those dependencies in both ways. Currently implemented in the Radiation/Optics and Cloud Aerosol parts of the code, will eventually be throughout CAM, and should eventually be host-agnostic. When it is finished, hopefully it (or something like it) can be adopted by CCPP framework.
+Brief summary: Francis has created an abstract class for chemistry variables in CAM, in a way that CARMA and MAM can both connect to CAM. Currently, there are MAM dependencies in CAM, and vice versa; this work is eliminating those dependencies in both ways. Currently implemented in the Radiation/Optics and Cloud Aerosol parts of the code, will eventually be throughout CAM, and should eventually be host-agnostic. When it is finished, hopefully it (or something like it) can be adopted by CCPP framework, perhaps in the same way that the capgen constituent properties are implemented.
 
 
 ## Other business
