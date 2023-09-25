@@ -9,7 +9,7 @@
 
 ***
 Attendees: 
-Mike Kavulich, 
+Mike Kavulich, Special Guest Francis Vitt, Cheryl Craig, Courtney Peverley, Grant Firl, Jesse Nusbaumer, Jordan Powers, Ligia Bernardet, Matthew Dawson
 
 ## Presentation
  - Francis Vitt will give a brief guest presentation on his work on a new interface for aerosols
