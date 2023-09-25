@@ -51,3 +51,18 @@ Brief summary: Francis has created an abstract class for chemistry variables in 
 Mike K is working on a one-page summary of the problem and potential solutions, will send out to this group for comments when done.
 
 ## Other business
+Attendees: Mike Kavulich, Dustin Swales, Matt Dawson, Jesse Nusbaumer, Cheryl Craig, Dom Heinzeller, Jordan Powers, Courtney Peverly, Lulin Xue
+
+Issues and Pull Requests.
+CCPP Framework:
+#493 Capgen cleanup. Courtney will update this soon.
+#494 Ready to go, just waiting on #493.
+$495 Constituents.
+#500 Issue on adding ccpp_prebuild test to Capgen dev branch.
+
+Standard_names: #42 and #43. No updates. Mike will work on it this week.
+#44 Merged. Look to Issue #49 on standard_names going forward
+#47 Standard_name testing script. Waiting for approval from others, but ready to merge.
+
+New items for discussion.
+Implementing CCPP logging module. Who’s going to do it….
