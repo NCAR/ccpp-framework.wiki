@@ -31,8 +31,8 @@ Mike Kavulich,
    - Merged, Mike K will work on getting correction into ccpp-physics and elsewhere
  - [PR 47: Add CCPP metadata file standard name checking script](https://github.com/ESCOMP/CCPPStandardNames/pull/47)
    - Some unresolved discussion
- - [Issue 49: Standardize and create rules for the names of chemical species in CCPPStandardNames](https://github.com/ESCOMP/CCPPStandardNames/issues/49)
-   - Please review if you missed last week's meeting, it has implications on future Standard Names
+ - [Issue 50: Add suffix to indicate a 3D field has an additional point above the model top](https://github.com/ESCOMP/CCPPStandardNames/issues/50)
+   - Related: [PR 51 (draft): Add including_point_above_model_top suffix](https://github.com/ESCOMP/CCPPStandardNames/pull/51)
 
 ## New items for discussion
 
@@ -43,6 +43,5 @@ Mike Kavulich,
 ### Abstract classes summary document
 Thanks for everyone who provided comments/suggestions so far
  - [Working towards a model-agnostic interface for chemistry, aerosol, and atmospheric models](https://docs.google.com/document/d/1mxBJWlQSdfvGzKgICPOYz-_jZeEiaCYj3pONwlGdS9s/edit#heading=h.qwcbcggihrtn)
-
 
 ## Other business
