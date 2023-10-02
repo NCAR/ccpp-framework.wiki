@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Mike Kavulich, 
+Mike Kavulich, Dustin Swales, Matt Dawson, Jesse Nusbaumer, Cheryl Craig, Dom Heinzeller, Jordan Powers, Courtney Peverly, Lulin Xue
 
 ## GitHub issues/PRs
 <!-- https://github.com/NCAR/ccpp-framework/issues, https://github.com/ESCOMP/CCPPStandardNames/issues, https://github.com/NCAR/ccpp-framework/pulls, https://github.com/ESCOMP/CCPPStandardNames/pulls -->
@@ -45,3 +45,19 @@ Thanks for everyone who provided comments/suggestions so far
  - [Working towards a model-agnostic interface for chemistry, aerosol, and atmospheric models](https://docs.google.com/document/d/1mxBJWlQSdfvGzKgICPOYz-_jZeEiaCYj3pONwlGdS9s/edit#heading=h.qwcbcggihrtn)
 
 ## Other business
+
+## Meeting notes
+Issues and Pull Requests.
+Framework:
+#493(PR) Capgen cleanup. Ready for merge after final changes.
+#494(PR) Testing update. Ready for merge.
+#495(PR) Constituents. Dustin will review.
+#500(Issue) prebuild tests.
+
+Standard_names:
+#41(Issue) Mike will work on this
+#43(PR)
+#50 Extra layers. Add extra suffix? From Dom, UKMET office is using ccpp standard names to connect JEDI to their UM.
+
+Other items: Mike has created a document for abstract class. What to do with it once it’s flushed out? Circulate with GIANT community?
+Is there an official GIANT list? No.
