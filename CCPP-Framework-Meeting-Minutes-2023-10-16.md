@@ -29,7 +29,7 @@ Mike Kavulich,
 
 ### Standard names
  - [Issue 42: Want Github Action to ensure standard names are following character rules](https://github.com/ESCOMP/CCPPStandardNames/issues/42)
-   - Have started work on this, hopefully PR soon
+   - Hopefully PR this afternoon!
  - [PR 47: Add CCPP metadata file standard name checking script](https://github.com/ESCOMP/CCPPStandardNames/pull/47)
    - Some unresolved discussion
  - [Issue 50: Add suffix to indicate a 3D field has an additional point above the model top](https://github.com/ESCOMP/CCPPStandardNames/issues/50)
