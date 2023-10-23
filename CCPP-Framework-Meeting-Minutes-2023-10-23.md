@@ -39,6 +39,9 @@ Mike Kavulich,
 
 ### Abstract classes summary document
  - GitHub discussion: https://github.com/NCAR/ccpp-framework/discussions/507
+   - GIANT paper: https://journals.ametsoc.org/view/journals/bams/aop/BAMS-D-23-0013.1/BAMS-D-23-0013.1.xml
+   - [International Aerosol Modeling Algorithms Conference](https://iama.aqrc.ucdavis.edu/)
+
 
 ## Other business
 
