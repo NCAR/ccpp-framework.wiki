@@ -16,6 +16,7 @@ Mike Kavulich,
 ### CCPP Framework
  - [PR 495: Constituents](https://github.com/NCAR/ccpp-framework/pull/495)
    - A few comments from Steve and Dom still
+ - [PR 504: Capgen Transforms](https://github.com/NCAR/ccpp-framework/pull/504)
  - [Issue 511: Implement CI for ccpp_track_variables.py](https://github.com/NCAR/ccpp-framework/issues/511)
    - Assigned myself, hope to have a PR this week
  - [PR 512: Add debug switch to capgen (perform variable allocation checks etc) - OPEN FOR DISCUSSION](https://github.com/NCAR/ccpp-framework/pull/512)
