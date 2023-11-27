@@ -12,6 +12,8 @@ Mike Kavulich,
 
 ## Main discussion topic: NCO compliance issues
 
+Issue: https://github.com/ufs-community/ccpp-physics/issues/134
+
 AQM operational implementation of CCPP was rejected due to runtime failures when the gfortran `-check all` compilation flag is used. This is required for compiling in DEBUG mode as specified on page 19 of the [latest NCO standards document](https://www.nco.ncep.noaa.gov/idsb/implementation_standards/ImplementationStandards.v11.0.0.pdf). Grant provided an example of this failure based on his tests:
 
 ```
