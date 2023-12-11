@@ -21,7 +21,7 @@ Mike Kavulich,
  - [PR 512: Add debug switch to capgen (perform variable allocation checks etc)](https://github.com/NCAR/ccpp-framework/pull/512)
    - Ready to merge?
  - [Issue 514: Clean up old CI testing framework (in main), then merge to feature/capgen](https://github.com/NCAR/ccpp-framework/issues/514)
- - [Issue 516: capgen: check handling of type attribute for ddts]
+ - [Issue 516: capgen: check handling of type attribute for ddts](https://github.com/NCAR/ccpp-framework/issues/516)
    - Related to comments in 512
 
 ### Standard names
