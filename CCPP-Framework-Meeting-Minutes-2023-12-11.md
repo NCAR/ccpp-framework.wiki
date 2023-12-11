@@ -29,7 +29,7 @@ Mike Kavulich,
    - Related: [PR 51 (draft): Add including_point_above_model_top suffix](https://github.com/ESCOMP/CCPPStandardNames/pull/51)
    - Still waiting on more discussion?
  - [Issue 54: Need to apply text-to-link conversion rules in Markdown generation](https://github.com/ESCOMP/CCPPStandardNames/issues/54)
-   - Associated PR: [PR 55: Add function to apply conversion rules to generated markdown links](Add function to apply conversion rules to generated markdown links)
+   - Associated PR: [PR 55: Add function to apply conversion rules to generated markdown links](https://github.com/ESCOMP/CCPPStandardNames/pull/55)
      - Mike K. approved with a comment. Needs another approval before merge.
  - [PR 56: Add new standard names from NCAR idealized physics schemes](https://github.com/ESCOMP/CCPPStandardNames/pull/56)
 
