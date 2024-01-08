@@ -46,6 +46,7 @@ Mike Kavulich, Grant Firl, Courtney Peverley, Ligia Bernardet, Jesse Nusbaumer, 
  - Timelines for PR reviews
    - Email reminders from Repo manager?
  - [Discussion 518: Setting error codes other than 1?](https://github.com/NCAR/ccpp-framework/discussions/518)
+   - Jesse N: can also use standard IOSTAT codes (don't re-use codes that are already Fortran standard)
 
 ## Updates from last time
 
