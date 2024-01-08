@@ -4,7 +4,8 @@
 - [New items](#New-items-for-discussion)
 - [Updates](#Updates-from-last-time)
 - [Other business](#other-business)
-  - [notes](#notes)
+  - [notes] Michael W. and Courtney to be added as CODEOWNERS to ccpp-framework
+  - 
 
 ***
 Attendees: 
@@ -33,11 +34,15 @@ Mike Kavulich, Grant Firl, Courtney Peverley, Ligia Bernardet, Jesse Nusbaumer, 
      - Needs another approval before merge.
  - [PR 56: Add new standard names from NCAR idealized physics schemes](https://github.com/ESCOMP/CCPPStandardNames/pull/56)
    - Needs more discussion
+   - 
  - [Issue 57: Feedback on the meaning of: sea_ice_area_fraction_of_sea_area_fraction](https://github.com/ESCOMP/CCPPStandardNames/issues/57)
 
 ## New items for discussion
 
  - Does the init-phase of the CCPP assume that model grid information is (or is not) available at that time?
+   - This is not explicitly assumed, although SCM and FV3 physics_init phases are called after the grid is available.
+   - It would be good to make this explicit in the docs for host models.
+   - Can we introduce a new CCPP phase that can be used before the grid is known? (asked by Jesse N. - will start an issue)
  - Timelines for PR reviews
    - Email reminders from Repo manager?
  - [Discussion 518: Setting error codes other than 1?](https://github.com/NCAR/ccpp-framework/discussions/518)
