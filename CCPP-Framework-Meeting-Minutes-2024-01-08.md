@@ -19,10 +19,13 @@ Mike Kavulich, Grant Firl, Courtney Peverley, Ligia Bernardet, Jesse Nusbaumer, 
    - Ready to merge?
  - [PR 517: CCPP-physics Issue #127 Fix](https://github.com/NCAR/ccpp-framework/pull/517)
    - Apologies for slow merge, did not realize this wasn't done before Christmas break
+   - will merge after meeting
  - [PR 519: ](https://github.com/NCAR/ccpp-framework/pull/519)
-   - Needs one more review
+   - Needs one more review - Grant TODO
    - Associated issue; [Issue 520: ccpp_prebuild.py: add capability to use chunks of contiguous arrays in the run phase](https://github.com/NCAR/ccpp-framework/issues/520)
  - [Issue 521: Add check to disallow usage of horizontal_dimension in the run phase](https://github.com/NCAR/ccpp-framework/issues/521)
+   - Necessary for capgen and prebuild?
+   - Courtney to discuss with Dustin and Dom
 
 ### Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))
  - [Issue 54: Need to apply text-to-link conversion rules in Markdown generation](https://github.com/ESCOMP/CCPPStandardNames/issues/54)
