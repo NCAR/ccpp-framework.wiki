@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Mike Kavulich,
+Mike Kavulich, Grant Firl, Courtney Peverley, Ligia Bernardet, Jesse Nusbaumer, Lulin Xue, Michael Waxmonsky, Jordan Powers, Matt Dawson
 
 ## GitHub issues/PRs
 
