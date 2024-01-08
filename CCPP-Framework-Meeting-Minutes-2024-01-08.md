@@ -36,6 +36,7 @@ Mike Kavulich,
 ## New items for discussion
 
  - Does the init-phase of the CCPP assume that model grid information is (or is not) available at that time?
+ - Timelines for PR reviews
 
 ## Updates from last time
 
