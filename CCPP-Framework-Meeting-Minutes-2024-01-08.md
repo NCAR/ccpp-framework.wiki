@@ -48,6 +48,7 @@ Mike Kavulich, Grant Firl, Courtney Peverley, Ligia Bernardet, Jesse Nusbaumer, 
    - Jesse N: can also use standard IOSTAT codes (don't re-use codes that are already Fortran standard)
    - Cheryl C: errmsg can also be used to differentiate when there are repeats (i.e. this error was from an ALLOCATE statement, READ, etc.)
    - Example for Intel: https://www.cis.uoguelph.ca/~wgardner/intel_docs/compilers/compiler_f/main_for/bldaps_for/common/bldaps_rterrs.htm
+   - https://www.intel.com/content/www/us/en/docs/fortran-compiler/developer-guide-reference/2023-0/list-of-runtime-error-messages.html
 
 ## Updates from last time
 
@@ -55,5 +56,6 @@ Mike Kavulich, Grant Firl, Courtney Peverley, Ligia Bernardet, Jesse Nusbaumer, 
 
 ## Other business
 
+ - flashes / 5 min unit issue
 
 ## Meeting notes
