@@ -19,7 +19,6 @@ Mike Kavulich,
    - Ready to merge?
  - [PR 517: CCPP-physics Issue #127 Fix](https://github.com/NCAR/ccpp-framework/pull/517)
    - Apologies for slow merge, did not realize this wasn't done before Christmas break
- - [Discussion 518: Setting error codes other than 1?](https://github.com/NCAR/ccpp-framework/discussions/518)
  - [PR 519: ](https://github.com/NCAR/ccpp-framework/pull/519)
    - Needs one more review
    - Associated issue; [Issue 520: ccpp_prebuild.py: add capability to use chunks of contiguous arrays in the run phase](https://github.com/NCAR/ccpp-framework/issues/520)
@@ -37,6 +36,8 @@ Mike Kavulich,
 
  - Does the init-phase of the CCPP assume that model grid information is (or is not) available at that time?
  - Timelines for PR reviews
+   - Email reminders from Repo manager?
+ - [Discussion 518: Setting error codes other than 1?](https://github.com/NCAR/ccpp-framework/discussions/518)
 
 ## Updates from last time
 
