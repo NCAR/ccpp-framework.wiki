@@ -47,6 +47,8 @@ Mike Kavulich, Grant Firl, Courtney Peverley, Ligia Bernardet, Jesse Nusbaumer, 
    - Email reminders from Repo manager?
  - [Discussion 518: Setting error codes other than 1?](https://github.com/NCAR/ccpp-framework/discussions/518)
    - Jesse N: can also use standard IOSTAT codes (don't re-use codes that are already Fortran standard)
+   - Cheryl C: errmsg can also be used to differentiate when there are repeats (i.e. this error was from an ALLOCATE statement, READ, etc.)
+   - Example for Intel: https://www.cis.uoguelph.ca/~wgardner/intel_docs/compilers/compiler_f/main_for/bldaps_for/common/bldaps_rterrs.htm
 
 ## Updates from last time
 
