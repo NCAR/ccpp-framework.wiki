@@ -4,7 +4,7 @@
 - [New items](#New-items-for-discussion)
 - [Updates](#Updates-from-last-time)
 - [Other business](#other-business)
-  - [notes] Michael W. and Courtney to be added as CODEOWNERS to ccpp-framework
+- [notes](#meeting-notes)
 
 ***
 Attendees: 
