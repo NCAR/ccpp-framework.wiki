@@ -45,3 +45,23 @@ Mike Kavulich,
 ## Other business
 
 ## Meeting notes
+
+Attendees: Mike Kavulich, Dustin Swales,  Cheryl Craig, Dom Heinzeller,   Ligia Bernardet, Michael Waxmonsky, Courtney Peverly, Grant Firl, Matt Dawson
+
+Framework PRs/Issues/Discussion:
+#519 Support for chunked arrays. Ready to merge? Status in the UFS? All RTs are not passing.
+#521 Disallow horizontal_dimension in run phase.
+#523 MPI_F08 What is best solution?
+
+Allocate to zero PR? We’ve discussed this, but it would be good for the Capgen/CESM folk take a look. 
+Ligia and Grant, RRFS code freeze is imminent. This needs to get in sooner than later.
+This alloc(0) change is a stopgap fix, not a permanent solution.
+Dom will setup a meeting for us to discuss this later this week.
+
+Standard Names PRs/Issues/Discussion:
+#56 Mike will finish up reviewing this week.
+#57 Change to standard name for clarity
+
+New items for discussion: Failing CI tests? Courtney, could be related to py3.7 vs. py3.8.
+New metadata header property. Dynamic determination for number of tracers.
+
