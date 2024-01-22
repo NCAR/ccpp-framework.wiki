@@ -14,6 +14,7 @@ Mike Kavulich,
 
 ## New items for discussion
  - Failing CI tests
+ - Proposal for adding new metadata header property for getting constituent number at runtime [Courtney]
 
 ## Updates from last time
 
