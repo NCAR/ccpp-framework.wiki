@@ -19,6 +19,7 @@ Mike Kavulich,
  - [Issue 521: Add check to disallow usage of horizontal_dimension in the run phase](https://github.com/NCAR/ccpp-framework/issues/521)
    - Needed further discussion within capgen group, updates?
  - [PR 523: Add support to use mpi_f08 MPI module](https://github.com/NCAR/ccpp-framework/pull/523)
+ - Need PR for https://github.com/climbfuji/ccpp-framework/tree/feature/dummy_allocate_inactive
 
 ### Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))
  - [PR 56: Add new standard names from NCAR idealized physics schemes](https://github.com/ESCOMP/CCPPStandardNames/pull/56)
