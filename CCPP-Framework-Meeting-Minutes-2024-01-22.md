@@ -12,10 +12,25 @@ Mike Kavulich,
 
 ## GitHub issues/PRs
 
+### CCPP Framework ([issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions))
+ - [PR 519: ccpp_prebuild.py: add support for chunked arrays](https://github.com/NCAR/ccpp-framework/pull/519)
+   - Ready to merge after Courtney reviews?
+   - Associated issue; [Issue 520: ccpp_prebuild.py: add capability to use chunks of contiguous arrays in the run phase](https://github.com/NCAR/ccpp-framework/issues/520)
+ - [Issue 521: Add check to disallow usage of horizontal_dimension in the run phase](https://github.com/NCAR/ccpp-framework/issues/521)
+   - Needed further discussion within capgen group, updates?
+ - [PR 523: Add support to use mpi_f08 MPI module](https://github.com/NCAR/ccpp-framework/pull/523)
+
+### Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))
+ - [PR 56: Add new standard names from NCAR idealized physics schemes](https://github.com/ESCOMP/CCPPStandardNames/pull/56)
+   - Needs approval from Mike, Grant
+ - [Issue 57: Feedback on the meaning of: sea_ice_area_fraction_of_sea_area_fraction](https://github.com/ESCOMP/CCPPStandardNames/issues/57)
+   - Some proposal for standard name change
+
 ## New items for discussion
  - Failing CI tests
  - Proposal for adding new metadata header property for getting constituent number at runtime [Courtney]
  - Long-term plan for prebuild testing in capgen (including SCM testing)? [Michael W]
+ - Timelines for PR reviews
 
 ## Updates from last time
 
