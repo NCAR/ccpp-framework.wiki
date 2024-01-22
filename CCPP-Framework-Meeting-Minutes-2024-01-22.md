@@ -28,9 +28,13 @@ Mike Kavulich,
 
 ## New items for discussion
  - Failing CI tests
+   - Appears to be a capgen test that is failing on the main branch: https://github.com/NCAR/ccpp-framework/actions/runs/7494120637/job/20401325581
  - Proposal for adding new metadata header property for getting constituent number at runtime [Courtney]
  - Long-term plan for prebuild testing in capgen (including SCM testing)? [Michael W]
  - Timelines for PR reviews
+   - 1 week from initial review, code manager will send out reminder
+   - Ways to track review requests centrally?
+     - SRW uses a GitHub project: https://github.com/orgs/ufs-community/projects/38/views/1
 
 ## Updates from last time
 
