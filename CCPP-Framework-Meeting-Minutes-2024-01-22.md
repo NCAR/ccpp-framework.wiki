@@ -15,6 +15,7 @@ Mike Kavulich,
 ## New items for discussion
  - Failing CI tests
  - Proposal for adding new metadata header property for getting constituent number at runtime [Courtney]
+ - Long-term plan for prebuild testing in capgen (including SCM testing)? [Michael W]
 
 ## Updates from last time
 
