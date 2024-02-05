@@ -18,6 +18,7 @@ Attendees: Dustin Swales, Ligia Bernardet, Lulin Xue, Courtney Peverley, Michael
     - Reintroduce optional attribute for CCPP physics schemes
     - Schemes test for presence of argument if variable is declared optional in metadata
     - Scheme metadata must have optional if (any) host model uses active other than default (`.true.`)
+    - #529: Draft PR for use of optional attribute in capgen
 - #527: Add tests for optional attribute
 - #528: Fortran 2008 MPI interface for CCPP framework and CCPP (UFS) physics
     - Incompatibility of MPI communicator type (integer for old MPI, `MPI_Comm` for MPI F08)
