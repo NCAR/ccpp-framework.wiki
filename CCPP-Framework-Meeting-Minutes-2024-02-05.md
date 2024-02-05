@@ -21,8 +21,10 @@ Attendees: Dustin Swales, Ligia Bernardet, Lulin Xue, Courtney Peverley, Michael
 - #527: Add tests for optional attribute
 - #528: Fortran 2008 MPI interface for CCPP framework and CCPP (UFS) physics
     - Incompatibility of MPI communicator type (integer for old MPI, `MPI_Comm` for MPI F08)
-
-- #525 (merged):
+    - Currently talking with CCPP users to check if we need to support both (can do via framework, rather ugly)
+    - If only MPI F08, then #523; if both, then #530
+- #519 - ready to merge (requires CCPP physics PR as well)
+- #525 (merged)
 
 ### Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))
 
