@@ -41,6 +41,7 @@ Attendees: Dustin Swales, Ligia Bernardet, Lulin Xue, Courtney Peverley, Michael
 - SCM testing with capgen?
     - caps generation ok for SCM + GFS v16, build system all hooked up, but code doesn't build (module name differences, problematic for modules with derived data types)
     - More features in capgen will need changes in CCPP physics - for example, Fortran parser cannot parse deferred array shapes (e.g. `arr(-lsoil:+lsoil)`)
+    - Max W's regex changes should help with that (in units checker in feature/capgen branch)
 
 ## Updates from last time
 
