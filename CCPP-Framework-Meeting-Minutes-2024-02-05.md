@@ -23,8 +23,8 @@ Attendees: Dustin Swales, Ligia Bernardet, Lulin Xue, Courtney Peverley, Michael
     - Incompatibility of MPI communicator type (integer for old MPI, `MPI_Comm` for MPI F08)
     - Currently talking with CCPP users to check if we need to support both (can do via framework, rather ugly)
     - If only MPI F08, then #523; if both, then #530
-- #519 - ready to merge (requires CCPP physics PR as well)
-- #525 (merged)
+- #519: Ready to merge (requires CCPP physics PR as well)
+- #525 (merged): Add new test for active attribute with array transformation (variable actions)
 
 ### Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))
 
