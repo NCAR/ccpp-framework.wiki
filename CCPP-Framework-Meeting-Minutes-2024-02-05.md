@@ -29,6 +29,9 @@ Attendees: Dustin Swales, Ligia Bernardet, Lulin Xue, Courtney Peverley, Michael
 
 ### Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))
 
+- #57: Steve Sandbach (UKMO) sent a suggestion, need to check if ok with UFS
+- #49: Resolved for now? Create separate sections for different chemical models and describe the names for these models there
+
 ## New items for discussion
 
 ## Updates from last time
