@@ -11,7 +11,7 @@ Attendees: Dustin Swales, Ligia Bernardet, Lulin Xue, Courtney Peverley, Michael
 
 ## GitHub issues/PRs
 
-### CCPP Framework ([issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), 
+### CCPP Framework ([issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions))
 
 - #526: Add optional attribute to capgen/prebuild
     - Two proposed solutions, one for capgen and prebuild; this issue is for capgen
