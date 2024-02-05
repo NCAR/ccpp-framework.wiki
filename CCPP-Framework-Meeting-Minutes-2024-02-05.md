@@ -46,10 +46,7 @@ Attendees: Dustin Swales, Ligia Bernardet, Lulin Xue, Courtney Peverley, Michael
 
 ## Updates from last time
 
+- Dom working on converting blocked data structures to contiguous arrays for the UFS
+    - So far converted about half of the DDTs used in the physics
+
 ## Other business
-
-## Meeting notes
-
-Attendees: 
-
-Framework PRs/Issues/Discussion:
