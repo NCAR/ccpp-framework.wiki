@@ -35,6 +35,13 @@ Attendees: Dustin Swales, Ligia Bernardet, Lulin Xue, Courtney Peverley, Michael
 
 ## New items for discussion
 
+- https://github.com/NCAR/ccpp-physics/issues/1047 - CCPP Framework will no longer support unit "flashes 5 min-1"
+    - Hold off merging feature/capgen into main?
+    - Easiest way is to extend the long name and change the units? Will come in via a PR before unification (not anytime soon)
+- SCM testing with capgen?
+    - caps generation ok for SCM + GFS v16, build system all hooked up, but code doesn't build (module name differences, problematic for modules with derived data types)
+    - More features in capgen will need changes in CCPP physics - for example, Fortran parser cannot parse deferred array shapes (e.g. `arr(-lsoil:+lsoil)`)
+
 ## Updates from last time
 
 ## Other business
