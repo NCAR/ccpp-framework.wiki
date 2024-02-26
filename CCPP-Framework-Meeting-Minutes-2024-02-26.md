@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Mike Kavulich, 
+Mike Kavulich, Grant Firl, Jesse Nusbaumer, Lulin Xue, Ligia Bernardet, Michael Waxmonsky, Dustin Swales, Dom Heinzeller, Cheryl Craig, Courtney Peverley
 
 ## First item: need a note-taker
 
