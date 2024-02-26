@@ -19,6 +19,10 @@ Mike Kavulich,
 ### CCPP Framework ([issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions))
  - [PR 523: Add support to use mpi_f08 MPI module](https://github.com/NCAR/ccpp-framework/pull/523)
    - Looks like consensus is to make mpi_f08 required for CCPP
+ - [Issue 527: Create tests for Optional attribute](https://github.com/NCAR/ccpp-framework/issues/527)
+   - Is this capgen only?
+ - [PR 533: Clean up/fix ccpp_prebuild CI tests](https://github.com/NCAR/ccpp-framework/pull/533)
+   - Merged, should see no more failing CI tests in framework repo
  - Need PR for https://github.com/climbfuji/ccpp-framework/tree/feature/dummy_allocate_inactive
    - Part of the conditionally-allocated array PRs for -check all NCO requirement (https://github.com/NOAA-EMC/fv3atm/pull/767)
 
