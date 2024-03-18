@@ -57,7 +57,7 @@ Separate out percentages and fractions from units = 1, modify rules so that frac
 
 In rules, separate out into columns: primary units, and secondary acceptable units (these would be units for which we have automatic conversions)
 
-In table: default 
+In table: default in one column, alternate unit(s) in another
 
 Michael Waxmonsky
 3:01 PM
