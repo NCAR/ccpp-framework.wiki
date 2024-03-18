@@ -16,7 +16,7 @@ Mike Kavulich,
  - [PR 523: Add support to use mpi_f08 MPI module](https://github.com/NCAR/ccpp-framework/pull/523)
    - Not ready to merge, still needs regression testing
  - [Issue 543: Remove run phase requirement from capgen](https://github.com/NCAR/ccpp-framework/issues/543)
-   - PR now open: [[Add support for scheme w/o run phase](https://github.com/NCAR/ccpp-framework/pull/548#top)](https://github.com/NCAR/ccpp-framework/pull/548)
+   - PR now open: [Add support for scheme w/o run phase(https://github.com/NCAR/ccpp-framework/pull/548)
  - [Issue 545: Follow up on formatting discussions](https://github.com/NCAR/ccpp-framework/issues/545)
  - [PR 546: Merge feature/capgen into main as of 2024-03-08](https://github.com/NCAR/ccpp-framework/pull/546)
    - Merged!
@@ -30,10 +30,11 @@ Mike Kavulich,
  - [Issue 57: Feedback on the meaning of: sea_ice_area_fraction_of_sea_area_fraction](https://github.com/ESCOMP/CCPPStandardNames/issues/57)
    - Waiting to hear back from original author
  - [Issue 58: Variable name changing policy and procedures](https://github.com/ESCOMP/CCPPStandardNames/issues/58)
-   - Seems that we need to be more careful about checking history when proposing a name change
-   - Is there a way to automate this?
+   - Who should we reach out to for adding code ownders?
  - [Issue 59: New standard names for land surface variables](https://github.com/ESCOMP/CCPPStandardNames/issues/59)
    - Draft PR: [New sub-section and standard names for land surface variables](https://github.com/ESCOMP/CCPPStandardNames/pull/60)
+   - Any suggestions on reviewers?
+ - [Issue 61: Clarification regarding _at_interface suffix](https://github.com/ESCOMP/CCPPStandardNames/issues/61)
 
 ## New items for discussion
 
