@@ -16,11 +16,13 @@ Mike Kavulich,
  - [PR 523: Add support to use mpi_f08 MPI module](https://github.com/NCAR/ccpp-framework/pull/523)
    - Not ready to merge, still needs regression testing
  - [Issue 543: Remove run phase requirement from capgen](https://github.com/NCAR/ccpp-framework/issues/543)
+   - PR now open: [[Add support for scheme w/o run phase](https://github.com/NCAR/ccpp-framework/pull/548#top)](https://github.com/NCAR/ccpp-framework/pull/548)
  - [Issue 545: Follow up on formatting discussions](https://github.com/NCAR/ccpp-framework/issues/545)
  - [PR 546: Merge feature/capgen into main as of 2024-03-08](https://github.com/NCAR/ccpp-framework/pull/546)
    - Merged!
    - Next up: [Issue 540: ccpp_prebuild: (re-)introduce optional attribute](https://github.com/NCAR/ccpp-framework/issues/540)
  - [Issue 547: Post capgen unification: pylint code](https://github.com/NCAR/ccpp-framework/issues/547)
+ - [PR 549: Constituent updates](https://github.com/NCAR/ccpp-framework/pull/549)
 
 ### Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))
  - [Issue 26: Units for relative humidity](https://github.com/ESCOMP/CCPPStandardNames/issues/26)
