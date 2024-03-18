@@ -45,4 +45,50 @@ Mike Kavulich,
 
 ## Other business
 
+
 ## Meeting notes
+
+
+ - What happens when UFS-dev (ufs-community) makes a change to ccpp-physics, but other models (NCAR/main) don't like it?
+ - Ligia: we don't have to take in directly the changes from ufs-dev if other models disagree, but then there are
+
+
+Separate out percentages and fractions from units = 1, modify rules so that fraction does not fall under 1
+
+In rules, separate out into columns: primary units, and secondary acceptable units (these would be units for which we have automatic conversions)
+
+In table: default 
+
+Michael Waxmonsky
+3:01 PM
+I get upset over frost on my car window.
+You
+3:03 PM
+https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2024-03-11
+Dustin Swales - NOAA Federal
+3:37 PM
+cloud fraction is often a percent!
+Dustin Swales - NOAA Federal
+3:40 PM
+SHouldn't there be three
+1- non-dim 
+2- fraction
+3-percent (aka fraction*100.)
+Dustin Swales - NOAA Federal
+3:49 PM
+Not these: https://en.wikipedia.org/wiki/List_of_unusual_units_of_measurement
+Grant Firl - NOAA Affiliate
+3:50 PM
+It's crazy how many weird units involves horses!
+Dustin Swales - NOAA Federal
+3:51 PM
+I think we should support converting to dog years
+Grant Firl - NOAA Affiliate
+3:54 PM
+flashes / dog year. I like it.
+Ligia Bernardet - NOAA Federal
+3:57 PM
+Sorry, need to go. Adios.
+
+
+CF conventions: not what I thought they were!
