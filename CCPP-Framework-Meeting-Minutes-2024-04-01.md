@@ -1,6 +1,7 @@
 ## Agenda
 
 - [GitHub issues/PRs](#GitHub-issuesPRs)
+- [Code management topics](#code-management-topics
 - [New items](#New-items-for-discussion)
 - [Updates](#Updates-from-last-time)
 - [Other business](#other-business)
@@ -10,13 +11,52 @@
 Attendees: 
 Mike Kavulich, 
 
+## Code management topics
+
+Two PRs were merged (by me) without being fully tested
+  - https://github.com/NCAR/ccpp-framework/pull/548
+  - https://github.com/NCAR/ccpp-framework/pull/551
+
+We need a written procedure for when PRs should be merged
+  - [Current Wiki instructions](https://github.com/NCAR/ccpp-framework/wiki/Development-Workflow) are horribly out-of-date, should be updated
+  - Ideally, there should be some sort of real indication on a framework PR for when it is actually ready to be merged.
+    - Label?
+    - Manual comments?
+    - Can it be automated somehow?
+
+- [Courtney] (related to https://github.com/NCAR/ccpp-framework/issues/553) - how do we approach tagging in CCPP-framework? Some thoughts from meeting with Dustin/Dom/Steve/Courtney:
+   - NCAR proposal was to tag all PR commits - too often?
+   - only tag when we need them? with strict naming conventions so we can "filter" them out easily from tag list
+   - only main branch tagged? develop branch uses hashes?
+   - do tags need to (sometimes?) specify the host it's for?
+   - when does review happen? develop? and then also main? just main - or would that review be too long?
+
 ## GitHub issues/PRs
 
 ### CCPP Framework ([issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions))
-
+ - [PR 523: Add support to use mpi_f08 MPI module](https://github.com/NCAR/ccpp-framework/pull/523)
+   - Merged, MPI now required for code using latest framework
+ - [Issue 543: Remove run phase requirement from capgen](https://github.com/NCAR/ccpp-framework/issues/543)
+   - PR now open: [Add support for scheme w/o run phase](https://github.com/NCAR/ccpp-framework/pull/548)
+   
+ - [Issue 545: Follow up on formatting discussions](https://github.com/NCAR/ccpp-framework/issues/545)
+ - [PR 546: Merge feature/capgen into main as of 2024-03-08](https://github.com/NCAR/ccpp-framework/pull/546)
+   - Merged!
+   - Next up: [Issue 540: ccpp_prebuild: (re-)introduce optional attribute](https://github.com/NCAR/ccpp-framework/issues/540)
+ - [Issue 547: Post capgen unification: pylint code](https://github.com/NCAR/ccpp-framework/issues/547)
+ - [PR 549: Constituent updates](https://github.com/NCAR/ccpp-framework/pull/549)
 
 ### Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))
-
+ - [Issue 26: Units for relative humidity](https://github.com/ESCOMP/CCPPStandardNames/issues/26)
+   - Will open PR discussed last week soon
+ - [Issue 57: Feedback on the meaning of: sea_ice_area_fraction_of_sea_area_fraction](https://github.com/ESCOMP/CCPPStandardNames/issues/57)
+   - Waiting to hear back from original author
+ - [Issue 58: Variable name changing policy and procedures](https://github.com/ESCOMP/CCPPStandardNames/issues/58)
+   - Who should we reach out to for adding code ownders?
+ - [Issue 59: New standard names for land surface variables](https://github.com/ESCOMP/CCPPStandardNames/issues/59)
+   - Draft PR: [New sub-section and standard names for land surface variables](https://github.com/ESCOMP/CCPPStandardNames/pull/60)
+   - Any suggestions on reviewers?
+ - [Issue 61: Clarification regarding _at_interface suffix](https://github.com/ESCOMP/CCPPStandardNames/issues/61)
 
 ## New items for discussion
 
