@@ -1,7 +1,7 @@
 ## Agenda
 
 - [GitHub issues/PRs](#GitHub-issuesPRs)
-- [Code management topics](#code-management-topics
+- [Code management topics](#code-management-topics)
 - [New items](#New-items-for-discussion)
 - [Updates](#Updates-from-last-time)
 - [Other business](#other-business)
@@ -23,6 +23,7 @@ We need a written procedure for when PRs should be merged
     - Label?
     - Manual comments?
     - Can it be automated somehow?
+  - Or, as suggested by Courtney (https://github.com/NCAR/ccpp-framework/issues/553), a develop branch where things go after framework tests pass and PR is approved, and then a main branch subject to a different development process
 
 - [Courtney] (related to https://github.com/NCAR/ccpp-framework/issues/553) - how do we approach tagging in CCPP-framework? Some thoughts from meeting with Dustin/Dom/Steve/Courtney:
    - NCAR proposal was to tag all PR commits - too often?
@@ -38,12 +39,10 @@ We need a written procedure for when PRs should be merged
    - Merged, MPI now required for code using latest framework
  - [Issue 543: Remove run phase requirement from capgen](https://github.com/NCAR/ccpp-framework/issues/543)
    - PR now open: [Add support for scheme w/o run phase](https://github.com/NCAR/ccpp-framework/pull/548)
-   
- - [Issue 545: Follow up on formatting discussions](https://github.com/NCAR/ccpp-framework/issues/545)
- - [PR 546: Merge feature/capgen into main as of 2024-03-08](https://github.com/NCAR/ccpp-framework/pull/546)
-   - Merged!
-   - Next up: [Issue 540: ccpp_prebuild: (re-)introduce optional attribute](https://github.com/NCAR/ccpp-framework/issues/540)
+   - Merged
+ - [Issue 540: ccpp_prebuild: (re-)introduce optional attribute](https://github.com/NCAR/ccpp-framework/issues/540)
  - [Issue 547: Post capgen unification: pylint code](https://github.com/NCAR/ccpp-framework/issues/547)
+   - Still a good idea
  - [PR 549: Constituent updates](https://github.com/NCAR/ccpp-framework/pull/549)
 
 ### Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))
