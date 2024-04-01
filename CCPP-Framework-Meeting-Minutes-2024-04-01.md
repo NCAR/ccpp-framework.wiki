@@ -13,9 +13,11 @@ Mike Kavulich,
 
 ## Code management topics
 
-Two PRs were merged (by me) without being fully tested
+Two PRs were merged (by me) without being fully tested in the UFS weather model
   - https://github.com/NCAR/ccpp-framework/pull/548
   - https://github.com/NCAR/ccpp-framework/pull/551
+
+This caused some consternation.
 
 We need a written procedure for when PRs should be merged
   - [Current Wiki instructions](https://github.com/NCAR/ccpp-framework/wiki/Development-Workflow) are horribly out-of-date, should be updated
@@ -44,18 +46,25 @@ We need a written procedure for when PRs should be merged
  - [Issue 547: Post capgen unification: pylint code](https://github.com/NCAR/ccpp-framework/issues/547)
    - Still a good idea
  - [PR 549: Constituent updates](https://github.com/NCAR/ccpp-framework/pull/549)
+   - Needs reviews
+ - [Issue 553: Constituent updates](https://github.com/NCAR/ccpp-framework/issues/553)
+   - Discussed above
 
 ### Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))
  - [Issue 26: Units for relative humidity](https://github.com/ESCOMP/CCPPStandardNames/issues/26)
    - Will open PR discussed last week soon
  - [Issue 57: Feedback on the meaning of: sea_ice_area_fraction_of_sea_area_fraction](https://github.com/ESCOMP/CCPPStandardNames/issues/57)
-   - Waiting to hear back from original author
+   - Needs some more attention; this has some complicated subtleties
+   - How do we balance ideal standard names with their real-world use?
  - [Issue 58: Variable name changing policy and procedures](https://github.com/ESCOMP/CCPPStandardNames/issues/58)
-   - Who should we reach out to for adding code ownders?
+   - Who should we reach out to for adding code owners?
  - [Issue 59: New standard names for land surface variables](https://github.com/ESCOMP/CCPPStandardNames/issues/59)
    - Draft PR: [New sub-section and standard names for land surface variables](https://github.com/ESCOMP/CCPPStandardNames/pull/60)
-   - Any suggestions on reviewers?
  - [Issue 61: Clarification regarding _at_interface suffix](https://github.com/ESCOMP/CCPPStandardNames/issues/61)
+ - [PR 62: Update Standard Name Rules table for dimensionless units, change variables improperly using "1" to "frac"](https://github.com/ESCOMP/CCPPStandardNames/pull/62)
+   - Should we mandate change from "frac" to "fraction"
+ - [Issue 63: Dealing with unusual units](https://github.com/ESCOMP/CCPPStandardNames/issues/63)
+ - [Issue 64: Need to replace the use of "volumetric" with "volume_fraction" when referring to soil quantities](https://github.com/ESCOMP/CCPPStandardNames/issues/64)
 
 ## New items for discussion
 
@@ -64,11 +73,5 @@ We need a written procedure for when PRs should be merged
 [Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2024-03-18)
 
 ## Other business
-- [Courtney] (related to https://github.com/NCAR/ccpp-framework/issues/553) - how do we approach tagging in CCPP-framework? Some thoughts from meeting with Dustin/Dom/Steve/Courtney:
-   - NCAR proposal was to tag all PR commits - too often?
-   - only tag when we need them? with strict naming conventions so we can "filter" them out easily from tag list
-   - only main branch tagged? develop branch uses hashes?
-   - do tags need to (sometimes?) specify the host it's for?
-   - when does review happen? develop? and then also main? just main - or would that review be too long?
 
 ## Meeting notes
