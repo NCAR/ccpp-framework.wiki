@@ -13,6 +13,8 @@ Mike Kavulich,
 
 ## Code management topics
 
+### Clarifying PR merge rules
+
 Two PRs were merged (by me) without being fully tested in the UFS weather model
   - https://github.com/NCAR/ccpp-framework/pull/548
   - https://github.com/NCAR/ccpp-framework/pull/551
@@ -27,6 +29,7 @@ We need a written procedure for when PRs should be merged
     - Can it be automated somehow?
   - Or, as suggested by Courtney (https://github.com/NCAR/ccpp-framework/issues/553), a develop branch where things go after framework tests pass and PR is approved, and then a main branch subject to a different development process
 
+### Tagging in CCPP framework development workflow
 - [Courtney] (related to https://github.com/NCAR/ccpp-framework/issues/553) - how do we approach tagging in CCPP-framework? Some thoughts from meeting with Dustin/Dom/Steve/Courtney:
    - NCAR proposal was to tag all PR commits - too often?
    - only tag when we need them? with strict naming conventions so we can "filter" them out easily from tag list
