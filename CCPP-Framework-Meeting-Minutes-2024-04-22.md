@@ -39,9 +39,6 @@ Mike Kavulich,
  - [PR 67: Use of plural for _in_atmosphere_layer](https://github.com/ESCOMP/CCPPStandardNames/issues/67)
  - [PR 68: Need a versioning system](https://github.com/ESCOMP/CCPPStandardNames/issues/68)
 
-
-Need a versioning system
-
 ## New items for discussion
 
 ## Updates from last time
