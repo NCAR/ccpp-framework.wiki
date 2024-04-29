@@ -42,3 +42,31 @@ Mike Kavulich,
 ## Other business
 
 ## Meeting notes
+
+**CCPP Framework**
+- Michael K added to development cycle [issue](https://github.com/NCAR/ccpp-framework/issues/553)
+- Michael W [discussion](https://github.com/NCAR/ccpp-framework/discussions/560) on using external library for fortran parsing
+  - People to chime in asynchronously
+  - Michael W - would prefer to make sure it _could_ work before asking people to install things for us
+- New issues
+  - [#557](https://github.com/NCAR/ccpp-framework/issues/557) - python 3.12 bug with string representation of OrderedDict
+    - Courtney to change the tests to return keys/values to compare to instead of string representation of OrderedDict
+  - [#559](https://github.com/NCAR/ccpp-framework/issues/559) - runtime-only variables not being promoted/allocated correctly
+    - Courtney has fix and will issue a PR when more fully tested
+  - [#561](https://github.com/NCAR/ccpp-framework/issues/561) - multi-instance in framework
+    - unclear how this connects to the navy's recent scheme solution (Dom to look into)
+
+**Standard Names**
+- Issue [#63](https://github.com/ESCOMP/CCPPStandardNames/issues/63) - dealing with unusual units
+  - Jesse - natural log of air pressure at interfaces/midpoints (not a vertical coordinate)
+  - Michael K to proceed with original proposition ("other")
+- Issue [#67](https://github.com/ESCOMP/CCPPStandardNames/issues/67) - use plural for _in_atmosphere_layer
+  - Michael K recommended sticking with CF conventions and using _in_atmosphere_layer (no plural)
+    - Jesse is convinced
+    - Cheryl - does this mean we should revisit at_interfaces?
+      - Jesse - “at_interfaces” parallels “at_top_interfaces”, which is necessary to distinguish from “at_top_interface”
+
+**Discussion**
+- Cheryl would like to revisit [Issue 553: Rethink CCPP framework development cycle and branch structure](https://github.com/NCAR/ccpp-framework/issues/553) in a coming meeting (when we have broader representation)
+  - Michael K to bring up in DTC meeting
+  - SIMA SEs to discuss Michael K's proposal internally as well
