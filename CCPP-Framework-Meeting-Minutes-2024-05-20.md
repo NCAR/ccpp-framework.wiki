@@ -53,22 +53,4 @@ Mike Kavulich,
 
 ## Meeting notes
 
-**CCPP Framework**
-- Highest priority PR = #552
-  - Dustin to review; possibly Michael K
-  - Scheduled in queue for this week
-- Dustin to review constituents PR
-- Metadata checker script
-  - Has been used, but not approved yet
-  - Dom to review; Steve to re-review
-- Promoted variable dimensions handling
-  - Courtney to add some more testing/error handling while we review other PRs
-
-**Standard Names**
-- Add water variables #69
-  - Michael K to finish review soon
-  - CGD SE to review if time
-  - Dom updated branch protection rules so in the future code owners will be added as reviewers
-
-**Discussion**
 
