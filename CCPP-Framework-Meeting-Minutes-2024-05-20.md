@@ -35,15 +35,6 @@ Mike Kavulich,
    - Some questions about hail and graupel, and "total" water
 
 ## New items for discussion
-- CCPP Framework development cycle
-  - [Discussion on Issue 553](https://github.com/NCAR/ccpp-framework/issues/553)
-    - Proposal 1: development branch in addition to main
-      - Preferred option from CGD group
-      - Tagging needed? On main or on develop?
-      - Who will initiate PRs from develop to main, and when?
-    - Proposal 2: Forking for individual apps
-      - Less desired option from CGD group
-
 
 ## Updates from last time
 
@@ -52,5 +43,19 @@ Mike Kavulich,
 ## Other business
 
 ## Meeting notes
+**CCPP Framework**
+- Testing on #552 - hasn’t been bumped up to top of the queue
+- Test #549, #558 and #562 together?
+  - Seems OK to people
+  - Courtney to merge other two into constituents PR and link to the other PRs
+  - To get into queue: we tell them we’re ready and then they’re in charge
+  - Dustin will tell them we’re ready
+- Issue #565 - updates in Dom’s PR
 
+**Standard Names**
+- PR #69
+  - Need rules to explain what “total water” means
+
+**Discussion**
+- Michael K to update wiki with new development cycle info - will try to get that in before we cut the development branch
 
