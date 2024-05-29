@@ -10,6 +10,8 @@
 Attendees: 
 Mike Kavulich, 
 
+JESSE WILL BE TAKING NOTES
+
 ## Meeting time
   Clear winner: Thursday 9:30-10:30 AM, Mountain Time
 
