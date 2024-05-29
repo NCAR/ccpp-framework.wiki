@@ -10,7 +10,7 @@
 Attendees: 
 Mike Kavulich, 
 
-JESSE WILL BE TAKING NOTES
+*JESSE WILL BE TAKING NOTES*
 
 ## GitHub issues/PRs
 
