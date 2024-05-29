@@ -12,9 +12,6 @@ Mike Kavulich,
 
 JESSE WILL BE TAKING NOTES
 
-## Meeting time
-  Clear winner: Thursday 9:30-10:30 AM, Mountain Time
-
 ## GitHub issues/PRs
 
 ### CCPP Framework ([issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions))
