@@ -19,8 +19,8 @@ Mike Kavulich,
 
 
 ## New items for discussion
-- In dictionary, "turbulent_kinetic_energy" has units of "J" - should this be "J kg-1"?
-- Unit conversion from "m2 s-2" to "J kg-1" ok?
+- (NCAR SEs) In dictionary, "turbulent_kinetic_energy" has units of "J" - should this be "J kg-1"?
+- (NCAR SEs) Unit conversion from "m2 s-2" to "J kg-1" ok?
  
 
 ## Updates from last time
