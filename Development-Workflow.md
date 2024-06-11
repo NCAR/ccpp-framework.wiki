@@ -1,3 +1,7 @@
+# THIS PAGE IS UNDER CONSTRUCTION
+
+We are in the process of updating and modernizing these instructions. Please bear with us as we work through these updates.
+
 # Table of Contents
 1. [Open an Issue](#Open-an-Issue)
 1. [Develop new feature or bug fix](#Develop-new-feature-or-bug-fix)
@@ -16,12 +20,25 @@ To open an issue, [follow these steps](https://github.com/NCAR/ccpp-framework/wi
 
 Coding should take place in a branch, or ideally, in a fork
 
-## Test Test Test
+## Test! Test! Test!
+A number of tests are **required** to pass prior to a PR being merged, and it is highly recommended that you run as many of these tests as possible *prior* to opening your PR.
 
-tests/ is for ccpp_prebuild.py
-test/ is for ccpp_capgen.py
+### Continuous Integration (CI) tests
+CI tests (found in `ccpp-framework/.github/workflows/`) are set to run automatically once a PR is opened. These are mainly unit tests for exercising various parts of the framework system, but there are also "smoke tests" for certain components, such as the `ccpp_track_variables.py` script. More testing may be rolled into continuous integration in the future as well.
 
-**THIS SECTION IS OUT OF DATE, PLEASE IGNORE - UPDATE TO FOLLOW**
+Tests specific to "prebuild" (`ccpp_prebuild.py`) are contained in the top-level `test_prebuild/` directory. Other tests, including those specific to "capgen" (`ccpp_capgen.py`), are contained in the top-level `test/` directory.  
+
+### Regression tests
+Because the CCPP framework does not generate data on its own except to create software caps, regression testing is done in the context of a host model utilizing the framework. When opening a PR to the develop branch, you should ensure regression testing is passing (or at least, has expected differences with no errors) in one or more host models with your latest code.
+
+#### SCM
+The CCPP Single-Column Model (SCM) has a regression test documented here:
+
+#### UFS Weather Model
+The UFS Weather Model has a regression test documented here:
+
+#### CESM
+The Community Earth System Model has a regression test documented here:
 
 ### NEMSfv3gfs regression testing on Cheyenne (work in progress)
 Prerequisites:
