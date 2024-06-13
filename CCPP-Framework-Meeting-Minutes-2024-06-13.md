@@ -16,13 +16,13 @@ JESSE is taking notes.
 
 ### CCPP Framework ([issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions))
 
-[Constituent updates PR#549](https://github.com/NCAR/ccpp-framework/pull/549)
- - Updates? Has it been assigned to the merge queue?
-   - How does one check on the status of a PR in the merge queue anyway?
+ - [Constituent updates PR#549](https://github.com/NCAR/ccpp-framework/pull/549)
+   - Updates? Has it been assigned to the merge queue?
+     - How does one check on the status of a PR in the merge queue anyway?
 
-[Remove requirement that suite definition file names begin with "suite_" PR#569](https://github.com/NCAR/ccpp-framework/pull/569)
- - PRs are open for SCM and UFS weather model/FV3, but discussion about the specifics of CCPP suite naming continues
-   - If anyone would like to be involved in the discussion, we are meeting with UFS code developers who have some concerns about new naming guidelines at 11am Mountain Time, I can send you an invite.
+ - [Remove requirement that suite definition file names begin with "suite_" PR#569](https://github.com/NCAR/ccpp-framework/pull/569)
+   - PRs are open for SCM and UFS weather model/FV3, but discussion about the specifics of CCPP suite naming continues
+     - If anyone would like to be involved in the discussion, we are meeting with UFS code developers who have some concerns about new naming guidelines at 11am Mountain Time, I can send you an invite.
 
 
 ### Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))
