@@ -32,10 +32,10 @@ Tests specific to "prebuild" (`ccpp_prebuild.py`) are contained in the top-level
 Because the CCPP framework does not generate data on its own except to create software caps, regression testing is done in the context of a host model utilizing the framework. When opening a PR to the develop branch, you should ensure regression testing is passing (or at least, has expected differences with no errors) in one or more host models with your latest code.
 
 #### SCM
-The CCPP Single-Column Model (SCM) has a regression test documented here:
+The CCPP Single-Column Model (SCM) has a regression test that is run automatically on all PRs that are opened to the [SCM repository](https://github.com/NCAR/ccpp-scm). To run the tests manually, you can reference the [GitHub CI file for running the tests](https://github.com/NCAR/ccpp-scm/blob/main/.github/workflows/ci_run_scm_rts.yml)
 
 #### UFS Weather Model
-The UFS Weather Model has a regression test documented here:
+The UFS Weather Model has a regression test documented here: https://github.com/ufs-community/ufs-weather-model/wiki/Running-regression-test-using-rt.sh
 
 #### CESM
 The Community Earth System Model has a regression test documented here:
@@ -95,7 +95,8 @@ where `$ACCOUNT` corresponds to the configuration option _account_ in the regres
 
 ## Submit Pull Request
 
-To submit a pull request, use GitHub's "New pull request" button and set the proper `compare` (your development) and `base` (the branch on this repository to which to merge your development).
+To submit a pull request, use GitHub's "New pull request" button and set the proper `compare` (your development) and `base` (the branch on this repository to which to merge your development). All development should be committed to the `develop` branch outside of special cases (like release branches).
+
 - Enter a short description in the title bar
 - In the description text box, enter a longer description with information about the change.
 - Using proper syntax, enter the issues which are resolved by this pull request (e.g., fixes #42). If there is no issue, create one to describe the problem this PR is solving.
@@ -105,6 +106,12 @@ To submit a pull request, use GitHub's "New pull request" button and set the pro
 
 If you are assigned as a reviewer of a pull request, please review the code as soon as possible. If you feel that you do not have the time or expertise to review the PR, you may remove your name from the list of reviewers **unless you are the last reviewer from your organization**. One person from each participating organization must review each PR.
 
-## Code Merged to Main
+## Code Merged to Develop
+After a PR has received the required approvals, and there are no additional requested changes or failing tests, a code manager should merge the PR to the develop branch. This merge should be performed via the "[Squash-and-Merge](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/about-merge-methods-on-github#squashing-your-merge-commits)" method. This method keeps the commit history concise, with only one commit per pull request, allowing for an easy-to-navigate code history.
 
-## Post-merge Testing
+## Post-merge
+After a PR is merged, the changes have been incorporated into the develop branch. However, most host models will not point to the top of `develop` directly, but rather to tags or hashes from the `main` branch. This `main` branch is updated occasionally (on a weekly-to-monthly basis) when a stable hash is available that can pass required tests (regression tests and any others as specified by each host's code management policies). These changes should be made via a pull request from the `develop` branch to `main`. However, when merging a PR for these main-branch updates, the traditional merge strategy should be used, to preserve the history of each pull request as a separate commit in the main branch.
+
+### `main` vs `develop` branch
+
+The `develop` branch represents the "latest and greatest" CCPP Framework developments. While the top of develop should have passed all [framework-specific tests](#Continuous-Integration-CI-tests), it has not necessarily been tested with all host models. Because it is a heavy lift to run all regression tests for the hosts, especially the UFS Weather Model, the `main` branch will only occasionally (on a weekly-to-monthly basis)
