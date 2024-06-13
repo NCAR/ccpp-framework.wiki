@@ -18,7 +18,7 @@ To open an issue, [follow these steps](https://github.com/NCAR/ccpp-framework/wi
 
 ## Develop new feature or bug fix
 
-Coding should take place in a branch, or ideally, in a fork
+Coding should take place in a branch in your GitHub fork. If you have not yet created a fork of ccpp-framework, you can create one at https://github.com/NCAR/ccpp-framework/fork by selecting your username from the "Owner" dropdown menu.
 
 ## Test! Test! Test!
 A number of tests are **required** to pass prior to a PR being merged, and it is highly recommended that you run as many of these tests as possible *prior* to opening your PR.
@@ -26,7 +26,7 @@ A number of tests are **required** to pass prior to a PR being merged, and it is
 ### Continuous Integration (CI) tests
 CI tests (found in `ccpp-framework/.github/workflows/`) are set to run automatically once a PR is opened. These are mainly unit tests for exercising various parts of the framework system, but there are also "smoke tests" for certain components, such as the `ccpp_track_variables.py` script. More testing may be rolled into continuous integration in the future as well.
 
-Tests specific to "prebuild" (`ccpp_prebuild.py`) are contained in the top-level `test_prebuild/` directory. Other tests, including those specific to "capgen" (`ccpp_capgen.py`), are contained in the top-level `test/` directory.  
+Tests specific to "prebuild" (`ccpp_prebuild.py`) are contained in the top-level `test_prebuild/` directory. Other tests, including those specific to "capgen" (`ccpp_capgen.py`), are contained in the top-level `test/` directory. To run these tests, navigate to the appropriate directory and run the test scripts; in `test_prebuild/` this script is `./run_all_tests.sh`, in `test/` these scripts are `run_fortran_tests.sh` and `pylint_test.sh`. You will need to have all of the framework prerequisites installed (Python 3.8 or higher, a compatible C and Fortran compiler, with MPI enabled) as well as `cmake`, `make`, and the python package `pytest`.
 
 ### Regression tests
 Because the CCPP framework does not generate data on its own except to create software caps, regression testing is done in the context of a host model utilizing the framework. When opening a PR to the develop branch, you should ensure regression testing is passing (or at least, has expected differences with no errors) in one or more host models with your latest code.
