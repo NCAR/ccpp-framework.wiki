@@ -49,6 +49,6 @@ Mike K is in the process of updating the "[Development Workflow](https://github.
 ## Other business
 
  - Issue backlog cleaning
-   - I haven't had time to prepare anything, will try to find time to review old issues before next meeting.
+   - Mike K hasn't had time to prepare anything, will try to find time to review old issues before next meeting.
 
 ## Meeting notes
