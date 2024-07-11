@@ -35,6 +35,8 @@ Mike Kavulich,
 
 ## New items for discussion
  - (NCAR SEs) Remind us what the rules are for reading in data from files within a physics scheme?
+ - (NCAR SEs) everyone ok with "development" as the name for the new branch?
+   - reminder that we landed on "YYYY-MM-DD-rel" and "YYYY-MM-DD-dev" for tag naming convention
 
 ## Updates from last time
 
