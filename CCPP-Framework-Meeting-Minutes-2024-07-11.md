@@ -43,6 +43,6 @@ Mike Kavulich,
 [Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2024-06-27)
 
 ## Other business
- - Mike K is in the process of updating the "[Development Workflow](https://github.com/NCAR/ccpp-framework/wiki/Development-Workflow)" wiki page. It's not done yet, but you're welcome to spy on my progress and raise objections to anything you see there.
+ - Draft for  "Development Workflow" wiki page here: https://docs.google.com/document/d/1iMh_iKsUrB_mOMF6lGkFggG85JV62NFkTjKJboqWvV8/edit Please offer comments/suggestions!
 
 ## Meeting notes
