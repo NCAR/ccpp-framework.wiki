@@ -35,8 +35,8 @@ Mike Kavulich,
 
 ## New items for discussion
  - (NCAR SEs) Remind us what the rules are for reading in data from files within a physics scheme?
- - (NCAR SEs) everyone ok with "development" as the name for the new branch?
-   - reminder that we landed on "YYYY-MM-DD-rel" and "YYYY-MM-DD-dev" for tag naming convention
+ - (NCAR SEs) "develop" will be name of development branch
+   - reminder that we landed on "YYYY-MM-DD" and "YYYY-MM-DD-dev" for tag naming convention
 
 ## Updates from last time
 
@@ -46,3 +46,28 @@ Mike Kavulich,
  - Draft for  "Development Workflow" wiki page here: https://docs.google.com/document/d/1iMh_iKsUrB_mOMF6lGkFggG85JV62NFkTjKJboqWvV8/edit Please offer comments/suggestions!
 
 ## Meeting notes
+**CCPP Framework**
+- #569: “suite_” requirement
+  - Waiting on code managers to make up their minds about this
+  - Will plan to target new develop branch
+- #570 & #571 - equivalent units
+  - Needs a prebuild change
+  - Will re-target to development branch
+- Courtney working on register phase
+- #573 - above the top of model constituent values
+  - Some things need multiple layers above the model top
+    - CGD SEs to consider this in the design
+  - Semi-low priority from CGD’s side
+- #574 - will target “errmsg, errcode”
+
+**Standard Names**
+- nothing new
+
+**Discussion**
+- Rules for reading in data files within a physics scheme?
+  - Can read in data during scheme (including netcdf files) - except for run phase
+- “develop” will be the name of the new branch
+  - Michael K has rough draft for development workflow; ready for comments and suggestions
+  - CGD will make a dev tag off of develop
+  - Dom added branch protections for develop
+
