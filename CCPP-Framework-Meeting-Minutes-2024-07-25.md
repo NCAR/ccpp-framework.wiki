@@ -18,7 +18,6 @@ Mike Kavulich,
 ### Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))
 
 ## New items for discussion
- - Default branch for CCPP-Framework? Would be nice to default to "develop" when you open a PR, but would result in "develop" being the default for everything (landing page on github, checkouts, etc)
 
 ## Updates from last time
 
