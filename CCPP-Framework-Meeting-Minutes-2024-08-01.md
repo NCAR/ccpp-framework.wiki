@@ -36,4 +36,20 @@ Mike Kavulich,
  - Make "develop" the repository default branch? Or keep it as "main"?
 
 ## Meeting notes
+**CCPP Framework**
+- Equivalent units draft (#571)
+  - Dustin hasn’t gotten back to it
+- Diagnostic object
+  - Meeting attendees to take a look on their own time if desired; will discuss at next meeting
+
+**Discussion**
+- Development workflow draft
+  - People to take a look when they have a chance!
+- ‘develop’ as default branch in CCPP-framework repo?
+  - Michael K - develop as default would ensure that people are developing on the correct branch 
+  - Cheryl: would suggest targeting most naive user and therefore “main”
+    - Unclear if we have any “non-expert” users…
+    - Consensus on keeping “main” the default!
+- Cheryl - discuss diagnostic object at next meeting (in 2 weeks)
+
 
