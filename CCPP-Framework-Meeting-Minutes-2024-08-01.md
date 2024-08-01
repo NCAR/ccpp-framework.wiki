@@ -28,6 +28,8 @@ Mike Kavulich,
 
 [Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2024-07-18)
 
+ - How to handle approvals from NEPTUNE?
+
 ## Other business
  - Draft for  "Development Workflow" wiki page here: https://docs.google.com/document/d/1iMh_iKsUrB_mOMF6lGkFggG85JV62NFkTjKJboqWvV8/edit Please offer comments/suggestions!
 
