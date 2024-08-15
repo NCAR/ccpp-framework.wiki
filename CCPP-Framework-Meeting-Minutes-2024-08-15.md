@@ -96,5 +96,27 @@ Mike Kavulich,
     - Squash and merge
     - Works for feature branches to develop, but should do regular merge for main or release branch
 
-
+Meeting chat:
+Grant Firl - NOAA Affiliate
+9:56 AM
+Agree that that assumption can't be made
+Grant Firl - NOAA Affiliate
+9:58 AM
+That's a good point. mass fluxes are an example in UFS -- used to be purely diagnostic, then other schemes wanted to use them.
+Dustin Swales - NOAA Federal
+9:58 AM
+Along these lines...
+If we ever move to the framework doing process/time split (e.g handling the state evolution), we are going to need a "state_varaible" attribute in the future as well
+Dustin Swales - NOAA Federal
+10:16 AM
+I'll bring my ice pick
+Dom Heinzeller
+10:17 AM
+and I bring a box of blue bell
+You
+10:17 AM
+https://docs.google.com/document/d/1iMh_iKsUrB_mOMF6lGkFggG85JV62NFkTjKJboqWvV8/edit
+Courtney Peverley
+10:18 AM
+https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2024-07-18
 
