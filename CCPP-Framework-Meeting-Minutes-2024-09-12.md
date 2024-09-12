@@ -44,7 +44,30 @@ Mike Kavulich,
 ## Meeting notes
 
 **CCPP Framework**
+- Diagnostic object issue
+    - People to add comments
+    - Courtney to add to upcoming agenda - 09/19
+- Constituent tendency
+    - Courtney to address review comments
+- Return full error message from xmllint
+    - Courtney to address Steve’s comments
+- Constituents object using wrong standard name (#587)
+    - Suffix for wet constituents should be “wrt_moist_air_and_condensed_water” rather than “wrt_total_mass”
 
 **Standard Names**
+- Add misc atmosphere variables (#71)
+    - From JEDI
+    - Waiting for Steve to chime in
+    - Cheryl: rules have both “surface_*” and “*_at_surface” as options
+    - Dustin: ALSO: surface is lowest model interface, there’s also a lowest model layer
+    - Dom: suggests graphic in rules explaining what “interface”, “layer”, and “surface” mean
+        - Dustin will make it!
+    - Should we use the prefix or suffix?
+        - Suffix is more consistent with the other rules for vertical levels
+        - Prefix is consistent with CF conventions
+    - General agreement with using the suffix “*_at_surface”
+        - Dom opened [PR](https://github.com/ESCOMP/CCPPStandardNames/pull/72/files) for the rules change - can iterate on the PR
+
 
 **Discussion**
+- Dustin: SCM capgen effort - Hopefully will push up current state soon for collaboration
