@@ -24,7 +24,6 @@ Mike Kavulich,
 [Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2024-09-19)
 
 ## Other business
-- Discuss [diagnostic object](https://github.com/NCAR/ccpp-framework/issues/579)
 
 ## Meeting notes
 
