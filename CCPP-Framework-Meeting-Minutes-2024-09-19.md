@@ -16,6 +16,7 @@ Mike Kavulich,
 
 ### Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))
 
+Dom added: Can we come to a decision for https://github.com/ESCOMP/CCPPStandardNames/pull/72 - JCSDA is blocked by this
 
 ## New items for discussion
 
