@@ -20,6 +20,7 @@ Mike Kavulich,
 
 * How to handle schemes that are called multiple times, but with different inputs?
     - One possible solution: syntax like `<scheme name_of_fruit="orange">eat_fruit</scheme>` and `<scheme name_of_fruit="apple">eat_fruit</scheme>`
+* Capgen documentation!
 
 ## Updates from last time
 
