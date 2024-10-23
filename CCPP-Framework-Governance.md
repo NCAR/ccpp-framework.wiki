@@ -20,8 +20,8 @@ The CCPP Framework governance committee has a chair that rotates every two years
 
 ## Proposed Technical Committee Members:
 * Representative of NCAR-funded projects
-    * Primary: Steve Goldhaber (NCAR CGD)
-    * Backup: TBD
+    * Primary: Courtney Peverley (NCAR CGD)
+    * Backup: Michael Waxmonsky (NCAR CGD/CISL)
 * Representative of NOAA-funded projects
     * Primary: Michael Kavulich (DTC at NCAR)
     * Backup: TBD
