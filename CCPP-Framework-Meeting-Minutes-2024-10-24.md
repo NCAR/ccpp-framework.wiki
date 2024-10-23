@@ -25,6 +25,7 @@ Mike Kavulich,
 * Capgen documentation!
 * Python support
     - https://github.com/NCAR/ccpp-framework/discussions/605
+* Standard Names governance
 
 ## Updates from last time
 
