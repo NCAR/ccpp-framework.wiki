@@ -26,7 +26,7 @@ Michael Kavulich,
 
  - [Make full constituents object available via metadata Issue#597](https://github.com/NCAR/ccpp-framework/issues/597)
 
- - [xmllint missing from CI jobs Issue#601](xmllint missing from CI jobs)
+ - [xmllint missing from CI jobs Issue#601](https://github.com/NCAR/ccpp-framework/issues/601)
     - Do we want xmllint to be opt-in or opt-out?
       - Draft PR: https://github.com/NCAR/ccpp-framework/pull/602
       - [xmllint opt-out flag Issue#606](https://github.com/NCAR/ccpp-framework/issues/606)
