@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Michael Kavulich, Courtney Peverley
 
 ## GitHub issues/PRs
 
@@ -66,5 +66,11 @@ Michael Kavulich,
 ## Other business
 
 ## Meeting notes
+**Standard Names**
+- Michael’s stdname PR #85
+  - Courtney and/or Jesse to review
 
 **Discussion**
+- Handling merge commits directly to main
+  - OK for this one, but will need to discuss the "rules" for this (especially if it becomes a pattern)
+
