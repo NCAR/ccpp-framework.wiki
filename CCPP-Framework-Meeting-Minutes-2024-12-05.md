@@ -10,6 +10,11 @@
 Attendees: 
 Michael Kavulich
 
+## Notes
+
+- Dustin managed to run the DTC Single Column Model with capgen
+- Dom updated NEPTUNE to use contiguous arrays instead of blocked data structures (required for transitioning to capgen)
+
 ## GitHub issues/PRs
 
 ### CCPP Framework ([issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions))
