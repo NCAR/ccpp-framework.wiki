@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich
+Everyone but Michael Kavulich
 
 ## Notes
 
