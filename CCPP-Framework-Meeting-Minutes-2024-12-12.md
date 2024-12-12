@@ -41,6 +41,8 @@ Michael Kavulich, Courtney Peverley
 ## New items for discussion
 
 - Tag up on last week's discussion
+  - Clearly we need to update the [development workflow rules](https://github.com/NCAR/ccpp-framework/wiki/Development-Workflow)
+    - https://docs.google.com/document/d/1iMh_iKsUrB_mOMF6lGkFggG85JV62NFkTjKJboqWvV8/edit?tab=t.0
   - Commits directly to main?
 
 ## Updates from last time
