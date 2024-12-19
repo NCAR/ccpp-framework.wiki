@@ -49,6 +49,10 @@ Michael Kavulich,
 
 ## Other business
 
+Offer suggestions/comments on development workflow rules:
+  - https://docs.google.com/document/d/1iMh_iKsUrB_mOMF6lGkFggG85JV62NFkTjKJboqWvV8/edit?tab=t.0
+
+
 ## Meeting notes
 
 
