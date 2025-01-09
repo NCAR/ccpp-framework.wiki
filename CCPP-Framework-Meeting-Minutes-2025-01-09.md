@@ -20,6 +20,7 @@ Michael Kavulich,
  - [New checks/update getter for molar_mass in constituents object #620](https://github.com/NCAR/ccpp-framework/issues/620)
 
  - [Enable multiple schemes to use the same local name for different variables #621](https://github.com/NCAR/ccpp-framework/issues/621)
+   - Some more discussion after last week
 
  - [Constituent index lookup #622](https://github.com/NCAR/ccpp-framework/pull/622)
 
