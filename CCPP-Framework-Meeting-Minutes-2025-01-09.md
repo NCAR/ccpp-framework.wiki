@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Dom Heinzeller, Jesse Nusbaumer, Michael Kavulich, Cheryl Craig, Jordan Powers, Courtney Peverley, Michael Waxmonsky, RhaeSung Kim
 
 ## GitHub issues/PRs
 
@@ -57,5 +57,36 @@ Offer suggestions/comments on development workflow rules:
 
 
 ## Meeting notes
+**CCPP Framework**
+- Add support and testing for equivalent units (#571)
+    - Open for review
+- Enable multiple schemes to use the same local names (#621)
+    - Courtney to find a smaller example that fails in the unit tests
+- Constituent index lookup (#622)
+    - Ready for review
+- Testing refactor draft (#612) - no updates
+- Courtney to make an issue to address problems with non-standard indexing
+
+*Standard Names*
+- Add emissions names (#86)
+    - Needs to modify XML file
+    - Cheryl pinged the ACOM scientists - they don’t expect to use standard names for their emissions; don’t care about these names (for now)
+- Second rules update (#87)
+    - PR to release/v1 branch
+    - Michael K will address comments
 
 **Discussion**
+- Offer discussion on development workflow rules!
+- CCPP MPI interface ([#1106](https://github.com/NCAR/ccpp-physics/issues/1106) in ccpp-physics)
+    - NCAR folks are trying to avoid using MPI in the physics entirely
+    - Another option - define MPI_KIND_PHYS that abstracts that if logic away
+        - Still have error handling
+    - Not required
+    - Michael W working on a data reader (but won’t be ready very soon) that will resolve some of these issues - will just need to call the API to read in a file; will choose an appropriate method supplied by the host model
+        - Might still need straight MPI for “uncommon” data types
+    - Jesse - wrapping other MPI methods?
+        - Dom - just broadcast
+    - General agreement that we’re ok with bringing it into the framework
+    - Dom to open issue in framework
+
+
