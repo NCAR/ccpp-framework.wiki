@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, Cheryl Craig, Dustin Swales, Jesse Nusbaumer, Dom Heinzeller, Courtney Peverley, Michael Waxmonsky, RhaeSung Kim, Jordan Powers, Soren Rasmussen
+Michael Kavulich, 
 
 ## GitHub issues/PRs
 
