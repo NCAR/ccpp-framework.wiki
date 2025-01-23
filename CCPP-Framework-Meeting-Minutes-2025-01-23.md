@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich
+Cheryl Craig, Michael Kavulich, Dom Heinzeller, Michael Waxmonsky, Jesse Nusbaumer, RhaeSung Kim, Courtney Peverley
 
 ## GitHub issues/PRs
 
@@ -58,6 +58,23 @@ Offer suggestions/comments on development workflow rules:
 
 
 ## Meeting notes
+**CCPP Framework**
+- Enable multiple schemes to use the same local name for different variables
+  - Courtney still has it on her list to look for small example in capgen
+- Constituent index lookup by Steve
+  - Dom to review
+- MPI interface for CCPP physics schemes (#624)
+  - No new discussion
+- Bugfix for unpromoted ddt variables (#626)
+  - Waiting on review from Dom and NOAA
+- Testing refactor
+  - Ongoing discussion on authors; Michael has other priorities
+
+**Standard Names**
+See above
+
+**Discussion**
+- Next meeting in two weeks
 
 
 **Discussion**
