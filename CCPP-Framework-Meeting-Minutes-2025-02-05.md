@@ -28,18 +28,24 @@ Cheryl Craig, Michael Kavulich, Dom Heinzeller, Michael Waxmonsky, Jesse Nusbaum
 
  - [Bugfix for unpromoted ddt-type scalar variables #626](https://github.com/NCAR/ccpp-framework/pull/626)
 
+ - [Capgen in SCM: Bug fix for scheme ordering in non-run phases #629](https://github.com/NCAR/ccpp-framework/pull/629)
+   - Merged, surprised this has never caused trouble before!
+
  - [Allow for multiple instances of local_name in Cap. Issue#630](https://github.com/NCAR/ccpp-framework/issues/630)
    - [Capgen in SCM: Multiple instances of local_name in Group Cap #631](https://github.com/NCAR/ccpp-framework/pull/631)
+     - Just one suggestion and one question, otherwise looks ready to go
 
- - [Sub-cycling not working properly Issue#632](https://github.com/NCAR/ccpp-framework/issues/632)
+ - [Sub-cycling not working properly Issue#632](https://github.com/NCAR/ccpp-framework/issues/632), [Suite-part list is wrong Issue#634](https://github.com/NCAR/ccpp-framework/issues/634)
    - [Capgen in SCM: Fix to allow for scheme subcycling. #633](https://github.com/NCAR/ccpp-framework/pull/633)
-
- - [Suite-part list is wrong Issue#634](https://github.com/NCAR/ccpp-framework/issues/634)
+     - For merge after #631
 
  - [Add diagnostic_name metadata field Issue#635](https://github.com/NCAR/ccpp-framework/issues/635)
 
  - [Allow for differing module/file names Issue#636](https://github.com/NCAR/ccpp-framework/issues/636)
    - [Capgen in SCM: Differing source and module name #637](https://github.com/NCAR/ccpp-framework/pull/637)
+
+ - [Update main with develop branch #638](https://github.com/NCAR/ccpp-framework/pull/638)
+   - Merged, is testing status okay?
 
  - [Pass DDT subfields into Group Caps. Issue#639](https://github.com/NCAR/ccpp-framework/issues/639)
    - [Capgen in SCM: DDT subfields into Group Caps #640](https://github.com/NCAR/ccpp-framework/pull/640)
@@ -76,6 +82,8 @@ Cheryl Craig, Michael Kavulich, Dom Heinzeller, Michael Waxmonsky, Jesse Nusbaum
 
 Offer suggestions/comments on development workflow rules:
   - https://docs.google.com/document/d/1iMh_iKsUrB_mOMF6lGkFggG85JV62NFkTjKJboqWvV8/edit?tab=t.0
+
+Mike: I have disabled merge commits since it is too easy to accidentally commit them that way. There have been two changes to develop that were not squashed in the past two months. It's easy enough to re-enable them temporarily when merging in `main`.
 
 
 ## Meeting notes
