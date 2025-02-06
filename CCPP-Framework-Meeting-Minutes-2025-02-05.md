@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Cheryl Craig, Michael Kavulich, Dom Heinzeller, Michael Waxmonsky, Jesse Nusbaumer, RhaeSung Kim, Courtney Peverley
+Michael Kavulich, Dom Heinzeller, Jordan Powers, Cheryl Craig, RhaeSung Kim, Dustin Swales, Grant Firl, Soren Rasmussen, Courtney Peverley, Jesse Nusbaumer
 
 ## GitHub issues/PRs
 
@@ -88,10 +88,48 @@ Mike: I have disabled merge commits since it is too easy to accidentally commit 
 
 ## Meeting notes
 **CCPP Framework**
-
+- Ed Hartnett unit testing
+  - Dom pushed back; we need to wait for Michael W’s test refactor to be complete anyway
+  - Michael to create an issue from the discussion
+- MPI interface
+  - Used by JEDI
+  - Will keep to just wrapping broadcast calls
+  - Will be optional, but we’ll see how many developers use it
+- Multiple local names in group cap
+  - Cheryl & Courtney to take a look
+- Differing source and module name
+  - Design questions
+    - Possible future work of new class (beyond scheme, host) that’s parsed first
+    - Dustin to open an issue
+- Update main with develop branch
+  - Merged, but UFS hasn’t tested yet
+  - Dom suggests updating template w/ check boxes for each organization
+    - Michael to look into this
+- DDT subfields in group caps
+  - Dustin to move to draft until PR it’s based on is merged
+- Remove execute function from common.py (prebuild)
+  - Dustin to look at, Michael K to merge
 
 **Standard Names**
+- Almost ready to merge Jerome’s emissions names (#86)
+  - XML and metadata still out of sync
+- v1 rules update
+  - Michael K addressed Dom & Steve’s comments
+  - Needs more eyes; Jesse to take a look next week
+- Michael will change name to “ESMStandardNames” on 2/13
 
 **Discussion**
-
+- Squash vs merge discussion
+  - Michael K to look at new github branch rules
+  - General agreement with Michael K’s decision to disable merge commits and then enable them to merge to main
+- Dustin - in group caps, argument lists are really long
+  - In debug mode/intel, intel complained about too many arguments (255)
+  - Dom - if some schemes want full ddt, and some schemes want just some fields, are we passing both?
+    - We should ONLY pass the DDTs
+  - Hard limit for arguments - might work to [override](https://www.intel.com/content/www/us/en/docs/fortran-compiler/developer-guide-reference/2025-0/qoverride-limits-qoverride-limits.html)
+    - Somehow works in non-debug mode, though
+    - Soren testing flags, Dustin to look into repercussions of adding the flag in the UFS
+- Michael - people have been asking about standard names governance
+  - Who’s going to be a member?
+    - Someone from ESMF team should be involved - Ann Tsay is the ESMF lead
 
