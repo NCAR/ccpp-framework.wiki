@@ -13,6 +13,7 @@ This page describes the development process for contributions to the CCPP framew
     4. <a href=#Submit-Pull-Request-to-develop-branch>Submit Pull Request to develop branch</a><br>
     5. <a href=#Code-Merged-to-develop-branch>Code Merged to develop branch</a><br>
     6. <a href=#Merging-code-to-main-branch>Merging code to main branch</a><br>
+    <ul>
       a. <a href=#main-vs-develop-branch>`main` vs `develop` branch</a><br>
       b. <a href=#Release-branches>Release branches</a><br>
     </ul>
