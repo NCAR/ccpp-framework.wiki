@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Michael Kavulich, Michael Waxmonsky, Jordan Powers, Brian Dobbins, Cheryl Craig, RhasSung Kim, Courtney Peverley, Dom Heinzeller, Soren Rasmussen
 
 ## GitHub issues/PRs
 
@@ -74,10 +74,25 @@ Offer suggestions/comments on development workflow rules:
 
 ## Meeting notes
 **CCPP Framework**
-
+- #633 and #637 are ready for review!
+- Michael W to open issue for bug in comparing fortran vs metadata local names for host variables
 
 **Standard Names**
-
+- Michael K to rename to ESMStandardNames TODAY!
 
 **Discussion**
+- >255 arguments issue with intel
+  - It’s not a hard limit on arguments, but a hard limit on “specification expressions”
+    - E.g. array bounds
+  - Documentation [here](https://www.intel.com/content/www/us/en/docs/fortran-compiler/developer-guide-reference/2025-0/specification-expressions.html)
+  - Brian D wants more info on what’s causing the problem for Dustin, maybe an example
+  - Soren: Dustin’s example wouldn’t work even after messing with flags a bit
+    - ccpp_SCM_GFS_v17_p8_ugwpv1
+  - Are we explicitly passing array bounds? If so, that’s likely the problem
+  - Dom - need to subset chunks of array for things like radiation
+    - Need to know if capgen is subsetting at the group level or scheme level
+    - Courtney to look into how capgen handles this/get the example from Dustin/Soren
+  - [Brian’s analysis of physics meta data](https://docs.google.com/spreadsheets/d/10VE2ta8SJSlmZ0EcfeI55hLYUs6KSIj6YoT1NEA6eXU/edit?gid=1496939974#gid=1496939974)
+- Next week’s meeting will be in-person in the Mesa Lab for those in the area
+
 
