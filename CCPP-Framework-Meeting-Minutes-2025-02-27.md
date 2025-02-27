@@ -62,39 +62,14 @@ Michael Kavulich,
 
 ## Other business
 
-Brian Dobbins has started testing the Intel compiler limit problem, and will be attending the beginning of the meeting, so it might be good to discuss this issue first if possible.
-
-Updated branch rules:
-
- - For `main`, Added "Dismiss stale pull request approvals when new commits are pushed" and increased number of required reviews to 3 (to match number of regtests)
- - For `develop`, Added "Require linear history" (which prevents merge commits to that branch specifically). This allows me to re-enable merge commits as an option, but creates a potentially confusing message on PRs where merge commit is the default.
-
-Offer suggestions/comments on development workflow rules:
-  - Latest updates were applied: https://github.com/NCAR/ccpp-framework/wiki/Development-Workflow
-  - New comments and suggestions here: https://docs.google.com/document/d/1iMh_iKsUrB_mOMF6lGkFggG85JV62NFkTjKJboqWvV8/edit?tab=t.0
-
 
 ## Meeting notes
 **CCPP Framework**
-- #633 and #637 are ready for review!
-- Michael W to open issue for bug in comparing fortran vs metadata local names for host variables
+
 
 **Standard Names**
-- Michael K to rename to ESMStandardNames TODAY!
+- CCPPStandardNames renamed to ESMStandardNames!
+- Continued work on https://github.com/ESCOMP/ESMStandardNames/pull/87
 
 **Discussion**
-- >255 arguments issue with intel
-  - It’s not a hard limit on arguments, but a hard limit on “specification expressions”
-    - E.g. array bounds
-  - Documentation [here](https://www.intel.com/content/www/us/en/docs/fortran-compiler/developer-guide-reference/2025-0/specification-expressions.html)
-  - Brian D wants more info on what’s causing the problem for Dustin, maybe an example
-  - Soren: Dustin’s example wouldn’t work even after messing with flags a bit
-    - ccpp_SCM_GFS_v17_p8_ugwpv1
-  - Are we explicitly passing array bounds? If so, that’s likely the problem
-  - Dom - need to subset chunks of array for things like radiation
-    - Need to know if capgen is subsetting at the group level or scheme level
-    - Courtney to look into how capgen handles this/get the example from Dustin/Soren
-  - [Brian’s analysis of physics meta data](https://docs.google.com/spreadsheets/d/10VE2ta8SJSlmZ0EcfeI55hLYUs6KSIj6YoT1NEA6eXU/edit?gid=1496939974#gid=1496939974)
-- Next week’s meeting will be in-person in the Mesa Lab for those in the area
-
 
