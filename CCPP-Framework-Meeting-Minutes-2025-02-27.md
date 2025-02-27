@@ -24,7 +24,7 @@ Michael Kavulich,
    - [Capgen in SCM: Differing source and module name #637](https://github.com/NCAR/ccpp-framework/pull/637)
      - Approved by Dom, still needs a SIMA reviewer
 
- - [ccpp_fortran_to_metadata.py errors out when given a file that has a constituent properties object Issue#643])https://github.com/NCAR/ccpp-framework/issues/643)
+ - [ccpp_fortran_to_metadata.py errors out when given a file that has a constituent properties object Issue#643](https://github.com/NCAR/ccpp-framework/issues/643)
 
  - [https://github.com/NCAR/ccpp-framework/pull/644)
    - Approved, merge 622 then this one?
