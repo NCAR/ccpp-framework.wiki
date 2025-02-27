@@ -26,7 +26,7 @@ Michael Kavulich,
 
  - [ccpp_fortran_to_metadata.py errors out when given a file that has a constituent properties object Issue#643](https://github.com/NCAR/ccpp-framework/issues/643)
 
- - [https://github.com/NCAR/ccpp-framework/pull/644)
+ - [Add options for pre-registered DDT names #644](https://github.com/NCAR/ccpp-framework/pull/644)
    - Approved, merge 622 then this one?
 
  - [Current intel compiler does not allow >255 subset arguments Issue#645](https://github.com/NCAR/ccpp-framework/issues/645)
