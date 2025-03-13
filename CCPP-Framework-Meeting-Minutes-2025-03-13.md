@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, Jordan Powers, Dom Heinzeller, Cheryl Craig, Soren Rasmussen, Jesse Nusbaumer, RhaeSung Kim, Courtney Peverley, Dustin Swales, Michael Waxmonsky
+Michael Kavulich, 
 
 ## GitHub issues/PRs
 
@@ -17,12 +17,13 @@ Michael Kavulich, Jordan Powers, Dom Heinzeller, Cheryl Craig, Soren Rasmussen, 
  - [Add support and testing for equivalent units #571](https://github.com/NCAR/ccpp-framework/pull/571)
    - On the back-burner
 
-
  - [Allow for differing module/file names Issue#636](https://github.com/NCAR/ccpp-framework/issues/636)
    - [Capgen in SCM: Differing source and module name #637](https://github.com/NCAR/ccpp-framework/pull/637)
      - Steve suggested a different approach: https://github.com/NCAR/ccpp-framework/pull/646
 
  - [Current intel compiler does not allow >255 subset arguments Issue#645](https://github.com/NCAR/ccpp-framework/issues/645)
+
+ - [Change default CLI behavior to newline separated output Discussion#647](https://github.com/NCAR/ccpp-framework/discussions/647)
 
  - [Host metadata file not flagging mis-named variables Issue#648](https://github.com/NCAR/ccpp-framework/issues/648)
 
