@@ -32,7 +32,7 @@ Michael Kavulich, Dustin Swales, Dom Heinzeller, RhaeSung Kim, Jordan Powers, Ch
      - [Remove debug checking for certain variables. #651](https://github.com/NCAR/ccpp-framework/issues/651)
    - Dom reviewed, did not technically approve
 
- - [](https://github.com/NCAR/ccpp-framework/pull/653)
+ - [Update src/CMakeLists.txt: use modern cmake features to install Fortran modules in the correct place #653](https://github.com/NCAR/ccpp-framework/pull/653)
    - Needs review from SIMA
 
 #### Drafts
