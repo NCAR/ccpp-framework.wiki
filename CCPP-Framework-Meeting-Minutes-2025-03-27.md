@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, Dustin Swales, Dom Heinzeller, RhaeSung Kim, Jordan Powers, Cheryl Craig, Michael Waxmonsky, Jesse Nusbaumer, Courtney Peverley, Soren Rasmussen
+Michael Kavulich, Michael Waxmonsky, RhaeSung Kim, Jordan Powers, Soren Rasmussen, Cheryl Craig, Jesse Nusbaumer, Courtney Peverley
 
 ## GitHub issues/PRs
 
@@ -64,3 +64,25 @@ Michael Kavulich, Dustin Swales, Dom Heinzeller, RhaeSung Kim, Jordan Powers, Ch
 
 ## Meeting notes
 **CCPP Framework**
+- New implementation of different module name (#646)
+  - Needs additional review from Michael K and Courtney
+  - Needs to be merged up as well
+- Host metadata file not flagging mis-named variables (#648)
+  - Michael closed issue
+- DEBUG refinements (#652)
+  - Resolves #649, #650, #651
+  - Needs reviews from all parties
+- Update CMakeList.txt to use modern cmake features (#653)
+  - Needs SIMA review (Michael W) & Dustin re-review
+- Testing refactor (#612)
+  - no updates
+- DDT subfields in group caps (#640)
+  - Waiting for other PRs to be merged
+
+**Standard Names**
+- Michael K caught spelling errors (#106)
+  - Used build-in vim spell-checker, probably not a way to easily automate since the spell checker will be tripped up by field-specific terms and proper names
+  - Michael W suggests maybe https://github.com/barrust/pyspellchecker
+
+**Discussion**
+- Will have normal CCPP framework meeting next week (not just standard names)
