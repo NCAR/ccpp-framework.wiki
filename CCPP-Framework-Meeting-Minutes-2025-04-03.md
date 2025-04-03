@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, Michael Waxmonsky, RhaeSung Kim, Jordan Powers, Soren Rasmussen, Cheryl Craig, Jesse Nusbaumer, Courtney Peverley
+Michael Kavulich, Jesse Nusbaumer, Dustin Swales, RhaeSung Kim, Dom Heinzeller, Courtney Peverley, Soren Rasmussen
 
 ## GitHub issues/PRs
 
@@ -60,9 +60,32 @@ Michael Kavulich, Michael Waxmonsky, RhaeSung Kim, Jordan Powers, Soren Rasmusse
 
 ## Meeting notes
 **CCPP Framework**
-
+- Differing module name PR (#646)
+  - Needs Steve to merge to head
+    - Dustin proposing scheme, host, and typedef files (typedef type has DDTs)
+      - Proposing that the DDTs are parsed before the host model and scheme files
+      - Will see what Steve says
+- CMakeLists update (#653)
+  - Michael K to merge after meeting (UFS tests have passed)
+  - Will need to merge back into develop (Dom to cherry-pick back in)
+- Support & testing for equivalent units (#571)
+  - Need underscore between unit and superscript - Dom will do this (+ add prebuild test)
+- DDT subfields into group caps (#640)
+  - Needs to be rebased off of #646
+- DEBUG refinements (#652)
+  - Alter bounds checking test (check size instead of explicit lower and upper bounds)
+  - Dustin hoping he’ll get to it soon
 
 **Standard Names**
-
+- Third major update in v1 branch (#104)
+  - Michael to address Dom’s comments
+  - Needs additional review
 
 **Discussion**
+- Michael K to send emails to schedule an official standard names meeting time
+  - Hoping to have 2 people from each dycore/group
+    - NCAR: Jesse + ? (maybe a scientist)
+    - NRL: Dom
+    - NOAA: Dustin
+    - JEDI: Steve Vahl (Dom will ping Francois)
+- We won’t be meeting next week (SEA conference)
