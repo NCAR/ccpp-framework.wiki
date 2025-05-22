@@ -57,4 +57,4 @@ Michael Kavulich, Michael Waxmonsky, RhaeSung Kim, Cheryl Craig, Dom Heinzeller,
   - Would be nice if we could get #612 (refactor) merged soon so we can refactor the current code and avoid conflicts
   - Also changes on ccpp-physics side
     - Will open PR to NCAR/ccpp-physics main branch when he gets back
-- We will meet next in 3 weeks
+- We will meet next in 3 weeks (June 12)
