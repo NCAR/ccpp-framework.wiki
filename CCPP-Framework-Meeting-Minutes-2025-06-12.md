@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich,
+Michael Kavulich, Soren Rasmussen, Cheryl Craig, Jesse Nusbaumer, RhaeSung Kim, Jordan Powers, Michael Waxmonsky, Courtney Peverley, Dustin Swales, Dom Heinzeller
 
 ## GitHub issues/PRs
 
@@ -35,5 +35,10 @@ Michael Kavulich,
 
 ## Meeting notes
 
-**Discussion**
+- Testing refactor (#612)
+  - Michael hasn’t gotten back to it, will update when he has time
+  - Also needs to merge up/address merge conflicts
+- Numerical dimension indices (#661)
+  - No use cases for this; don’t want to risk someone messing with horizontal dimension
+  - Courtney to close the issue; maybe add some extra error handling in match_dimensions
 
