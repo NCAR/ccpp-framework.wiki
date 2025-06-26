@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich,
+Michael Kavulich, Cheryl Craig, RhaeSung Kim, Jordan Powers, Courtney Peverley, Michael Waxmonsky, Jesse Nusbaumer
 
 ## GitHub  [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -33,4 +33,13 @@ Michael Kavulich,
 
 
 ## Meeting notes
+- Michael testing refactor (#612)
+  - Michael working on merging, having issues with var_compatibility test & pfUnit
+    - Michael and Courtney to wrestle with more before potentially giving up on pfUnit
+- Throw clearer error message when integer dimension indices are present (#662)
+  - Needs reviews
+
+- Enforce rule that suite name = xml file name?
+  - This IS a rule, so Courtney will open an issue to enforce it and let others chime in if they dissent
+
 
