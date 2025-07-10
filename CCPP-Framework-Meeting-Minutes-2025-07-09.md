@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, Cheryl Craig, RhaeSung Kim, Jordan Powers, Courtney Peverley, Michael Waxmonsky, Jesse Nusbaumer
+Michael Kavulich, Michael Waxmonsky, Jordan Powers, Dom Heinzeller, Cheryl Craig, RhaeSung Kim, Dustin Swales, Courtney Peverley
 
 ## GitHub  [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -44,5 +44,34 @@ Michael Kavulich, Cheryl Craig, RhaeSung Kim, Jordan Powers, Courtney Peverley, 
 
 
 ## Meeting notes
+**Backlog Issues**
+- #275 - add suite keyword to suite definition file
+  - Unclear what the described merge functionality would look like
+  - Dom will tackle if he has the chance; otherwise it’ll fall to whichever host model wants it first (probably CAM-SIMA)
+- #250 - framework needs to support restart capability
+  - Dom - difficult problem; would be nice to have a way to tell the physics which fields it wants to save for restarts
+  - Tabling for now (may readdress if we ever get around to a diagnostics object)
+- #262 - timing calls
+  - Host models can handle timing themselves (timing physics groups and inserting host-specific timing calls temporarily)
+  - Dustin - can also break up the sdf more granulary to get more specific timings
+- #276 - Capgen inspection needs to provide more information
+  - Given existence of the constituents object, this issue is out of date
+- #284 - standardized missing values
+  - Dustin - similar to parameterized precision
+  - Would be nice to unify/have missing values handled by the framework
+  - Dom - use case = fractional land mass use missing values
+    - Also PBL schemes with only parts of a vertical column active
+    - Also [cosp](https://github.com/dustinswales/ccpp-physics/blob/feature/cosp/physics/Interstitials/UFS_SCM_NEPTUNE/GFS_cosp.F90#L322)
+- #290 - set default values for run time options
+  - Probably difficult to implement
+  - Defaults currently provided by the host (via namelist)
+  - Optional “default” metadata attribute?
+  - Each scheme has its own namelist?
+    - CAM-SIMA currently doing this (handled by host)
+  - May hurt portability if defaults are ingrained in the physics somehow
+  - closing issue
+
+**Next meeting**
+2 weeks - 07/24
 
 
