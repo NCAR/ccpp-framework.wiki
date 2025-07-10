@@ -29,6 +29,9 @@ Michael Kavulich, Cheryl Craig, RhaeSung Kim, Jordan Powers, Courtney Peverley, 
   - [Framework needs to support restart capability #250](https://github.com/NCAR/ccpp-framework/issues/250)
   - [Framework should be able to insert timing calls #262](https://github.com/NCAR/ccpp-framework/issues/262)
   - [Add suite keyword to suite definition file? #275](https://github.com/NCAR/ccpp-framework/issues/275)
+  - [Capgen inspection needs to provide more information #276](https://github.com/NCAR/ccpp-framework/issues/276)
+  - [Standardized missing values from CCPP framework to use in CCPP physics #284](https://github.com/NCAR/ccpp-framework/issues/284)
+  - [Set default values for run time options #290](https://github.com/NCAR/ccpp-framework/issues/290)
   - To be continued...
 
 
