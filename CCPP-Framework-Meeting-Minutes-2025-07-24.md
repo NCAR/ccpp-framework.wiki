@@ -23,6 +23,9 @@ Michael Kavulich, Michael Waxmonsky, Jordan Powers, Dom Heinzeller, Cheryl Craig
  - *none*
 
 ## New items for discussion
+- Time for update to main?
+  - Also, one PR to main needs to go back to develop: [Update src/CMakeLists.txt: use modern cmake features to install Fortran modules in the correct place #653](https://github.com/NCAR/ccpp-framework/pull/653)
+
 - Issue backlog/triage
   - [Create unit tests for reading Fortran modules #296](https://github.com/NCAR/ccpp-framework/issues/296)
   - [Create unit tests for comparing metadata headers against Fortran #297](https://github.com/NCAR/ccpp-framework/issues/297)
