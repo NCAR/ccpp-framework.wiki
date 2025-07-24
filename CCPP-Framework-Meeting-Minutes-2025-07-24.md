@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, Michael Waxmonsky, Jordan Powers, Dom Heinzeller, Cheryl Craig, RhaeSung Kim, Dustin Swales, Courtney Peverley
+Michael Kavulich, Dustin Swales, Jordan Powers, Michael Waxmonsky, Jesse Nusbaumer, RhaeSung Kim, Dom Heinzeller, Cheryl Craig, Courtney Peverley
 
 ## GitHub  [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -44,3 +44,25 @@ Michael Kavulich, Michael Waxmonsky, Jordan Powers, Dom Heinzeller, Cheryl Craig
 
 
 ## Meeting notes
+- Allow different ordering in Fortran scheme and associated metadata
+  - Courtney had a question but her concerns have been assuaged by Dustin & Dom
+- May want to revisit branch setup/workflow in the future
+  - Especially if testing burden on NOAA’s side goes away
+  - Michael K - nice thing about main is that there is a common synchronized point where we’re all running the tests
+    - Cheryl: Similarly, fixing bugs when we have asynchronous hashes gets complicated
+  - Can also have a faster cadence for updating main
+- Merge from develop to main
+  - Dustin, Dom, and Courtney to run their respective host models’ tests
+- We’ll meet again 08/07 (in person, possibly FL)
+
+**Backlog issues**
+- Create unit tests for reading fortran modules (#296) & #297
+  - Courtney to take a look at current tests & see if this is covered
+  - Michael K to look into code coverage tools
+    - Michael W - https://coverage.readthedocs.io/en/7.9.2/ 
+- Capgen should keep cap names under 63 characters (#337)
+  - Dustin bringing in these changes in upcoming PR (ran into this issue with intel)
+- New feature: automatically generated python calling modules (#345)
+  - Dom suggests closing it as stale
+  - Related issue: #353 (static API) can also be closed
+
