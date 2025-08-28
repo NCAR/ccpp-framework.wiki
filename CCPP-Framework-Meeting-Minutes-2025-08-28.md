@@ -71,3 +71,9 @@ Michael Kavulich, Cheryl Craig, Dustin Swales, Jordan Powers, RhaeSung Kim, Cour
   - How do we do the actual switch?
     - Hard switch? Keep prebuild around while things are being finalized?
 
+- Discussion on Capgen unification: project board https://github.com/orgs/NCAR/projects/110/views/1
+  - Created issues for each host model that needs to transition to Capgen (SCM, UFS, NEPTUNE)
+    - [Transition NEPTUNE to capgen #679](https://github.com/NCAR/ccpp-framework/issues/679)
+    - [Transition CCPP-SCM to Capgen #680](https://github.com/NCAR/ccpp-framework/issues/680)
+    - Will create/attach subissues for each specific problem that needs to be solved for each host
+    - Will have standing topic to discuss this project board every meeting
