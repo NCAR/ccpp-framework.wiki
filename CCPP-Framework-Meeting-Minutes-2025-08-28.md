@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich,
+Michael Kavulich, Cheryl Craig, Dustin Swales, Jordan Powers, RhaeSung Kim, Courtney Peverley, Jesse Nusbaumer, Dom Heinzeller
 
 ## GitHub  [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -49,4 +49,25 @@ Michael Kavulich,
 
 
 ## Meeting notes
+- Updates to main
+  - Dustin: Dom figured out the issue with the RRTMGP test
+    - RRTMGP requires persistent variable (unclear which)
+      - Long-term, needs a host-side RRTMGP fix
+      - Short-term, there’s a stop-gap
+      - Used to be using wrong data, now using 0s which is also wrong
+  - Can merge #668 now (once Dustin approves)
+  - Dom to open PR to UFS weather model with stop-gap
+- Allow different Fortran source directory (#675)
+  - Waiting on Steve to respond to questions/requests
+  - Needs further reviews
+- Allow repeat subcycle (#678)
+  - Waiting on reviews; Steve’s re-review
+
+- Dom: how far are we from transitioning from prebuild to capgen? What’s the strategy/timeline?
+  - Do we need a project board? List of issues that still need to be addressed?
+  - Dustin: will open a PR with the necessary mods for SCM
+    - Including updating build system to use makefiles instead of datatable
+    - [board](https://github.com/orgs/NCAR/projects/110) - not well maintained
+  - How do we do the actual switch?
+    - Hard switch? Keep prebuild around while things are being finalized?
 
