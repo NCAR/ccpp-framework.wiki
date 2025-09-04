@@ -36,6 +36,7 @@ Michael Kavulich, Cheryl Craig, Dustin Swales, Jordan Powers, RhaeSung Kim, Cour
   - [capgen should keep cap names under 63 characters (12 hours) #337](https://github.com/NCAR/ccpp-framework/issues/337)
     - Discussed last week that this may be solved by an incoming PR
   - [capgen should determine the list of schemes to compile from search path and list of suites #422](https://github.com/NCAR/ccpp-framework/issues/422)
+    - In progress
   - [Add "number of instances" dimension to module-level variables to support multi-instance usage #561](https://github.com/NCAR/ccpp-framework/issues/561)
   - [Standardize ordering of ccpp_error_code and ccpp_error_message #574](https://github.com/NCAR/ccpp-framework/issues/574)
     - Done?
