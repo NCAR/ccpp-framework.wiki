@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, Cheryl Craig, Dustin Swales, Jordan Powers, RhaeSung Kim, Courtney Peverley, Jesse Nusbaumer, Dom Heinzeller
+Michael Kavulich, Jordan Powers, Cheryl Craig, Courtney Peverley, Jesse Nusbaumer, Soren Rasmussen, Dustin Swales, RhaeSung Kim
 
 ## GitHub  [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -48,3 +48,32 @@ Michael Kavulich, Cheryl Craig, Dustin Swales, Jordan Powers, RhaeSung Kim, Cour
 
 
 ## Other business
+
+## Meeting notes
+- Allow different fortran source directory (#675)
+  - Michael K to ping Dom to re-review
+- Allow repeat subcycle variables (#678)
+  - Dustin to review
+- Errors when integer variable is output from one and used as a dimension in another (#681)
+  - Courtney solicited feedback from Dustin, Steve, Dom
+
+Prebuild -> capgen transition
+- Next meeting, we can add to the agenda
+- Dustin - updated to latest and things broke
+  - Test refactor messed up build system
+- Will update the capgen unification board as he goes
+- Dustin won’t have much funding for this in the future, want to make a push now
+
+Backlog
+- Capgen should keep cap names under 63 characters (#337)
+  - Michael to make a note to make sure we have this in technical docs
+  - Can close; implemented hard limit on suite names in the past
+- Capgen should determine the list of schemes to compile from search path and list of suites (#422)
+  - Dom working on this
+  - We proposed that it be optional
+- Add “number of instances” dimension to module-level variables (#561)
+  - Dustin thinks they got around this before and could just not use the constituents the way we do
+  - Will need Dom’s thoughts
+- Standardize ordering of ccpp_error_code and ccpp_error_message (#574)
+  - Closing - host models can decide what they want to do for ordering (framework doesn’t care)
+
