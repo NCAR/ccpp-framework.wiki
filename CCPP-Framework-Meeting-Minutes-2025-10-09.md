@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Michael Kavulich, Dom Heinzeller, Cheryl Craig, Courtney Peverley
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -54,3 +54,26 @@ Michael Kavulich,
 ## Other business
 
 ## Meeting notes
+- Check fortran imports to locate unknown DDT (#684)
+  - Discussion about bare use statements
+  - Dom thinks it’s best to require listing out what’s used (no bare use statements)
+    - Will need to document this somewhere (we require explicit use statements for external DDTs that the framework has to parse but has no metadata for; otherwise, we just recommend no bare use statements
+  - Dom to approve
+- Capgen doesn’t support MPI (#686)
+- Improve parsing of Fortran array specifications (#687)
+  - Fix for old parsing issue
+  - Doesn’t pass the CI tests
+    - Michael to ping Steve on what the status is
+- Add capability to parse nested suites in capgen (#691)
+  - Dom found that chatgpt was pretty decent at writing doctests
+  - Cheryl to review from SIMA side
+- New test to demonstrate GNU failure (#689) - draft
+  - Related to issue #690 (unallocated fields passed into group caps)
+  - On hold until Dustin comes back
+  - Also related to #688 - performance with many suites
+    - Will be resolved by passing in DDTs instead of individual fields (Dustin working on this)
+    - Dom’s idea - Another way to improve performance - separate metadata checking from cap generation
+
+* We'll meet in two weeks - either in person if Dustin's back, or at normal time online otherwise
+
+
