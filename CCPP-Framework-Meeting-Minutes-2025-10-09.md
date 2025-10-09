@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, Jesse Nusbaumer, Cheryl Craig, Jordan Powers, RhaeSung Kim, Dustin Swales, Courtney Peverley
+Michael Kavulich, 
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
