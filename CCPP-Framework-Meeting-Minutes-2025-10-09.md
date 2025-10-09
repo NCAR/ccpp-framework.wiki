@@ -14,8 +14,10 @@ Michael Kavulich,
 
  - [Check Fortran imports to locate unknown DDT #684](https://github.com/NCAR/ccpp-framework/pull/684)
    - Alternative to [DRAFT: Skip variable parse checks during fortran parsing #673](https://github.com/NCAR/ccpp-framework/pull/673)
+   - Has one approval (NCAR), needs review from NRL/NOAA
 
  - [Add support for MPI_Comm (mpi08) object in capgen Issue#686](https://github.com/NCAR/ccpp-framework/issues/686)
+   - Related to #684?
 
  - [Improve parsing of Fortran array specifications #687](https://github.com/NCAR/ccpp-framework/pull/687)
    - Needs reviews
