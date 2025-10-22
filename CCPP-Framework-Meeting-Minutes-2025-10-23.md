@@ -12,7 +12,7 @@ Michael Kavulich,
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
- - Follow up on [#684](https://github.com/NCAR/ccpp-framework/pull/684); there are many bare `use` statements in the CCPP physics code, do we change the rule and then update physics?
+ - Follow up on [#684](https://github.com/NCAR/ccpp-framework/pull/684); there are many bare `use` statements in the CCPP physics code (e.g. [cires_ugwpv1_module.F90](https://github.com/NCAR/ccpp-physics/blob/main/physics/GWD/cires_ugwpv1_module.F90#L153), [satmedmfvdif.F](https://github.com/NCAR/ccpp-physics/blob/main/physics/PBL/SATMEDMF/satmedmfvdif.F#L7), many others), do we change the rule and then update physics?
 
  - [Improve parsing of Fortran array specifications #687](https://github.com/NCAR/ccpp-framework/pull/687)
    - Needs an update to top of develop
