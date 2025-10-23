@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Michael Kavulich, Dom Heinzeller, Jordan Powers, Courtney Peverley, RhaeSung Kim
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -65,3 +65,5 @@ Michael Kavulich,
   - Michael K to ask Grant to review as well
 - Pass parent DDT (related to #689)
   - Dustin was working on this when he got furloughed
+
+- we will keep the meeting on for next week in case Dustin returns (otherwise, we'll cancel)
