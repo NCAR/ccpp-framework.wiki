@@ -47,4 +47,21 @@ Michael Kavulich,
 ## Other business
 
 ## Meeting notes
-
+- Bare use statements rule
+  - Navy is using [Codee](https://open-catalog.codee.com/) to reformat/analyze fortran code
+    - PWR069 will flag all naked use statements; don’t need to manually fix these
+    - Courtney to reach out to Brian Vanderwende to see if there is any plan to get/use Codee
+  - Should also fix pylint warnings in the framework
+    - Michael to open an issue if there isn’t one already
+  - Michael to make PR to update the rules & then we’ll fix existing naked use statements via Codee in the future
+- Parsing of Fortran array specifications (#687)
+  - Steve needs to address merge conflicts; then can merge
+- Capgen performance when using many suites (#688)
+  - Will discuss when Dustin returns
+- Nested suites (#691)
+  - Michael K reviewed & Dom responded
+    - Dom to remove redundant check & add doctest Michael requested
+  - Courtney to review
+  - Michael K to ask Grant to review as well
+- Pass parent DDT (related to #689)
+  - Dustin was working on this when he got furloughed
