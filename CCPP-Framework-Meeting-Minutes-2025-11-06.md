@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich,
+Michael Kavulich, Dom Heinzeller, Courtney Peverley, RhaeSung Kim
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -44,3 +44,11 @@ Michael Kavulich,
 ## Other business
 
 ## Meeting notes
+- Nested suites PR (#691)
+  - Needs re-review from Courtney
+  - Steve also wants to review
+- Bug in ccpp_track_variables.py issue (#692)
+  - Original tool assumed flat directory structure for physics routines in ccpp-physics
+  - Needs update to search recursively
+
+- Will keep next week’s meeting on the schedule in case shutdown ends (or it looks like Dom will be furloughed); will cancel otherwise
