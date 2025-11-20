@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Michael Kavulich, Cheryl Craig, RhaeSung Kim, Dustin Swales, Jordan Powers, Courtney Peverley
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -51,4 +51,26 @@ Michael Kavulich,
 ## Other business
 
 ## Meeting notes
+- Nested suites PR (#691)
+  - Steve has suggestion for SIMA’s need to generate the expanded suite before calling capgen - Courtney to try
+    - Might not need #694
+  - Dom encountering errors with Steve’s changes
+- Rename relative_path to dependencies_path (#693)
+  - Develop probably needs to be merged to main after
+- Diagnostic metadata property to constituents object (#695)
+  - Needs review from Dom
+- Capgen performance issues
+  - Hopeful fix is to combine all the arguments from the host to group cap(s) into a DDT and pass that in to the group cap
+  - Dustin ran into some snags before the shutdown with passing around DDTs instead of individual fields - Courtney to take a look
+    - Related to #690
+- Perhaps remove Michael W from code owners (no longer on the project)?
+  - Courtney to check with him and open a PR to update the CodeOwners file
+    - Or possibly just keep him to the test/ directory?
+
+
+
+- Plans for longer meeting (partially in-person) to discuss SCM work; enhancements
+  - Week after Thanksgiving
+  - Courtney, Dom, Dustin, Steve to meet on that Monday as well
+
 
