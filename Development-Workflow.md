@@ -83,7 +83,7 @@ Github teams have been set up containing developers from each respective dynamic
  - @NCAR/ccpp-framework-ncar-contingent
  - @NCAR/ccpp-framework-noaa-contingent
 
-You can use these tags in Issues, Pull Requests, and other locations on GitHub to notify the appropriate host-specific developers if necessary.
+You can use these aliases in Issues, Pull Requests, and other locations on GitHub to notify the appropriate host-specific developers if necessary.
 
 
 ## Code Merged to develop branch
@@ -101,5 +101,7 @@ The person who merges the PR should manually close any linked issues that are re
 ### Tagging
 Dynamical cores making use of the CCPP Framework may desire stable tags in the framework repository from time to time; e.g. for simplifying documentation and/or code development. These tags may be created by any developer with write access, so long as they follow the standard naming convention `YYYY-MM-DD` (if the tag has been fully tested by all host models) or `YYYY-MM-DD_[hostname]` if the tag is specific to only one host model; `[hostname]` may be `ufs`, `scm`, `sima`, or `neptune`, which are the current 4 host models making use of the CCPP framework.
 
+In addition to these procedural tags, tags may also be created for specific releases; these are described in the following section.
+
 ### Release Branches
-Dynamical cores making use of the CCPP Framework may desire release branches from time to time, to coordinate and simplify public code releases or other major code base events. These may be created with the approval of code managers at the regular CCPP Framework developers’ meeting. They should follow the naming convention “[hostname]_v[version]”, where [hostname] is the accepted abbreviation for the relevant dycore as described above, and [version] is the numerical version of the release, in “#”, “#.#”, or “#.#.#” format, as desired. Fewer digits is preferable, since minor releases should ideally stem from the same branch as a major release.
+Dynamical cores making use of the CCPP Framework may desire release branches from time to time, to coordinate and simplify public code releases or other major code base events. These may be created with the approval of code managers at the regular CCPP Framework developers’ meeting. They should follow the naming convention “[hostname]_v[version]”, where [hostname] is the accepted abbreviation for the relevant dycore as described above, and [version] is the numerical version of the release, in “#”, “#.#”, or “#.#.#” format, as desired. Fewer digits is preferable, since minor releases should ideally stem from the same branch as a major release. The specific hash used for a specific release may also be tagged, using the same naming convention.
