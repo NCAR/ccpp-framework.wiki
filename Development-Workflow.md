@@ -99,7 +99,7 @@ The person who merges the PR should manually close any linked issues that are re
 ## Branches and Tags
 
 ### Tagging
-Dynamical cores making use of the CCPP Framework may desire stable tags in the framework repository from time to time; e.g. for simplifying documentation and/or code development. These tags may be created by any developer with write access, so long as they follow the standard naming convention `YYYY-MM-DD` (if the tag has been fully tested by all host models) or `YYYY-MM-DD_[hostname]` if the tag is specific to only one host model; `[hostname]` may be `ufs`, `scm`, `sima`, or `neptune`, which are the current 4 host models making use of the CCPP framework.
+Dynamical cores making use of the CCPP Framework may desire stable tags in the framework repository from time to time; e.g. for simplifying documentation and/or code development. These tags may be created by any developer with write access, so long as they follow the standard naming convention `YYYY-MM-DD` (if the tag has been fully tested by all host models) or `[hostname]_YYYY-MM-DD` if the tag is specific to only one host model; `[hostname]` may be `ufs`, `scm`, `sima`, or `neptune`, which are the current 4 host models making use of the CCPP framework.
 
 In addition to these procedural tags, tags may also be created for specific releases; these are described in the following section.
 
