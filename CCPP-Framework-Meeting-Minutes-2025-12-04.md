@@ -1,4 +1,4 @@
-Here are my notes on the various topics we discussed.
+Here are my notes on the various topics we discussed. (from Dustin)
 1) Flat-fields vs. DDT / GNU runtime error (un-allocated)
 We (Dustin and Courney) will modify Capgen to pass the "parent" Host fields to the Suite Cap, as is done in Prebuild. 
 More details while they are fresh: During the analyze phase, where Capgen creates the Suite call-lists, construct call-lists using the Host DDTs and flat-fields (e.g. VarDDT), instead of using each sub-field (e.g. VarDDT%Var1,...,VarDDT%VarN). Then later when creating the Scheme call-lists, use the full call-string (e.g. VarDDT%Var1), instead of the Group call-string (e.g. Var1). Additionally, modify the pre/post Scheme actions (e.g. var1_ptr => Var1) to use the full call string (e.g. var1_ptr => VarDDT%Var1). On a somewhat related note, OpenMP threading information needs to be accessible within the Suite Caps in order to create thread safe local Group variables.
