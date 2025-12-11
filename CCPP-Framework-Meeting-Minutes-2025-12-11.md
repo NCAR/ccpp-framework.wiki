@@ -30,7 +30,7 @@ Michael Kavulich,
    - Everything is done, just need to make sure everyone has had a chance to review the [changes to the development guidelines](https://github.com/NCAR/ccpp-framework/wiki/Development-Workflow/_compare/7415fbc2a26a4633be19590bda075069857b3507...07ff97feeaab6aa0a705205b59cddd155c8f298c)
 
 
-### Drafts/On Hold/Waiting for Dustin to return
+### Drafts/On Hold
 
  - [New test to demonstrate GNU failure #689](https://github.com/NCAR/ccpp-framework/pull/689)
    - Associated issue: [Unallocated fields passed into Group Caps #690](https://github.com/NCAR/ccpp-framework/issues/690)
