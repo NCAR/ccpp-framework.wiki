@@ -1,4 +1,6 @@
-Here are my notes on the various topics we discussed. (from Dustin)
+[Meeting Agenda](https://docs.google.com/document/d/1Art-OLVniyGcalowtyb1H03WUKufqeeMFnAh_X_85YY/edit?tab=t.0)
+
+The following notes are from Dustin, tweaked by Dom and Steve
 
 ### 1) Flat-fields vs. DDT / GNU runtime error (un-allocated)
 We (Dustin and Courney) will modify Capgen to pass the "parent" Host fields to the Suite Cap, as is done in Prebuild. 
