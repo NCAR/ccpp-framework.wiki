@@ -72,12 +72,12 @@ A developer may also convert an open PR into draft, but if that is done the titl
 
 ### Guidance for code reviewers
 
-In order for a PR to be approved for merging to the develop branch, it must receive at least one approval from a developer representing each dynamical core: UFS, CAM-SIMA, and NEPTUNE. Reviewers should review open pull requests as they are able, but if a PR has gone a week or more without receiving the necessary reviews, a code manager may directly contact reviewers to request they provide a review.
+In order for a PR to be approved for merging to the develop branch, it must receive at least one approval from a developer representing each host model: UFS, CAM-SIMA, and NEPTUNE. Reviewers should review open pull requests as they are able, but if a PR has gone a week or more without receiving the necessary reviews, a code manager may directly contact reviewers to request they provide a review.
 If you are assigned as a reviewer of a pull request, please review the code as soon as possible. If you feel that you do not have the time or expertise to review the PR, you may remove your name from the list of reviewers **unless you are the last reviewer from your organization**. One person from each participating organization must review each PR.
 
 ### Github Teams
 
-Github teams have been set up containing developers from each respective dynamical core:
+Github teams have been set up containing developers from each respective host model:
 
  - @NCAR/ccpp-framework-navy-contingent
  - @NCAR/ccpp-framework-ncar-contingent
@@ -99,9 +99,9 @@ The person who merges the PR should manually close any linked issues that are re
 ## Branches and Tags
 
 ### Tagging
-Dynamical cores making use of the CCPP Framework may desire stable tags in the framework repository from time to time; e.g. for simplifying documentation and/or code development. These tags may be created by any developer with write access, so long as they follow the standard naming convention `YYYY-MM-DD` (if the tag has been fully tested by all host models) or `[hostname]_YYYY-MM-DD` if the tag is specific to only one host model; `[hostname]` may be `ufs`, `scm`, `sima`, or `neptune`, which are the current 4 host models making use of the CCPP framework.
+Host models making use of the CCPP Framework may desire stable tags in the framework repository from time to time; e.g. for simplifying documentation and/or code development. These tags may be created by any developer with write access, so long as they follow the standard naming convention `YYYY-MM-DD` (if the tag has been fully tested by all host models) or `[hostname]_YYYY-MM-DD` if the tag is specific to only one host model; `[hostname]` may be `ufs`, `scm`, `sima`, or `neptune`, which are the current 4 host models making use of the CCPP framework.
 
 In addition to these procedural tags, tags may also be created for specific releases; these are described in the following section.
 
 ### Release Branches
-Dynamical cores making use of the CCPP Framework may desire release branches from time to time, to coordinate and simplify public code releases or other major code base events. These may be created with the approval of code managers at the regular CCPP Framework developers’ meeting. They should follow the naming convention “[hostname]_v[version]”, where [hostname] is the accepted abbreviation for the relevant dycore as described above, and [version] is the numerical version of the release, in “#”, “#.#”, or “#.#.#” format, as desired. Fewer digits is preferable, since minor releases should ideally stem from the same branch as a major release. The specific hash used for a specific release may also be tagged, using the same naming convention.
+Host models making use of the CCPP Framework may desire release branches from time to time, to coordinate and simplify public code releases or other major code base events. These may be created with the approval of code managers at the regular CCPP Framework developers’ meeting. They should follow the naming convention “[hostname]_v[version]”, where [hostname] is the accepted abbreviation for the relevant host as described above, and [version] is the numerical version of the release, in “#”, “#.#”, or “#.#.#” format, as desired. Fewer digits is preferable, since minor releases should ideally stem from the same branch as a major release. The specific hash used for a specific release may also be tagged, using the same naming convention.
