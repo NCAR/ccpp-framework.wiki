@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Michael Kavulich, Dom Heinzeller, Courtney Peverley, Jesse Nusbaumer, RhaeSung Kim, Cheryl Craig, Dustin Swales
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -41,9 +41,6 @@ Michael Kavulich,
 
 ## New items for discussion
 
- - Dustin is back!
- - Re-schedule "Very special in-person CCPP Framework meeting"
-   - For SCM discussion
 <!--
 - Issue backlog/triage
 -->
@@ -57,26 +54,46 @@ Michael Kavulich,
 ## Other business
 
 ## Meeting notes
-- Nested suites PR (#691)
-  - Steve has suggestion for SIMA’s need to generate the expanded suite before calling capgen - Courtney to try
-    - Might not need #694
-  - Dom encountering errors with Steve’s changes
-- Rename relative_path to dependencies_path (#693)
-  - Develop probably needs to be merged to main after
-- Diagnostic metadata property to constituents object (#695)
-  - Needs review from Dom
-- Capgen performance issues
-  - Hopeful fix is to combine all the arguments from the host to group cap(s) into a DDT and pass that in to the group cap
-  - Dustin ran into some snags before the shutdown with passing around DDTs instead of individual fields - Courtney to take a look
-    - Related to #690
-- Perhaps remove Michael W from code owners (no longer on the project)?
-  - Courtney to check with him and open a PR to update the CodeOwners file
-    - Or possibly just keep him to the test/ directory?
+Pull requests
+- Diagnostic property (#695)
+  - Needs Courtney to respond to review requests
+- Change CODEOWNERS to use teams rather than individuals (#701)
+  - Michael created the teams
+    - Will create NorESM group for Steve
+  - Will add branch protection to require 3 reviews for merging to develop
+- For discussion: initial configuration of Codee Fortran formatter with examples (#707)
+  - .codee-format file gets applied to every subdirectory
+  - Moving from 3 spaces to 2 spaces for indentation
+  - People to take a look at the settings & fortran mods (easiest to review if you “hide whitespace”)
+  - Dom will implement a further 2 PRs: 
+    - PR to get codee into github actions
+    - PR to integrate codee into generated fortran code
 
+Issues
+- Implement abstract type for NetCDF I/O (#697)
+  - Allows CAM-SIMA to use pio, but other host models to use other libraries
+  - Could implement other reader types (like hdf5)
+  - Related to https://github.com/NCAR/ccpp-physics/issues/1106
+    - mpi_utils.F90 comes with ccpp-physics
+    - Might be able to combine with netCDF reader object
+    - Dom can create this PR so we’re all looking at the same thing
+- Add flexible/extensible constituent property functionality (#698)
+  - People to add their thoughts as they have them
+  - Would need to standardize the names of these custom properties
+- Handle xmllint versions that return zero even if validation fails (#700)
+  - Some bad versions of xmllint
+  - Need to update to check the stdout and stderr as well as the code
+    - Steve has a fix (he’s the only one with a bad version)
+    - Will be potentially tricky to test going forward
+  - Could alternatively wrap xmllint
+- Adopt a python formatter and linter for the framework (#702)
+  - Dom reached out to spack developers - they recommended ruff
+- Adopt a fortran formatter and static code analyzer for CCPP framework (#703)
+  - Related to PR discussed above
+- Modify nested suite expansion to preserve comments (#704)
+  - Courtney has a branch with the mods, can make a PR when she gets time
+- Freeze main branch, update tagging naming conventions and wiki (#705)
+  - Only thing left is to document all of this
+  - Michael updated development wiki page; everyone approves of the changes
 
-
-- Plans for longer meeting (partially in-person) to discuss SCM work; enhancements
-  - Week after Thanksgiving
-  - Courtney, Dom, Dustin, Steve to meet on that Monday as well
-
-
+Will meet next week.
