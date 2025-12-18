@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Michael Kavulich, Dom Heinzeller, Jesse Nusbaumer, Courtney Peverley, Soren Rasmussen, RhaeSung Kim
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -48,3 +48,17 @@ Michael Kavulich,
 ## Other business
 
 ## Meeting notes
+- Codee formatter PR (#707)
+  - Discussion ongoing
+  - Courtney to ping Dustin & Steve to get their feedback on aligning dummy arguments
+- Fix offline tool when relative path is supplied (#710)
+  - Related: do we need an additional approval from the team that opened the PR? Or is opening the PR an implicit approval?
+    - Decided to lower the # of review required to 2 so that the opener’s lab is implicit approval
+  - Courtney to merge her branch forward
+
+- Dom: UFS moved to use the develop branch
+  - NEPTUNE will need to update the physics first (relative path -> dependencies path change, plus others)
+    - Debugging a restart issue
+
+- We'll meet next on 1/8
+
