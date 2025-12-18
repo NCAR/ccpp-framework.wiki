@@ -19,7 +19,7 @@ Michael Kavulich,
  - [Handle and test xmllint versions that return a zero exit code even if validation fails #708](https://github.com/NCAR/ccpp-framework/pull/708)
    - Resolves [#700](https://github.com/NCAR/ccpp-framework/issues/700)
    - Waiting on review from Steve
- - [Fix offline tool when relative path is supplied #710]
+ - [Fix offline tool when relative path is supplied #710](https://github.com/NCAR/ccpp-framework/issues/710)
    - Resolves [#709](https://github.com/NCAR/ccpp-framework/issues/709)
    - Ready to merge?
 
