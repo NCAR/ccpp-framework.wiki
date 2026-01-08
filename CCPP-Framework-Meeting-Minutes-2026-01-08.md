@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Michael Kavulich, Dom Heinzeller, Dustin Swales, Cheryl Craig, RhaeSung Kim, Jordan Powers, Coutney Peverley, Jesse Nusbaumer
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -48,5 +48,20 @@ Michael Kavulich,
 ## Other business
 
 ## Meeting notes
+
+- Diagnostic metadata (#695)
+  - Courtney to remove hardcoded standard name length limit and potentially ping Dom for re-review
+- Codee fortran (#707)
+  - Needs review from everyone
+- New test to demonstrate GNU failure (#689)
+  - Test will pass when fix is in - fix TBD
+  - Courtney to reach out to Steve for design help with passing parent DDTs into the suite caps
+- Dom has [physics PR](https://github.com/NCAR/ccpp-physics/pull/1187)
+  - Wraps MPI broadcast (mpiutil.F90)
+  - Error handling is complicated - passing error flag & message all the way down and then do an if after the broadcast (OR use CHECKMPI)
+    - Aborting in scheme might not abort all other components
+    - Walking back also gives you a trace of your error (though compilers can do this now)
+    - Perhaps we should fix ALL non-compliant code first (“stop”s in ccpp-physics, f77 files, etc) - Michael to add that to the DTC group meeting agenda (perhaps someone can work on this)
+      - Dom - maybe a hackathon to get some of these through all at once (the PR pipeline is really slow asynchronously right now)
 
 
