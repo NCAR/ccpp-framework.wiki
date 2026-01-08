@@ -1,3 +1,4 @@
+* [2026-01-08](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2026-01-08)
 * [2025-12-18](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2025-12-18)
 * [2025-12-11](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2025-12-11)
 * [2025-12-04](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2025-12-04) (Special 2-hour in-person meeting)
