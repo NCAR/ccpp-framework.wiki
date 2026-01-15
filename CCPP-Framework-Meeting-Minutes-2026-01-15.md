@@ -29,6 +29,7 @@ Michael Kavulich,
 ## New items for discussion
 
 - Tag up on CCPP abort/MPI topic
+  - Dom's [physics PR](https://github.com/NCAR/ccpp-physics/pull/1187)
 
 - Issue backlog/triage
   - Skipped any issues that have "post-capgen unification" label...we should review those at the appropriate time
