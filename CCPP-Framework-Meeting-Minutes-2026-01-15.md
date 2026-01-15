@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Michael Kavulich, Jesse Nusbaumer, Courtney Peverley, Dustin Swales, RhaeSung Kim, Cheryl Craig, Jordan Powers
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -50,5 +50,8 @@ Michael Kavulich,
 ## Other business
 
 ## Meeting notes
-
+SHORT MEETING!
+- Jesse will soon open a PR to add support for new kinds (including use statement)
+  - Use case: PUMAS (pumas_r8)
+- Courtney working on parent DDT passing (picking Steve’s brain, hoping to get simple usage working and pass it off to Dustin to work on variable transforms, etc)
 
