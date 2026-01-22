@@ -13,7 +13,7 @@ Michael Kavulich,
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
  - [Initial configuration of Codee Fortran formatter with examples (src/*.F90) #707](https://github.com/NCAR/ccpp-framework/pull/707)
-   - Approved, needs to resolve merge conflict
+   - Needs re-review after resolved conflicts
  - [Add capability to add new kind definitions to capgen #713](https://github.com/NCAR/ccpp-framework/pull/713)
    - Ongoing discussion
  - [Bug fixes in scripts/metadata_parser.py to make argument table names case-insensitive #715](https://github.com/NCAR/ccpp-framework/issues/715)
