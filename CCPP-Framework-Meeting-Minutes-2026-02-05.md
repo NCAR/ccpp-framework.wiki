@@ -12,11 +12,11 @@ Michael Kavulich,
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
- - [Initial configuration of Codee Fortran formatter with examples (src/*.F90) #707](https://github.com/NCAR/ccpp-framework/pull/707)
-   - Needs re-review after resolved conflicts
+
  - [Add capability to add new kind definitions to capgen #713](https://github.com/NCAR/ccpp-framework/pull/713)
    - Superseded by [Allow declaration of a scheme-dependent kind #719](https://github.com/NCAR/ccpp-framework/pull/719)?
-
+ - [Check (but not fix) Fortran format in GitHub actions#717](https://github.com/NCAR/ccpp-framework/pull/717)
+   - Needs review from SIMA side
 
 ### Drafts/On Hold
 
