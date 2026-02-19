@@ -67,5 +67,5 @@ Backlog triage
 - Add “number of instances” dimension to module-level variables to support multi-instance (#561)
   - In progress - Steve & Dom; standard names are in place & Dom working on adding a test
 
-
+- We'll plan to meet in 3 weeks (unless something comes up and we need to meet next week)
 
