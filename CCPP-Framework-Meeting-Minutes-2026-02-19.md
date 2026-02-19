@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Michael Kavulich, Dom Heinzeller, Jordan Powers, RhaeSung Kim, Cheryl Craig, Jesse Nusbaumer, Courtney Peverley
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -47,6 +47,25 @@ Michael Kavulich,
 ## Other business
 
 ## Meeting notes
+
+- Add threading and multi-instance test for capgen (#721)
+  - GNU failure / ddt rework
+- Courtney still working, has made forward progress on organizing the dictionaries/calling lists; now working on constituent indices
+
+Backlog triage
+- Convert old python strings to f-strings (#501)
+  - Has been partially done, needs someone’s time
+- Check handling of type attribute for ddts (#516)
+  - Not a high priority, but probably should check what this behavior is doing
+- Change constituent properties parsed from standard name (#534)
+  - Probably needs discussion in the future
+  - Might need to be discussed at same time as other constituent issues
+  - Michael added the “post-capgen-unification” label
+- Update CCPP tech doc: schemes can currently have optional arguments in between regular arguments - follow up with moving opt argos to the end (#544)
+  - Unclear if this is necessary, it technically works because we always pass “var=var” into the function calls
+  - Michael to check the fortran standards; will close this issue (with no action) if we’re not explicitly breaking any fortran standards
+- Add “number of instances” dimension to module-level variables to support multi-instance (#561)
+  - In progress - Steve & Dom; standard names are in place & Dom working on adding a test
 
 
 
