@@ -27,7 +27,7 @@ Michael Kavulich,
  - [DRAFT FOR DOM: Feature/capgen_for_fuji #718](https://github.com/NCAR/ccpp-framework/pull/718)
 
 ## [Capgen project board](https://github.com/orgs/NCAR/projects/110/views/1)
- - [Add threading and multi-instance test for capgen](https://github.com/NCAR/ccpp-framework/issues/721)
+* No new issues/PRs
 
 ## New items for discussion
 
