@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, Dom Heinzeller, Courtney Peverley, Jesse Nusbaumer, Dustin Swales, Cheryl Craig, Jordan Powers
+Michael Kavulich, Dom Heinzeller, Courtney Peverley, Jesse Nusbaumer, Cheryl Craig, RhaeSung Kim, Jordan Powers
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -45,6 +45,18 @@ None this week, will revisit next time
 ## Other business
 
 ## Meeting notes
+- More break points for long lines (#727)
+  - Waiting to hear from Steve on Codee stuff
+    - Steve is out right now - need to understand what he’s trying to do
+    - Dom will pull Steve’s branch and try to get it to pass in the interim (it’s holding up Haipeng)
+- Bug fix for XML schema 2.0 (#730)
+  - Enforces valid fortran identifiers for scheme names (no dashes)
+  - Schema 2.0 is the schema that enables nested suites (not back-porting the fix because it already will fail, just a bit later)
+  - Needs review from all SIMA (Courtney to do)
+- Remove verticalLoop suite object (#731)
+  - Waiting for Dustin to respond to review requests
 
+- Github will start incorporating copilot soon
+  - Might be related to the weird code coverage report that popped up yesterday on a merged PR from 2020
 
-
+- We’ll meet 04/16, Dom won’t be there but we can loop him in during the hackathon the next day
