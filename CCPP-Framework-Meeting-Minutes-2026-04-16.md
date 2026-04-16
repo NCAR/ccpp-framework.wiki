@@ -8,7 +8,7 @@
 
 ***
 Attendees: 
-Michael Kavulich,
+Michael Kavulich, Jesse Nusbaumer, Jordan Powers, Courtney Peverley, Cheryl Craig
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -40,3 +40,9 @@ None this week, will revisit next time
 ## Other business
 
 ## Meeting notes
+- Update Codee formatter to require a space after .not. (#733)
+  - Courtney and Dom iterating a bit out spacing, whether or not to format test code
+- DDT work to continue at hackathon tomorrow
+
+- We’ll plan to meet next week, though Mike will be out (Courtney will lead the meeting)
+
