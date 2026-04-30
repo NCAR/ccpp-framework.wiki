@@ -7,7 +7,7 @@
 - [notes](#meeting-notes)
 
 ***
-Attendees: 
+Attendees: Jesse Nusbaumer, Dom Heinzeller, Cheryl Craig, Jordan Powers, Courtney Peverley, Dustin Swales
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
