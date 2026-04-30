@@ -29,6 +29,7 @@ Attendees:
 ## New items for discussion
 - Dom's [slides](https://docs.google.com/presentation/d/1pxia6xRGPxq2tjsTv2VT9c7q7jZWDd2fELIAZJwsl5k/edit?usp=sharing) for optional arguments in capgen
 - Trim down CCPP framework invite list?
+- Plans for CCPP meeting presentation next Wednesday
 - (Dom) horizontal dimension handling
 
 <!--
