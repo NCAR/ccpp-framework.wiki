@@ -23,6 +23,7 @@ Attendees:
 
 ## New items for discussion
 - Trim down CCPP framework invite list (have Michael send an email to most of the attendees to indicate whether they'd like to be removed)
+- (Courtney & Dom) How best to continue development of Dustin's GNU bug branch
 
 <!--
 - Issue backlog/triage
