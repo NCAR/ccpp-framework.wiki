@@ -67,11 +67,11 @@ None this week, will revisit next time
   - It’s not up to date, which is problematic
   - People agree that it’s useful
 
-[Capgen presentation](https://docs.google.com/presentation/d/1eOakAkfDyXfgAr7sEcPO_X-5ONo76vGSLJ1ttiWhCg4/edit) at physics meeting debrief
-- Seemed to go well
-- People learned a lot from Dom’s history
-- Seemed to be received well; people were engaged
-- Lisa asked about 3D physics - something that we can’t really handle but can feasibly integrate into host models
+- [Capgen presentation](https://docs.google.com/presentation/d/1eOakAkfDyXfgAr7sEcPO_X-5ONo76vGSLJ1ttiWhCg4/edit) at physics meeting debrief
+  - Seemed to go well
+  - People learned a lot from Dom’s history
+  - Seemed to be received well; people were engaged
+  - Lisa asked about 3D physics - something that we can’t really handle but can feasibly integrate into host models
 
 - Dom’s feeling like we need a redesign
   - Working on a new version of capgen
