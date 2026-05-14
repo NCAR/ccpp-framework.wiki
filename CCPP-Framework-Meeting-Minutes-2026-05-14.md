@@ -20,10 +20,7 @@ Attendees: Dom Heinzeller, Dustin Swales, Courtney Peverley
    - Needs one more approval
 
 ### Issues
- - [capgen: case-sensitivity when comparing metadata to Fortran #746](https://github.com/NCAR/ccpp-framework/issues/746)
- - [capgen: dimension specifier foo(N) is not the same as foo(1:N) in Fortran code #747](https://github.com/NCAR/ccpp-framework/issues/747)
- - [capgen Fortran parser does not accept internal DDTs as part of a registered DDT #749](https://github.com/NCAR/ccpp-framework/issues/749)
- - [capgen: Add capability and test for passing mpi communicator as a flat field #751](https://github.com/NCAR/ccpp-framework/issues/751)
+
 
 ### Drafts/On Hold
 
