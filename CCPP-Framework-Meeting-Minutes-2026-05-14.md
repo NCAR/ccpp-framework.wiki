@@ -47,3 +47,8 @@ None this week, will revisit next time
 ## Other business
 
 ## Meeting notes
+- Lowering the # of reviews needed to 2 now that Steve is gone
+  - Dom did this during the meeting
+- Discussion of Dom’s capgen-ng: https://github.com/NCAR/ccpp-framework/issues/759
+  - Work in progress, getting it working in SCM right now
+  - Courtney & Dustin haven’t had a chance to look things through yet
