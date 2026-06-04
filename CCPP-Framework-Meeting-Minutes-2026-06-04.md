@@ -17,13 +17,15 @@ Attendees:
 
 ### Issues
 
- - Update on capgen-ng https://github.com/NCAR/ccpp-framework/issues/759
+ - [Update on capgen-ng Issue#759](https://github.com/NCAR/ccpp-framework/issues/759)
+   - [Rethinking horizontal dimensions Issue#760](https://github.com/NCAR/ccpp-framework/issues/760)
 
 ### Drafts/On Hold
 
  - [New test to demonstrate GNU failure #689](https://github.com/NCAR/ccpp-framework/pull/689) - worth adding as additional test in capgen-ng?
    - Associated issue: [Unallocated fields passed into Group Caps #690](https://github.com/NCAR/ccpp-framework/issues/690) will be closed by #759
- - [DRAFT FOR DOM: Feature/capgen_for_fuji #718](https://github.com/NCAR/ccpp-framework/pull/718) now CLOSED
+ - ~~[DRAFT FOR DOM: Feature/capgen_for_fuji #718](https://github.com/NCAR/ccpp-framework/pull/718)~~ now CLOSED
+ - [DRAFT Update to capgen-ng "sneak preview"](https://github.com/NCAR/ccpp-framework/pull/761)
 
 ## [Capgen project board](https://github.com/orgs/NCAR/projects/110/views/1)
 
