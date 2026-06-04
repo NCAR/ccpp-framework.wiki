@@ -29,6 +29,8 @@ Attendees:
 
 ## New items for discussion
 
+ - [CAM-SIMA compatibility layer in capgen-ng](https://github.com/climbfuji/CAM-SIMA/blob/feature/capgen-ng/cime_config/capgen_compat/README.md)
+
 ## Updates from last time
 
 [Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2026-05-21)
