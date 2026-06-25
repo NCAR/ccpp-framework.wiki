@@ -7,7 +7,7 @@
 - [notes](#meeting-notes)
 
 ***
-Attendees: Courtney Peverley
+Attendees: Courtney Peverley,
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
