@@ -7,7 +7,7 @@
 - [notes](#meeting-notes)
 
 ***
-Attendees: Courtney Peverley,
+Attendees: Courtney Peverley, Dom Heinzeller, Cheryl Craig, Jesse Nusbaumer
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -36,3 +36,11 @@ Attendees: Courtney Peverley,
 ## Other business
 
 ## Meeting notes
+- capgen-ng updates from Dom
+  - From Dustin: UFS RT compiling; running tests now
+  - Dom met with Jesse & Courtney for brief overview, walkthrough
+    - Plan is to move UFS, NEPTUNE forward with capgen-ng
+      - Can move capgen-ng to long-live feature branch (with protections)
+      - Version “pre” or “alpha” or whatever
+    - Once we are ready to merge to develop, that’ll be the official “v1.0” & we’ll want to have a release
+  - Dom has 1 day a week to clean up the verbosity over the following months
