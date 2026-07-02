@@ -56,4 +56,4 @@ capgen-ng updates from Dom (now capgen-v1!)
 - Documentation
   - General plan is to use what we have, and modify with new capgen features (using Dom’s generated documentation as a reference)
   - TBD on process (who does what?)
-
+- Hope to avoid feature creep going forward! Dom - we should be conservative about what features we add and how magical capgen becomes
