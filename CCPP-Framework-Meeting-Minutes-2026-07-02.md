@@ -52,8 +52,8 @@ capgen-ng updates from Dom (now capgen-v1!)
   - General consensus that it would be annoying to have the PR changing while you’re reviewing
   - Proposed compromise: static while UFS does its review/testing; then Dom opens PR with accumulated clean-up changes
     - General agreement
+- NEPTUNE now using capgen-v1
 - Documentation
   - General plan is to use what we have, and modify with new capgen features (using Dom’s generated documentation as a reference)
-
-
+  - TBD on process (who does what?)
 
