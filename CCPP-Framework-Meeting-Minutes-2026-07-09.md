@@ -7,7 +7,7 @@
 - [notes](#meeting-notes)
 
 ***
-Attendees: Michael Kavulich, Dom Heinzeller, Dustin Swales, Jordan Powers, Courtney Peverley
+Attendees: Michael Kavulich, Dom Heinzeller, Dustin Swales, Jordan Powers, Courtney Peverley, Soren Rasmussen
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
