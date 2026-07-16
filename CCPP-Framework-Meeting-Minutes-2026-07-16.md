@@ -30,6 +30,7 @@ Attendees: Michael Kavulich,
  - Time to retire?
 
 ## New items for discussion
+ - Dom's presentation from CCPP developers meeting: https://docs.google.com/presentation/d/1eY-cYRzqhr1plxv3fCIUebu4Cuwxy17W/edit?slide=id.p1#slide=id.p1
 
 ## Updates from last time
 
