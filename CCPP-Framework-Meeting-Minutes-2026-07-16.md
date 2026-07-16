@@ -57,4 +57,4 @@ capgen-v1 updates
 
 Mike to remove references to the stale project board from the meeting agenda
 
-
+We'll meet again in 2 weeks
