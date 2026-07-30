@@ -64,3 +64,4 @@ Capgen-v1 updates
   - If we need to move this… where?
     - “CCPP_project”?
 
+- We'll meet next week w/o Mike
