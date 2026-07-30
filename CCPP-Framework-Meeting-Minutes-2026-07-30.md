@@ -1,0 +1,42 @@
+## Agenda
+
+- [GitHub issues/PRs](#GitHub-issuesPRs)
+- [New items](#New-items-for-discussion)
+- [Updates](#Updates-from-last-time)
+- [Other business](#other-business)
+- [notes](#meeting-notes)
+
+***
+Attendees: Michael Kavulich, Dom Heinzeller, Cheryl Craig, RhaeSung Kim, Jordan Powers, Courtney Peverley
+
+## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
+
+### PRs
+
+ - [Replace ccpp-prebuild and ccpp-capgen v0 with ccpp-capgen v1 #762](https://github.com/NCAR/ccpp-framework/pull/762) 🎉
+ - [Fix local name collisions between group cap dummy arguments and locals #771](https://github.com/NCAR/ccpp-framework/pull/771)
+    - https://github.com/NCAR/ccpp-framework/issues/772
+    - Needs reviews
+
+ - DOCUMENTATION: [Updates for capgen-v1](https://github.com/NCAR/ccpp-doc/pull/81)
+
+### Issues
+
+ - [ccpp-capgen v1: a unified successor to ccpp-prebuild and ccpp-capgen v0 #759](https://github.com/NCAR/ccpp-framework/issues/759)
+ - [Update Wiki #763](https://github.com/NCAR/ccpp-framework/issues/763)
+ - [Post capgen v1 unification: recreate CCPP variable tracker and add debugging feature #770](https://github.com/NCAR/ccpp-framework/issues/770)
+
+### Drafts/On Hold
+ - [[WIP feature/capgen-v1] Add missing check for (metadata-)protected variables, reorganize how Claude keeps track of future work #773](https://github.com/NCAR/ccpp-framework/pull/773)
+
+## New items for discussion
+ - Dom's presentation from CCPP developers meeting: https://docs.google.com/presentation/d/1eY-cYRzqhr1plxv3fCIUebu4Cuwxy17W/edit?slide=id.p1#slide=id.p1
+
+## Updates from last time
+
+[Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2026-07-16)
+
+## Other business
+
+## Meeting notes
+
