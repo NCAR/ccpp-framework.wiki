@@ -14,6 +14,7 @@ Attendees:
 ### PRs
 
  - [Replace ccpp-prebuild and ccpp-capgen v0 with ccpp-capgen v1 #762](https://github.com/NCAR/ccpp-framework/pull/762) 🎉
+    - UFS integration update?
  - [Fix local name collisions between group cap dummy arguments and locals #771](https://github.com/NCAR/ccpp-framework/pull/771)
     - https://github.com/NCAR/ccpp-framework/issues/772
     - Needs reviews
