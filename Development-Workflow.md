@@ -19,9 +19,7 @@ This page describes the development process for contributions to the CCPP framew
 
 ## Open an Issue
 
-All development, whether for a new feature, bug fix, re-engineering task, or documentation or data update, MUST begin with opening an issue. An open issue allows for transparency, developer and community input, assignment of the task, and progress tracking.
-
-To open an issue, [follow these steps](https://github.com/NCAR/ccpp-framework/wiki/How-to-ask-a-question,-report-a-bug,-or-ask-for-a-new-feature)
+All development, whether for a new feature, bug fix, re-engineering task, or documentation or data update, MUST begin with opening an issue. An open issue allows for transparency, developer and community input, assignment of the task, and progress tracking. For development that fixes a bug, [use this link](https://github.com/NCAR/ccpp-framework/issues/new?template=bug_report.md) to open a bugfix issue; otherwise changes should be described [using this link](https://github.com/NCAR/ccpp-framework/issues/new?template=feature_request.md).
 
 ## Develop new feature or bug fix
 
@@ -46,7 +44,7 @@ You may find, in the course of your development, that you want to update and run
 Because the CCPP framework does not generate data on its own except to create software caps, regression testing is done in the context of a host model utilizing the framework. When opening a PR to the develop branch, you should ensure regression testing is passing (or at least, has expected differences with no errors) in one or more host models with your latest code. It is not necessary that *all* regression tests be run for a given PR, but all tests that are run must pass. Developers should use their best judgement to alert contributors to other host models if they believe testing for other host models may be necessary for a given code change; see the [Github Teams](#github-teams) section for more information on notifying developers of a specific host model.
 
 #### SCM
-The CCPP Single-Column Model (SCM) has a regression test that is run automatically on all PRs that are opened to the [SCM repository](https://github.com/NCAR/ccpp-scm). To run the tests manually, you can reference the [GitHub CI file for running the tests](https://github.com/NCAR/ccpp-scm/blob/develop/.github/workflows/ci_run_scm_rts.yml)
+The CCPP Single-Column Model (SCM) is a lightweight host model making use of the CCPP framework that is recommended for performing testing for new features CCPP framework. It has a regression test that is run automatically on all PRs that are opened to the [SCM repository](https://github.com/NCAR/ccpp-scm). To run the tests manually, you can reference the [GitHub CI file for running the tests](https://github.com/NCAR/ccpp-scm/blob/develop/.github/workflows/ci_run_scm_rts.yml)
 
 #### UFS Weather Model
 The UFS Weather Model has a regression test documented here: https://github.com/ufs-community/ufs-weather-model/wiki/Running-regression-test-using-rt.sh
@@ -63,7 +61,7 @@ To submit a pull request, use GitHub's "New pull request" button and set the pro
  - Using proper syntax, enter the issues which are resolved by this pull request (e.g., “fixes #42”). If there is no issue, create one to describe the problem this PR is solving.
  - Add appropriate labels
  - If you do not have permission to add labels, list the labels you’d like to include in your PR description
- - Developers listed in the [CODEOWNERS](https://github.com/NCAR/ccpp-framework/blob/develop/CODEOWNERS) file will automatically be assigned to review your Pull Request. If your contribution should be reviewed by anyone else, assign those reviewers manually
+ - Developers listed in the [CODEOWNERS](https://github.com/NCAR/ccpp-framework/blob/develop/CODEOWNERS) file will automatically be assigned to review your Pull Request. If your contribution should be reviewed by anyone else, assign those reviewers manually (tag them in your PR message using `@username` if you do not have permission to assign reviewers)
  - Be sure to check in on the PR regularly to respond to comments/questions/reviews!
 
 Developers may open a PR in “draft” mode, although the PR title should have the text “DRAFT:” at the beginning.  A draft PR will not be tested/reviewed until it is brought out of draft, although a developer may request a review from a particular Github user if they add a comment to the PR using the Github notification method (e.g. @username).
