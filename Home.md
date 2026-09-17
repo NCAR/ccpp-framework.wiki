@@ -4,8 +4,7 @@
 The Developmental Testbed Center (DTC) hosts a comprehensive site with information about the CCPP and its framework. 
 * [CCPP Requirements](https://dtcenter.org/community-code/common-community-physics-package-ccpp/requirements)
 * [CCPP Overview](https://dtcenter.org/community-code/common-community-physics-package-ccpp)
-* [CCPP Technical Documentation v6.0.0](https://ccpp-techdoc.readthedocs.io/en/v6.0.0/)
-* [CCPP Technical Documentation latest and unsupported code](https://ccpp-techdoc.readthedocs.io/en/latest/)
+* [Latest CCPP Technical Documentation](https://ccpp-techdoc.readthedocs.io/en/latest/)
 * Questions and comments about CCPP can be posted on GitHub discussions
   * [CCPP Physics discussion page](https://github.com/NCAR/ccpp-physics/discussions)
   * [CCPP Framework discussion page](https://github.com/NCAR/ccpp-framework/discussions)
