@@ -14,11 +14,7 @@ Bugs should be reported via GitHub Issue. A new issue can be opened [via this li
 
 # Suggest a New or Improved Feature
 
-To request a new feature or ask for an improvement to an existing feature, please fill in the following items (some are already in the template):
-* Expected behavior (what is the effect of the new feature?)
-* When will the new feature be used (i.e. use cases)?
-* What user interface changes or additions will be required?
-* What is the CCPP-Framework changeset ID of the code you are currently using?
+To request a new feature or ask for an improvement to an existing feature, new issue can be opened [via this link](https://github.com/NCAR/ccpp-framework/issues/new?template=feature_request.md). The issue text will be populated by a template; follow the instructions there to describe the change you are requesting or proposing.
 
 # Improve or Correct Documentation
 
