@@ -20,13 +20,13 @@ The role of the governance body is to
 
 Approval by at least one representative of each modeling group is required for the acceptance of new code. These groups are:
 
- - The Unified Forecast System (UFS); specifically the Weather Model (UFSWM) and Single-Column Model (UFS-SCM)
+ - The Unified Forecast System (UFS); specifically the Weather Model (UFSWM) and Single-Column Model (CCPP-SCM)
  - The System for Integrated Modeling of the Atmosphere (SIMA)
  - The Naval Research Lab's NEPTUNE model
 
 ## Governance body and composition
 
-The CCPP Framework is governed by a committee that represents the parties and organizations that contribute to maintaining and updating the CCPP Framework. They meet weekly or biweekly (depending on code activity and other needs) on Thursdays, via virtual Google Meet rooms. To request an invitation to these meetings, contact Michael Kavulich (kavulich@ucar.edu) or Soren Rasmussen (soren@ucar.edu)?
+The CCPP Framework is governed by a committee that represents the parties and organizations that contribute to maintaining and updating the CCPP Framework. They meet weekly or biweekly (depending on code activity and other needs) on Thursdays, via virtual Google Meet rooms. To request an invitation to these meetings, contact Michael Kavulich (kavulich@ucar.edu) or Soren Rasmussen (soren@ucar.edu).
 
 The CCPP Framework governance committee has a chair that rotates every two years. The role of the chair is to work with the committee to a) establish, publish, and update as needed the procedures for development; b) enforce the procedures for development; c) coordinate code releases.
 
