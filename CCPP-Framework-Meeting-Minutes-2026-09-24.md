@@ -7,7 +7,7 @@
 - [notes](#meeting-notes)
 
 ***
-Attendees: Michael Kavulich, 
+Attendees: Michael Kavulich, Cheryl Craig, Dom Heinzeller, Jordan Powers, RhaeSung Kim, Dustin Swales, Courtney Peverley, Jesse Nusbaumer
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -47,3 +47,25 @@ Attendees: Michael Kavulich,
 ## Other business
 
 ## Meeting notes
+- Remove redundant suite name from suite cap symbols (#787)
+  - Needs review from Courtney, UFS folks
+- Bug report from UFS when they introduced a new suite with very long name
+  - Intel has 90 character combo name (hard limit)
+  - Solution is to replace suite name with just “suite”
+  - We should document the new limit with this fix (40 characters)
+  - CCPP release at the very beginning of next fiscal year!!
+- Suite variable tracker for capgen (#785)
+  - Hold off on reviews - Dom made some good points, Dustin will rework as another entry point to ccpp
+  - Dustin will move out of draft when it’s ready for review
+  - Will be able to run standalone (assuming you have a datatable available)
+- New issue - inaccurate err msg when there is a trailing character of & at the end of the line (#788)
+  - Parser fails & spits out unhelpful error
+  - Dom will make a fix
+- Wiki
+  - Mike noticed that the committee chair is supposed to rotate every two years
+    - With parental leave, might be good to have someone take over (at least for next several months)
+      - Leave likely will start 3rd week of october
+      - Probably no CCPP work through the end of March when he’s back to full time
+      - Grant leaving, Dustin taking over his responsibilities (so he won’t be volunteering to take over meeting)
+      - Soren will take over some of Mike’s responsibilities (willing to act of de-facto meeting lead, if necessary)
+    - Dom - we need to write governance such that NOAA folks must remain admins on repo
