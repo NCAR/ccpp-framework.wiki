@@ -41,7 +41,7 @@ The CCPP Framework governance committee has a chair that rotates every two years
 * Representatives for NEPTUNE
     * Primary: Dom Heinzeller (NRL)
 
-Each member of the technical committee is granted administrative access (GitHub admin role) to the CCPP framework and, if applicable, the CCPP physics and CCPP documentation GitHub repositories.
+Each member of the technical committee is granted administrative access (GitHub admin role) to the [CCPP framework](https://github.com/ncar/ccpp-framework) and, if applicable, the [CCPP physics](https://github.com/ncar/ccpp-physics) and [CCPP documentation](https://github.com/ncar/ccpp-doc) GitHub repositories.
 
 ## Procedures for development
 
