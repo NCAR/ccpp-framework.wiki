@@ -7,7 +7,7 @@
 - [notes](#meeting-notes)
 
 ***
-Attendees: Michael Kavulich, 
+Attendees: Michael Kavulich, Dom Heinzeller, Jesse Nusbaumer, RhaeSung Kim, Jordan Powers, Cheryl Craig, Courtney Peverley
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -47,3 +47,21 @@ Attendees: Michael Kavulich,
 ## Other business
 
 ## Meeting notes
+- Remove redundant suite name from suite cap symbols (#787)
+  - Still needs reviews
+  - UFS needs it soon-ish
+  - Brought the issue up with intel compiler team, will open an issue for them to fix on compiler side
+- Replace ccpp-prebuild/capgen v0 with ccpp-capgen v1?
+  - Done on UFS side, SIMA folks to work on it (priorities are being ironed out)
+- Bug fix in group_cap.py (#790)
+  - Dustin approved, needs review from Courtney
+- Haipeng’s fix for v0; subcycle (#792)
+  - Not an issue in v1
+  - SIMA folks to weigh fixing v0 issues vs moving to v1 going forward
+  - Outstanding issue on multiple nested loops in capgen-v1
+    - Unclear how to resolve which counter to use
+- Inaccurate err msg when there is a trailing character of & at the end of the line (#788)
+  - Plan is to document limit of 132 characters in ccpp documentation
+  - Dom to discuss at upcoming ccpp physics meeting
+
+
