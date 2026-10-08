@@ -7,7 +7,7 @@
 - [notes](#meeting-notes)
 
 ***
-Attendees: Michael Kavulich, Dom Heinzeller, Jesse Nusbaumer, RhaeSung Kim, Jordan Powers, Cheryl Craig, Courtney Peverley
+Attendees: Michael Kavulich, Dustin Swales, Jordan Powers, RhaeSung Kim, Soren Rasmussen, Cheryl Craig, Dom Heinzeller, Courtney Peverley
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -50,3 +50,19 @@ Attendees: Michael Kavulich, Dom Heinzeller, Jesse Nusbaumer, RhaeSung Kim, Jord
 ## Other business
 
 ## Meeting notes
+- v0 fix loop variable of a nested variable-count subcycle (#792)
+  - Needs reviews from everyone (Courtney, Dustin, Dom)
+  - Not a problem in v1, but the test isn’t there in v1
+    - Dom will add the test to v1
+  - Courtney & Jesse think we probably don’t need this - Courtney closed it.
+- Inaccurate err msg when there is a trailing character of & at the end of the line (#788)
+  - Dom wants better fix - hasn’t had time to work on it (will work on it tomorrow and will close #789 when it’s open
+  - Targeting less complexity
+- Update wiki
+  - Everyone ok with it; Michael will close the issue
+- Suite variable tracker (#785)
+  - Dustin updated the PR yesterday
+  - Can see usage examples in Dustin’s [PR to update the ccpp-docs](https://github.com/NCAR/ccpp-doc/pull/85)
+  - Dom - maybe we reuse some routines, etc from within capgen, rather than all of it being standalone?
+    - If we don’t reuse subroutines from capgen library, we should have tests
+  - Dustin will take it out of draft/ping everyone when it’s ready for review
