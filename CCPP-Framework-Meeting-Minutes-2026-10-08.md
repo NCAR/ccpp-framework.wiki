@@ -70,3 +70,4 @@ Attendees: Michael Kavulich, Dustin Swales, Jordan Powers, RhaeSung Kim, Soren R
   - Moving F77 to F90 files. Dustin recommends starting with dcycle_2t3.F (small, probably won't get pushback)
   - don't need to use Codee specifically, but need _some_ tool
   - plan is to start with what we have for the framework and agree on some defaults/standards (compare vs. SIMA's fortitude settings)
+    - postpone discussions until november, after CESM3 deadline (conversion to F90 can happen in the meantime? maybe? although without an agreed-upon standard, we'll have to do it twice...)
