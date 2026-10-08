@@ -66,3 +66,5 @@ Attendees: Michael Kavulich, Dustin Swales, Jordan Powers, RhaeSung Kim, Soren R
   - Dom - maybe we reuse some routines, etc from within capgen, rather than all of it being standalone?
     - If we don’t reuse subroutines from capgen library, we should have tests
   - Dustin will take it out of draft/ping everyone when it’s ready for review
+- Codee + code modernization
+  - Moving F77 to F90 files. Dustin recommends starting with dcycle_2t3.F (small, probably won't get pushback)
