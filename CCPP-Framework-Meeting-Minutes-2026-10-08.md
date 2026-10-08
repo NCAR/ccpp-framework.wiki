@@ -68,3 +68,4 @@ Attendees: Michael Kavulich, Dustin Swales, Jordan Powers, RhaeSung Kim, Soren R
   - Dustin will take it out of draft/ping everyone when it’s ready for review
 - Codee + code modernization
   - Moving F77 to F90 files. Dustin recommends starting with dcycle_2t3.F (small, probably won't get pushback)
+  - don't need to use Codee specifically, but need _some_ tool
