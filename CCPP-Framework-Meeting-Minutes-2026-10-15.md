@@ -29,6 +29,8 @@ Attendees: Michael Kavulich,
 
 ## New items for discussion
 
+ - Cadence for framework updates to CCPP-SCM? Also, updates to UFS now that Grant is leaving?
+
 ## Updates from last time
 
 [Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2026-10-08)
