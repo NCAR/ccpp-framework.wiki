@@ -38,3 +38,37 @@ Attendees: Michael Kavulich,
 ## Other business
 
 ## Meeting notes
+- No new issues
+- Replace ccpp-prebuild and ccpp-capgen v0 with capgen v1 (#762)
+  - Related [issue](https://github.com/NCAR/ccpp-framework/issues/759)
+  - SIMA folks actively transitioning to v1
+- Suite variable tracker (#785)
+  - Dustin still working on this - needs to update the documentation
+    - When documentation updated, will take this PR out of draft
+- Inaccurate err msg when there is a trailing character (#788)
+  - Dom working on “better” bugfix
+  - Closed #789
+- Dom to create test for subcycle issue that Haipeng brought up and fixed in capgen-v0 (we didn’t merge that)
+- Cadence for cadence updates to SCM? Also Grant leaving - what does that mean?
+  - Dustin - transition to capgen changes things (Dom did capgen-v1 PR to SCM); probably won’t change much until we change the hash when we merge to main
+  - Probably will be infrequent to update framework hash in SCM (until we maybe do some physics development?)
+  - CAM-SIMA folks will be introducing constituents mods in the near-ish future
+    - Will likely want to update SCM hash occasionally to make sure things don’t break
+  - Tracy & Soren will keep doing SCM mods
+  - Grant leaving - handoff is to Dustin for UFS side
+  - GSL folks hiring someone for code management for fire weather team & integrate constituents into UFS model!
+- Dom - How much are NCAR folks involved in xDSL, C++, etc discussions for capgen?
+  - Jesse - motivator is to get GPU capabilities (probably through C++/Kokkos or Python JAX)
+    - 3 options - 2 involve adding stuff to capgen-v1
+      - xDSL
+      - Brian Dobbins’s mods
+      - Move code fully over to another language? Would need to convert framework as well.
+    - Python buys you auto-differentiability; C++ buys you performance (hopefully)
+    - Dom working with Brian D on refining his mods
+  - NOAA folks going down vendor-specific NVIDIA route
+    - Actual performance improvements are TBD..
+
+- Meeting cadence
+  - We’ll plan on biweekly (but will leave weekly on the calendar and cancel if nothing)
+
+
