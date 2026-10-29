@@ -51,6 +51,6 @@ Attendees: Soren Rasmussen,
 
 
 - Meeting cadence
-  - Biweekly (but will leave weekly on the calendar and cancel if nothing)
+  - Biweekly, will remove next weeks `11.05.2026` from the calendar, unless there is an objection
 
 
