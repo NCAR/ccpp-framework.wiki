@@ -40,6 +40,7 @@ Attendees: Soren Rasmussen, Dom Heinzeller, Courtney Peverley, Dustin Swales, Rh
 ## Other business
 
 ## Meeting notes
+- Dom has fun Frank-N-Furter costume
 - Enforce 132-character line-length limit for scheme Fortran (#794)
   - Courtney had a question about control tables - Dom to look into but thinks things are ok.
 - Replacing prebuild & capgen-v0
