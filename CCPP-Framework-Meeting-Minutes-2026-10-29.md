@@ -7,7 +7,7 @@
 - [Notes](#meeting-notes)
 
 ***
-Attendees: Soren Rasmussen,
+Attendees: Soren Rasmussen, Dom Heinzeller, Courtney Peverley, Dustin Swales, RhaeSung Kim, Cheryl Craig, Jordan Powers, Jesse Nusbaumer
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -40,17 +40,27 @@ Attendees: Soren Rasmussen,
 ## Other business
 
 ## Meeting notes
-- No new issues
-- Replace ccpp-prebuild and ccpp-capgen v0 with capgen v1 (#762)
-  - Related [issue](https://github.com/NCAR/ccpp-framework/issues/759)
-  - SIMA folks actively transitioning to v1
-- Suite variable tracker (#785)
-  - Dustin still working on this - needs to update the documentation
-    - When documentation updated, will take this PR out of draft
-- Inaccurate err msg when there is a trailing character (#788)
-
-
-- Meeting cadence
-  - Biweekly, will remove next weeks `11.05.2026` from the calendar, unless there is an objection
-
+- Enforce 132-character line-length limit for scheme Fortran (#794)
+  - Courtney had a question about control tables - Dom to look into but thinks things are ok.
+- Replacing prebuild & capgen-v0
+  - Still waiting on CAM-SIMA transition
+    - CAM-SIMA transition will include full compatibility layer (will be pared down later)
+  - Dom [reviewing AI generated code](https://docs.google.com/spreadsheets/d/1FVrui_csqkWc7Vb_STKjTdzQzWE6gwlr/edit?pli=1&gid=1961779309#gid=1961779309); trimming comments.
+  - Would like to finish this review before CAM-SIMA transition
+    - CAM-SIMA waiting on a couple of physics PRs, then needs at least a couple weeks of review
+- Dustin’s variable tracker (#785)
+  - No updates on Dustin’s end; has been busy
+- Tagging
+  - SCM release upcoming - v8.0.0
+    - Tag already existed
+  - Need to make sure we don’t tag models that aren’t ours & avoid using AI agents to make tags
+  - Dustin will take a stab at rewording the documentation to include the flexibility we want (EITHER date or release)
+- AI policy?
+  - Need a policy, then will need an associated AGENTS.md
+  - Require issues / PRs / tags / everything to be submitted by a human?
+    - General consensus here.
+    - Example language from spack-stack: “The spack-stack project, including its submodules spack and spack-packages, requires all GitHub contributions—including issues, pull requests, discussions, and comments—to be submitted by a real person. Contributions that are developed with the assistance of large language models (LLMs) or AI agents are welcome, provided that a human author has reviewed and remains responsible for the language, code, and other proposed changes. Fully autonomous AI-generated contributions will be rejected. The spack-stack maintainers may also reject, at their sole discretion, contributions that contain excessive prose or otherwise indicate insufficient human review.”
+  - Soren will create an issue
+- Dustin’s next task will be removing shim layer
+- We'll meet in 2 weeks.
 
