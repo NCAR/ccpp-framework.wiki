@@ -30,8 +30,7 @@ Attendees: Soren Rasmussen, Dom Heinzeller, Courtney Peverley, Dustin Swales, Rh
 ## New items for discussion
 
  - Release Tags. 
-   - Want to confirm there aren't any framework versioned releases planned, i.e. `v8.0.0`. 
-   - Just tags for the host model, e.g. `{host_model}_{date, version number}`
+   - Just tags for the host model, e.g. `{host_model}_{YYYYMMDD|vMAJOR.MINOR.PATCH}`
 
 ## Updates from last time
 
