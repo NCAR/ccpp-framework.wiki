@@ -4,7 +4,7 @@
 - [New items](#New-items-for-discussion)
 - [Updates](#Updates-from-last-time)
 - [Other business](#other-business)
-- [notes](#meeting-notes)
+- [Notes](#meeting-notes)
 
 ***
 Attendees: Soren Rasmussen,
