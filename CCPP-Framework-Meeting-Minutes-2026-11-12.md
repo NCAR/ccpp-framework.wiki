@@ -20,10 +20,10 @@ Attendees: Soren Rasmussen, Dom Heinzeller, Courtney Peverley, Dustin Swales, Rh
 
 ### Issues
 
- - [Inaccurate err msg when there is a trailing character of & at the end of the line #788](https://github.com/NCAR/ccpp-framework/issues/788)
-   - Dom proposed one of two fixes, the second of which was implemented
-     - Fix A: [Bugfix/duct-tape solution to detect line continuation the compiler may not see #789](https://github.com/NCAR/ccpp-framework/pull/789)
-     - Fix B ([PR#794](https://github.com/NCAR/ccpp-framework/pull/794)): Set a configurable line-length limit that capgen adheres to.
+ - [[capgen-v1] GitHub actions workflows always use gfortran-11 #796](https://github.com/NCAR/ccpp-framework/issues/796)
+ - [Constituent registration aliases memory in both directions (host <-> framework; use-after-free bugs) #797](https://github.com/NCAR/ccpp-framework/issues/797)
+
+
 
 ### Drafts/On Hold
 
