@@ -43,5 +43,5 @@ Attendees: Soren Rasmussen, Dom Heinzeller, Courtney Peverley, Dustin Swales, Rh
 ## Other business
 
 ## Meeting notes
-- Dustin’s next task will be removing shim layer. Updates?
+- From previous meeting notes: "Dustin’s next task will be removing shim layer." Updates?
 - We'll meet in 2 weeks.
