@@ -44,4 +44,13 @@ Attendees: Soren Rasmussen,
 ## Other business
 
 ## Meeting notes
-- We'll meet in 3 weeks.
+- #762 - migration to capgen-v1
+  - SIMA folks working on migration; hoping by end of the year
+- #795 - constituents end to end test bugfix
+  - Needs review from NOAA folks
+  - First step of the fix - needed before fix for #797 can be added
+- #799 - add AI policy
+  - Courtney to add her comment about preference for no AI-generated text in issues/PR to the issue
+- We’ll meet in 3 weeks
+
+
