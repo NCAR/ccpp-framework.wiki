@@ -43,11 +43,5 @@ Attendees: Soren Rasmussen, Dom Heinzeller, Courtney Peverley, Dustin Swales, Rh
 ## Other business
 
 ## Meeting notes
-- AI policy?
-  - Need a policy, then will need an associated AGENTS.md
-  - Require issues / PRs / tags / everything to be submitted by a human?
-    - General consensus here.
-    - Example language from spack-stack: “The spack-stack project, including its submodules spack and spack-packages, requires all GitHub contributions—including issues, pull requests, discussions, and comments—to be submitted by a real person. Contributions that are developed with the assistance of large language models (LLMs) or AI agents are welcome, provided that a human author has reviewed and remains responsible for the language, code, and other proposed changes. Fully autonomous AI-generated contributions will be rejected. The spack-stack maintainers may also reject, at their sole discretion, contributions that contain excessive prose or otherwise indicate insufficient human review.”
-  - Soren will create an issue
-- Dustin’s next task will be removing shim layer, progress?
+- Dustin’s next task will be removing shim layer. Updates?
 - We'll meet in 2 weeks.
