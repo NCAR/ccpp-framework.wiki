@@ -7,7 +7,7 @@
 - [Notes](#meeting-notes)
 
 ***
-Attendees: Soren Rasmussen, Dom Heinzeller, Courtney Peverley, Dustin Swales, RhaeSung Kim, Cheryl Craig, Jordan Powers, Jesse Nusbaumer
+Attendees: Soren Rasmussen, 
 
 ## GitHub [issues](https://github.com/NCAR/ccpp-framework/issues), [PRs](https://github.com/NCAR/ccpp-framework/pulls), [discussions](https://github.com/NCAR/ccpp-framework/discussions)
 
@@ -34,7 +34,7 @@ Attendees: Soren Rasmussen, Dom Heinzeller, Courtney Peverley, Dustin Swales, Rh
 
 ## New items for discussion
 
- - 
+- [Courtney] AI policy - can we require issue & PR text to be _written_ by a real person?
 
 ## Updates from last time
 
