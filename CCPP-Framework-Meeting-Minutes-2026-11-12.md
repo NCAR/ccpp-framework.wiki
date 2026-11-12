@@ -44,4 +44,4 @@ Attendees: Soren Rasmussen,
 ## Other business
 
 ## Meeting notes
-- We'll meet in 2 weeks.
+- We'll meet in 3 weeks.
