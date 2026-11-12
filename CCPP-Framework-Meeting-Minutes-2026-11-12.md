@@ -26,6 +26,7 @@ Attendees: Soren Rasmussen,
  - [[capgen-v1] GitHub actions workflows always use gfortran-11 #796](https://github.com/NCAR/ccpp-framework/issues/796) - Fixed in [PR #795](https://github.com/NCAR/ccpp-framework/pull/795)
  - [Constituent registration aliases memory in both directions (host <-> framework; use-after-free bugs) #797](https://github.com/NCAR/ccpp-framework/issues/797)
   - [Add an AI Policy #799](https://github.com/NCAR/ccpp-framework/issues/799)
+    - [Courtney] Can we require issue & PR text to be _written_ by a real person?
 
 
 
@@ -34,7 +35,7 @@ Attendees: Soren Rasmussen,
 
 ## New items for discussion
 
-- [Courtney] AI policy - can we require issue & PR text to be _written_ by a real person?
+- 
 
 ## Updates from last time
 
