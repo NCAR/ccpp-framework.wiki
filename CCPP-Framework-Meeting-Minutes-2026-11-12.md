@@ -25,6 +25,7 @@ Attendees: Soren Rasmussen, Dom Heinzeller, Courtney Peverley, Dustin Swales, Rh
 
  - [[capgen-v1] GitHub actions workflows always use gfortran-11 #796](https://github.com/NCAR/ccpp-framework/issues/796) - Fixed in [PR #795](https://github.com/NCAR/ccpp-framework/pull/795)
  - [Constituent registration aliases memory in both directions (host <-> framework; use-after-free bugs) #797](https://github.com/NCAR/ccpp-framework/issues/797)
+  - [Add an AI Policy #799](https://github.com/NCAR/ccpp-framework/issues/799)
 
 
 
