@@ -14,52 +14,39 @@ Attendees: Soren Rasmussen, Dom Heinzeller, Courtney Peverley, Dustin Swales, Rh
 ### PRs
 
  - [Replace ccpp-prebuild and ccpp-capgen v0 with ccpp-capgen v1 #762](https://github.com/NCAR/ccpp-framework/pull/762)
-   - Do we need an issue to track the work or does this PR suffice?
+   - Linked to Issue [#759](https://github.com/NCAR/ccpp-framework/issues/759)
 
  - [\[feature/capgen-v1\] Enforce 132-character line-length limit for scheme Fortran, warn for host Fortran - #794](https://github.com/NCAR/ccpp-framework/pull/794) Fixes [Issue #788](https://github.com/NCAR/ccpp-framework/issues/788)
 
-### Issues
+ - [Bug fix for constituents e2e tests / add memory-sanitizer test in GH actions - #795](https://github.com/NCAR/ccpp-framework/pull/795) Fixes [Issue #796](https://github.com/NCAR/ccpp-framework/issues/796)
 
- - [[capgen-v1] GitHub actions workflows always use gfortran-11 #796](https://github.com/NCAR/ccpp-framework/issues/796)
+
+### New Issues
+
+ - [[capgen-v1] GitHub actions workflows always use gfortran-11 #796](https://github.com/NCAR/ccpp-framework/issues/796) - Fixed in [PR #795](https://github.com/NCAR/ccpp-framework/pull/795)
  - [Constituent registration aliases memory in both directions (host <-> framework; use-after-free bugs) #797](https://github.com/NCAR/ccpp-framework/issues/797)
 
 
 
 ### Drafts/On Hold
+ - [Enforce 120-character line-length in auto-generated caps and end-to-end tests; add LLVMFlang compiler flags](https://github.com/NCAR/ccpp-framework/pull/798)
 
 ## New items for discussion
 
- - Release Tags. 
-   - Just tags for the host model, e.g. `{host_model}_{YYYYMMDD|vMAJOR.MINOR.PATCH}`
+ - 
 
 ## Updates from last time
 
-[Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2026-10-15)
+[Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2026-10-22)
 
 ## Other business
 
 ## Meeting notes
-- Dom has fun Frank-N-Furter costume
-- Enforce 132-character line-length limit for scheme Fortran (#794)
-  - Courtney had a question about control tables - Dom to look into but thinks things are ok.
-- Replacing prebuild & capgen-v0
-  - Still waiting on CAM-SIMA transition
-    - CAM-SIMA transition will include full compatibility layer (will be pared down later)
-  - Dom [reviewing AI generated code](https://docs.google.com/spreadsheets/d/1FVrui_csqkWc7Vb_STKjTdzQzWE6gwlr/edit?pli=1&gid=1961779309#gid=1961779309); trimming comments.
-  - Would like to finish this review before CAM-SIMA transition
-    - CAM-SIMA waiting on a couple of physics PRs, then needs at least a couple weeks of review
-- Dustin’s variable tracker (#785)
-  - No updates on Dustin’s end; has been busy
-- Tagging
-  - SCM release upcoming - v8.0.0
-    - Tag already existed
-  - Need to make sure we don’t tag models that aren’t ours & avoid using AI agents to make tags
-  - Dustin will take a stab at rewording the documentation to include the flexibility we want (EITHER date or release)
 - AI policy?
   - Need a policy, then will need an associated AGENTS.md
   - Require issues / PRs / tags / everything to be submitted by a human?
     - General consensus here.
     - Example language from spack-stack: “The spack-stack project, including its submodules spack and spack-packages, requires all GitHub contributions—including issues, pull requests, discussions, and comments—to be submitted by a real person. Contributions that are developed with the assistance of large language models (LLMs) or AI agents are welcome, provided that a human author has reviewed and remains responsible for the language, code, and other proposed changes. Fully autonomous AI-generated contributions will be rejected. The spack-stack maintainers may also reject, at their sole discretion, contributions that contain excessive prose or otherwise indicate insufficient human review.”
   - Soren will create an issue
-- Dustin’s next task will be removing shim layer
+- Dustin’s next task will be removing shim layer, progress?
 - We'll meet in 2 weeks.
