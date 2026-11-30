@@ -31,7 +31,7 @@ Attendees: Soren Rasmussen, etc.
 
 ## Updates from last time
 
-[Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2026-11-12)
+[Previous notes](https://github.com/NCAR/ccpp-framework/wiki/CCPP-Framework-Meeting-Minutes-2026‐12‐03)
 
 ## Other business
 
