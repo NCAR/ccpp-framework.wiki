@@ -7,7 +7,7 @@
 - [Notes](#meeting-notes)
 
 ***
-Attendees: Soren Rasmussen, etc.
+Attendees: Soren Rasmussen, Jesse Nusbaumer, Dom Heinzeller, Cheryl Craig, RhaeSung Kim, Courtney Peverley, Jordan Powers
 ***
 
 - **Happy Thanksgiving!**
@@ -38,7 +38,16 @@ Attendees: Soren Rasmussen, etc.
 ## Other business
 
 ## Meeting notes
-- todo
 - We’ll meet in 2 weeks
   - Peter Hjort Lauritzen, Matt Dawson, John Dennis, and Ligia Bernardet will also be joining us
   - John Dennis will speak on exploratory research of CCPP Framework for multiple languages
+
+- 120-character line-length (#798)
+  - Dom to prepare the PR this week or next
+  - Ends python3.9 support needs
+- Suite variable tracker (#785)
+  - Dustin’s not here to discuss
+- capgen-v1 replacement (#762)
+  - Jesse working on opening PRs right now for transition of CAM-SIMA to capgen-v1
+- Dom suggests we go through the old issues after capgen-v1 transition (hopefully that transition will close lots of these issues)
+- Dom’s email for now is his NOAA affiliate email - will use new Navy one when that one gets set up
