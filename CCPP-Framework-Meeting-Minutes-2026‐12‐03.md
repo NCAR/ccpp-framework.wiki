@@ -29,7 +29,7 @@ Attendees: Soren Rasmussen, etc.
  - Go over any [past issues](https://github.com/NCAR/ccpp-framework/issues)?
 
 ## New items for discussion
- - None
+ - Remove Dom's old email(s) from calendar invite? Currently have Navy, NCAR, and NOAA ones.
 
 ## Updates from last time
 
